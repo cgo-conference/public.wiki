@@ -1,5 +1,5 @@
 * [2003] [Compiler Optimization-Space Exploration, Spyridon Triantafyllis, Manish Vachharajani, Neil Vachharajani, David I. August](https://dl.acm.org/citation.cfm?id=776284)
-* [2004]
+* [2004] [Single-Dimension Software Pipelining for Multi-Dimensional Loops, Hongbo Rong, Zhizhong Tang, R. Govindarajan, Alban Douillet, Guang R. Gao](https://dl.acm.org/citation.cfm?id=977657)
 * [2005] [SWIFT: Software Implemented Fault Tolerance, Neil Vachharajani](https://dl.acm.org/citation.cfm?id=1048991)
 * [2006] [Profiling Over Adaptive Ranges, Shashidhar Mysore, Banit Agrawal, Timothy Sherwood, Nisheeth Shrivastava, Subhash Suri](https://dl.acm.org/citation.cfm?id=1122400)
 * [2007] [On the Complexity of Register Coalescing, Florent Bouchez, Alain Darte, and Fabrice Rastello](https://dl.acm.org/citation.cfm?id=1252534)
