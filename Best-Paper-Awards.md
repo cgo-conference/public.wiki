@@ -2,10 +2,10 @@
 * [2004]
 * [2005] [SWIFT: Software Implemented Fault Tolerance, Neil Vachharajani](https://dl.acm.org/citation.cfm?id=1048991)
 * [2006] [Profiling Over Adaptive Ranges, Shashidhar Mysore, Banit Agrawal, Timothy Sherwood, Nisheeth Shrivastava, Subhash Suri](https://dl.acm.org/citation.cfm?id=1122400)
-* [2007] On the Complexity of Register Coalescing, Florent Bouchez, Alain Darte, and Fabrice Rastello
-* [2008] Fast Liveness Checking for SSA-Form Programs, Benoit Boissinot, Sebastian Hack, Daniel Grund, Benoît Dupont de Dinechin, Fabrice Rastello
-* [2009] Revisiting Out-Of-SSA Translation for Correctness, Code Quality, and Efficiency, Benoit Boissinot, Alain Darte, Benoit Dupont de Dinechin, Christophe Guillon, and Fabrice Rastello
-* [2010] PinPlay: A Framework for Deterministic Replay and Reproducible Analysis of Parallel Programs, by Harish Patil, Cristiano Pereira, Mack Stallcup, Gregory Lueck and James Cownie
+* [2007] [On the Complexity of Register Coalescing, Florent Bouchez, Alain Darte, and Fabrice Rastello](https://dl.acm.org/citation.cfm?id=1252534)
+* [2008] [Fast Liveness Checking for SSA-Form Programs, Benoit Boissinot, Sebastian Hack, Daniel Grund, Benoît Dupont de Dinechin, Fabrice Rastello](https://dl.acm.org/citation.cfm?id=1356064)
+* [2009] [Revisiting Out-Of-SSA Translation for Correctness, Code Quality, and Efficiency, Benoit Boissinot, Alain Darte, Benoit Dupont de Dinechin, Christophe Guillon, and Fabrice Rastello](https://dl.acm.org/citation.cfm?id=1545063)
+* [2010] [PinPlay: A Framework for Deterministic Replay and Reproducible Analysis of Parallel Programs, Harish Patil, Cristiano Pereira, Mack Stallcup, Gregory Lueck and James Cownie](https://dl.acm.org/citation.cfm?id=1772958)
 * [2011] Flow-Sensitive Pointer Analysis for Millions of Lines of Code, Ben Hardekopf and Calvin Lin
 * [2012] Compiling For Niceness: Mitigating Contention For QoS In Warehouse Scale Computers, Lingjia Tang, Jason Mars, Mary Lou Soffa
 * [2013] (Award 1): Query-Directed Adaptive Heap Cloning For Optimizing Compilers, Yulei Sui, Yue Li, and Jingling Xue
