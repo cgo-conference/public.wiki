@@ -17,3 +17,5 @@
 2017|Austin|180|114|149|26
 2018|Vienna, Austria|146|105|162|30
 2019|Washington DC|?|70|104|21
+2020|San Diego|?|?|?|?
+2021|Seoul, Korea|?|?|?|?
