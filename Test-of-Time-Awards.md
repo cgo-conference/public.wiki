@@ -9,3 +9,5 @@
 * [2017] [Rapidly Selecting Good Compiler Optimizations using Performance Counters](https://dl.acm.org/citation.cfm?id=1252540)
 
 * [2018] [Program Optimization Space Pruning for a Multithreaded GPU](https://dl.acm.org/citation.cfm?id=1356084)
+
+* [2019] [Automatic Feature Generation for Machine Learning Based Optimizing Compilation](https://ieeexplore.ieee.org/document/4907653)
