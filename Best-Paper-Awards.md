@@ -1,7 +1,7 @@
-* [2003] Compiler Optimization-Space Exploration, Spyridon Triantafyllis, Manish Vachharajani, Neil Vachharajani, David I. August
+* [2003] [Compiler Optimization-Space Exploration, Spyridon Triantafyllis, Manish Vachharajani, Neil Vachharajani, David I. August](https://dl.acm.org/citation.cfm?id=776284)
 * [2004]
-* [2005] SWIFT: Software Implemented Fault Tolerance, Neil Vachharajani
-* [2006] Profiling Over Adaptive Ranges
+* [2005] [SWIFT: Software Implemented Fault Tolerance, Neil Vachharajani](https://dl.acm.org/citation.cfm?id=1048991)
+* [2006] [Profiling Over Adaptive Ranges, Shashidhar Mysore, Banit Agrawal, Timothy Sherwood, Nisheeth Shrivastava, Subhash Suri](https://dl.acm.org/citation.cfm?id=1122400)
 * [2007] On the Complexity of Register Coalescing, Florent Bouchez, Alain Darte, and Fabrice Rastello
 * [2008] Fast Liveness Checking for SSA-Form Programs, Benoit Boissinot, Sebastian Hack, Daniel Grund, Benoît Dupont de Dinechin, Fabrice Rastello
 * [2009] Revisiting Out-Of-SSA Translation for Correctness, Code Quality, and Efficiency, Benoit Boissinot, Alain Darte, Benoit Dupont de Dinechin, Christophe Guillon, and Fabrice Rastello
