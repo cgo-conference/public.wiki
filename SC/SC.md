@@ -1,5 +1,5 @@
 * Minutes and meeting notes
-* [Membership](members.md)
+* [Membership](SC/members.md)
 * Logistics
 * Policies and guidelines
 * Charter
