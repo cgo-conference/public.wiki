@@ -1,0 +1,87 @@
+paper,title,name,email,affiliation,type,forms,paper
+2,Optimizing and Auto-Tuning Scale-Free Sparse Matrix-Vector Multiplication on Intel Xeon Phi,Wai Teng Tang,tangwt@ihpc.a-star.edu.sg,"Institute of High Performance Computing, A*STAR, Singapore",contact_author,formsOK,paperOK
+2,Optimizing and Auto-Tuning Scale-Free Sparse Matrix-Vector Multiplication on Intel Xeon Phi,Ruizhe Zhao,vincentzhaorz@pku.edu.cn,"Peking University, China",author,formsOK,paperOK
+2,Optimizing and Auto-Tuning Scale-Free Sparse Matrix-Vector Multiplication on Intel Xeon Phi,Mian Lu,lum@ihpc.a-star.edu.sg,"Institute of High Performance Computing, A*STAR, Singapore",contact_author,formsOK,paperOK
+2,Optimizing and Auto-Tuning Scale-Free Sparse Matrix-Vector Multiplication on Intel Xeon Phi,Yun Liang,ericlyun@pku.edu.cn,"Peking University, China",author,formsOK,paperOK
+2,Optimizing and Auto-Tuning Scale-Free Sparse Matrix-Vector Multiplication on Intel Xeon Phi,Huynh Phung Huynh,huynhph@ihpc.a-star.edu.sg,"Institute of High Performance Computing, A*STAR, Singapore",author,formsOK,paperOK
+2,Optimizing and Auto-Tuning Scale-Free Sparse Matrix-Vector Multiplication on Intel Xeon Phi,Xibai Li,lixibai2@126.com,"Peking University, China",author,formsOK,paperOK
+2,Optimizing and Auto-Tuning Scale-Free Sparse Matrix-Vector Multiplication on Intel Xeon Phi,Rick Siow Mong Goh,gohsm@ihpc.a-star.edu.sg,"Institute of High Performance Computing, A*STAR, Singapore",author,formsOK,paperOK
+3,Improving GPGPU Energy-Efficiency through Concurrent Kernel Execution and DVFS,Qing Jiao,a0095637@nus.edu.sg,"School of Computing, National University of Singapore, Singapore.",contact_author,formsOK,paperOK
+3,Improving GPGPU Energy-Efficiency through Concurrent Kernel Execution and DVFS,Mian Lu,lum@ihpc.a-star.edu.sg,"A*STAR Institute of High Performance Computing, Singapore.",contact_author,formsOK,paperOK
+3,Improving GPGPU Energy-Efficiency through Concurrent Kernel Execution and DVFS,Huynh Phung Huynh,huynhph@ihpc.a-star.edu.sg,"A*STAR Institute of High Performance Computing, Singapore.",author,formsOK,paperOK
+3,Improving GPGPU Energy-Efficiency through Concurrent Kernel Execution and DVFS,Tulika Mitra,tulika@comp.nus.edu.sg,"School of Computing, National University of Singapore, Singapore.",author,formsOK,paperOK
+3,Improving GPGPU Energy-Efficiency through Concurrent Kernel Execution and DVFS,,jqphd@hotmail.com,,contact_only,formsOK,paperOK
+6,"Branch Prediction and the Performance of Interpreters - Don't Trust Folklore",Erven Rohou,erven.rohou@inria.fr,Inria,contact_author,formsOK,paperOK
+6,"Branch Prediction and the Performance of Interpreters - Don't Trust Folklore",Bharath Narasimha Swamy,bharath.narasimha_swamy@inria.fr,Inria,contact_author,formsOK,paperOK
+6,"Branch Prediction and the Performance of Interpreters - Don't Trust Folklore","André Seznec",seznec@irisa.fr,Inria,contact_author,formsOK,paperOK
+9,A Parallel Abstract Interpreter for JavaScript,Kyle Dewey,kyledewey@cs.ucsb.edu,University of California Santa Barbara,author,formsOK,paperA
+9,A Parallel Abstract Interpreter for JavaScript,Vineeth Kashyap,vineeth@cs.ucsb.edu,University of California Santa Barbara,contact_author,formsOK,paperA
+9,A Parallel Abstract Interpreter for JavaScript,Ben Hardekopf,benh@cs.ucsb.edu,University of California Santa Barbara,author,formsOK,paperA
+13,Approximating Flow-Sensitive Pointer Analysis Using Frequent Itemset Mining,Vaivaswatha Nagaraj,vaivaswatha@gmail.com,"Indian Institute of Science, Bangalore",contact_author,formsOK,paperOK
+13,Approximating Flow-Sensitive Pointer Analysis Using Frequent Itemset Mining,R. Govindarajan,govind@serc.iisc.in,"Indian Institute of Science, Bangalore",author,formsOK,paperOK
+14,"EMEURO: A Framework for Generating Multi-Purpose Accelerators via Deep Learning",Lawrence McAfee,lcmcafee@stanford.edu,Stanford University,author,formsOK,paperOK
+14,"EMEURO: A Framework for Generating Multi-Purpose Accelerators via Deep Learning",Kunle Olukotun,kunle@stanford.edu,Stanford University,author,formsOK,paperOK
+14,"EMEURO: A Framework for Generating Multi-Purpose Accelerators via Deep Learning",,lawrence.mcafee@gmail.com,,contact_only,formsOK,paperOK
+15,Optimizing Binary Translation for Dynamically Generated Code,Byron Hawkins,byronh@uci.edu,"University of California, Irvine",author,formsOK,paperOK
+15,Optimizing Binary Translation for Dynamically Generated Code,Brian Demsky,bdemsky@uci.edu,"University of California, Irvine",author,formsOK,paperOK
+15,Optimizing Binary Translation for Dynamically Generated Code,Derek Bruening,bruening@google.com,"Google, Inc.",contact_author,formsOK,paperOK
+15,Optimizing Binary Translation for Dynamically Generated Code,Qin Zhao,zhaoqin@google.com,"Google, Inc.",author,formsOK,paperOK
+15,Optimizing Binary Translation for Dynamically Generated Code,,byron@hawkinssoftware.net,,contact_only,formsOK,paperOK
+24,Relaxing Program Semantics to Unleash Parallelization,Simone Campanoni,xan@eecs.harvard.edu,Harvard University,contact_author,formsOK,paperOK
+24,Relaxing Program Semantics to Unleash Parallelization,Glenn Holloway,holloway@seas.harvard.edu,Harvard University,author,formsOK,paperOK
+24,Relaxing Program Semantics to Unleash Parallelization,Gu-Yeon Wei,guyeon@eecs.harvard.edu,Harvard University,author,formsOK,paperOK
+24,Relaxing Program Semantics to Unleash Parallelization,David Brooks,dbrooks@eecs.harvard.edu,Harvard University,author,formsOK,paperOK
+27,Snapshot-based Loading-Time Acceleration for Web Applications,JinSeok Oh,jjingoh@altair.snu.ac.kr,Seoul National University,contact_author,formsOK,paperOK
+27,Snapshot-based Loading-Time Acceleration for Web Applications,Soo-Mook Moon,smoon@snu.ac.kr,Seoul National University,author,formsOK,paperOK
+29,Getting in Control of Your Control Flow with Control-Data Isolation,William Arthur,warthur@umich.edu,University of Michigan,contact_author,formsOK,paperOK
+29,Getting in Control of Your Control Flow with Control-Data Isolation,Ben Mehne,bmehne@umich.edu,University of California - Berkeley,author,formsOK,paperOK
+29,Getting in Control of Your Control Flow with Control-Data Isolation,Reetuparna Das,reetudas@umich.edu,University of Michigan,author,formsOK,paperOK
+29,Getting in Control of Your Control Flow with Control-Data Isolation,Todd Austin,austin@umich.edu,University of Michigan,author,formsOK,paperOK
+40,Checking Correctness of Code Generator Architecture Specifications,Niranjan Hasabnis,nhasabni@cs.stonybrook.edu,Stony Brook University,contact_author,formsOK,paperOK
+40,Checking Correctness of Code Generator Architecture Specifications,R. Sekar,sekar@seclab.cs.sunysb.edu,Stony Brook University,author,formsOK,paperOK
+40,Checking Correctness of Code Generator Architecture Specifications,Rui Qiao,qiaoruiwhu@gmail.com,Stony Brook University,contact_author,formsOK,paperOK
+40,Checking Correctness of Code Generator Architecture Specifications,,nhasabni@cs.sunysb.edu,,contact_only,formsOK,paperOK
+41,"HERMES: A Fast Cross-ISA Binary Translator with Post-Optimization",Xiaochun Zhang,zhangxiaochun@ict.ac.cn,"Institute of Computing Technology, Chinese Academy of Science",contact_author,formsOK,paperOK
+41,"HERMES: A Fast Cross-ISA Binary Translator with Post-Optimization",Qi Guo,qguo1@andrew.cmu.edu,Carnegie Mellon University,contact_author,formsOK,paperOK
+41,"HERMES: A Fast Cross-ISA Binary Translator with Post-Optimization",Yunji Chen,,"Institute of Computing Technology, Chinese Academy of Science",author,formsOK,paperOK
+41,"HERMES: A Fast Cross-ISA Binary Translator with Post-Optimization",Tianshi Chen,,"Institute of Computing Technology, Chinese Academy of Science",author,formsOK,paperOK
+41,"HERMES: A Fast Cross-ISA Binary Translator with Post-Optimization",Weiwu Hu,,"Institute of Computing Technology, Chinese Academy of Science",author,formsOK,paperOK
+60,Characterizing and Enhancing Global Memory Data Coalescing on GPU,Naznin Fauzia,fauzia.1@buckeyemail.osu.edu,The Ohio State University,contact_author,formsOK,paperOK
+60,Characterizing and Enhancing Global Memory Data Coalescing on GPU,Louis-Noel Pouchet,louisnoel.pouchet@gmail.com,The Ohio State University,contact_author,formsOK,paperOK
+60,Characterizing and Enhancing Global Memory Data Coalescing on GPU,P Sadayappan,saday@cse.ohio-state.edu,The Ohio State University,contact_author,formsOK,paperOK
+64,"MemorySanitizer: fast detector of uninitialized memory use in C++",Evgeniy Stepanov,eugenis@google.com,Google,contact_author,formsOK,paperA
+64,"MemorySanitizer: fast detector of uninitialized memory use in C++",Konstantin Serebryany,kcc@google.com,Google,contact_author,formsOK,paperA
+65,Data Provenance Tracking for Concurrent Programs,Brandon Lucia,blucia@gmail.com,Microsoft Research,contact_author,formsOK,paperOK
+65,Data Provenance Tracking for Concurrent Programs,Luis Ceze,luisceze@cs.washington.edu,University of Washington,author,formsOK,paperOK
+70,"PSLP: Padded SLP automatic vectorization",Vasileios Porpodas,vp331@cl.cam.ac.uk,University of Cambridge,contact_author,formsOK,paperOK
+70,"PSLP: Padded SLP automatic vectorization",Alberto Magni,a.magni@sms.ed.ac.uk,University of Edinburgh,author,formsOK,paperOK
+70,"PSLP: Padded SLP automatic vectorization",Timothy M. Jones,timothy.jones@cl.cam.ac.uk,University of Cambridge,author,formsOK,paperOK
+81,"Scalable Conditional Induction Variable (CIV) Analysis",Cosmin E. Oancea,cosmin.oancea@diku.dk,University of Copenhagen,contact_author,formsOK,paperOK
+81,"Scalable Conditional Induction Variable (CIV) Analysis",Lawrence Rauchwerger,rwerger@cse.tamu.edu,"Texas A&M University",contact_author,formsOK,paperOK
+85,Resource Aware Concurrent Start for Stencil Applications,Sunil Shrestha,sunil@udel.edu,University of Delaware,contact_author,formsOK,paperOK
+85,Resource Aware Concurrent Start for Stencil Applications,Joseph Manzano,joseph.manzano@pnnl.gov,Pacific Northwest National Laboratory,contact_author,formsOK,paperOK
+85,Resource Aware Concurrent Start for Stencil Applications,Andres Marquez,andres.marquez@pnnl.gov,Pacific Northwest National Laboratory,author,formsOK,paperOK
+85,Resource Aware Concurrent Start for Stencil Applications,John Feo,john.feo@pnnl.gov,Pacific Northwest National Laboratory,author,formsOK,paperOK
+85,Resource Aware Concurrent Start for Stencil Applications,Guang R. Gao,ggao@capsl.udel.edu,University of Delaware,author,formsOK,paperOK
+90,A Graph-Based Higher-Order Intermediate Representation,"Roland Leißa",leissa@cs.uni-saarland.de,Saarland University,contact_author,formsOK,paperA
+90,A Graph-Based Higher-Order Intermediate Representation,"Marcel Köster",koester@cs.uni-saarland.de,Saarland University,author,formsOK,paperA
+90,A Graph-Based Higher-Order Intermediate Representation,Sebastian Hack,hack@cs.un-saarland.de,Saarland University,author,formsOK,paperA
+105,Optimizing the flash-RAM energy trade-off in deeply embedded systems,James Pallister,james.pallister@bristol.ac.uk,University of Bristol,contact_author,formsOK,paperOK
+105,Optimizing the flash-RAM energy trade-off in deeply embedded systems,Kerstin Eder,kerstin.eder@bristol.ac.uk,University of Bristol,contact_author,formsOK,paperOK
+105,Optimizing the flash-RAM energy trade-off in deeply embedded systems,Simon J. Hollis,simon.hollis@bristol.ac.uk,University of Bristol,contact_author,formsOK,paperOK
+106,"On Performance Debugging of Unnecessary Lock Contentions on Multicore Processors: A Replay-based Approach",Long Zheng,longzh@hust.edu.cn,Huazhong University of Science and Technology,author,formsOK,paperOK
+106,"On Performance Debugging of Unnecessary Lock Contentions on Multicore Processors: A Replay-based Approach",Xiaofei Liao,xfliao@hust.edu.cn,Huazhong University of Science and Technology,contact_author,formsOK,paperOK
+106,"On Performance Debugging of Unnecessary Lock Contentions on Multicore Processors: A Replay-based Approach",Bingsheng He,BSHE@ntu.edu.sg,Nanyang Technological University,author,formsOK,paperOK
+106,"On Performance Debugging of Unnecessary Lock Contentions on Multicore Processors: A Replay-based Approach",Song Wu,wusong@hust.edu.cn,Huazhong University of Science and Technology,author,formsOK,paperOK
+106,"On Performance Debugging of Unnecessary Lock Contentions on Multicore Processors: A Replay-based Approach",Hai Jin,hjin@hust.edu.cn,Huazhong University of Science and Technology,contact_author,formsOK,paperOK
+111,Reactive Tiling,Jithendra Srinivas,jithendra@cse.psu.edu,Penn State,author,formsOK,paperOK
+111,Reactive Tiling,Wei Ding,wding109@gmail.com,Penn State,contact_author,formsOK,paperOK
+111,Reactive Tiling,Mahmut Kandemir,kandemir@cse.psu.edu,Penn State,contact_author,formsOK,paperOK
+112,Locality-Centric Thread Scheduling for Bulk-synchronous Programming Models on CPU Architectures,Hee-Seok Kim,kim868@illinois.edu,University of Illinois at Urbana-Champaign,contact_author,formsOK,paperA
+112,Locality-Centric Thread Scheduling for Bulk-synchronous Programming Models on CPU Architectures,Izzat El Hajj,elhajj2@illinois.edu,University of Illinois at Urbana-Champaign,contact_author,formsOK,paperA
+112,Locality-Centric Thread Scheduling for Bulk-synchronous Programming Models on CPU Architectures,John Stratton,stratton@multicorewareinc.com,MulticoreWare Inc.,contact_author,formsOK,paperA
+112,Locality-Centric Thread Scheduling for Bulk-synchronous Programming Models on CPU Architectures,Steven Lumetta,lumetta@illinois.edu,University of Illinois at Urbana-Champaign,contact_author,formsOK,paperA
+112,Locality-Centric Thread Scheduling for Bulk-synchronous Programming Models on CPU Architectures,Wen-mei Hwu,w-hwu@illinois.edu,University of Illinois at Urbana-Champaign,contact_author,formsOK,paperA
+113,Automatic Data Placement into GPU On-chip Memory Resources,Chao Li,cli17@ncsu.edu,North Carolina State University,contact_author,formsOK,paperOK
+113,Automatic Data Placement into GPU On-chip Memory Resources,Yi Yang,yyang@nec-labs.com,NEC labs,contact_author,formsOK,paperOK
+113,Automatic Data Placement into GPU On-chip Memory Resources,Huiyang Zhou,hzhou@ncsu.edu,North Carolina State University,author,formsOK,paperOK
