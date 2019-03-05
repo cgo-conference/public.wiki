@@ -1,3 +1,4 @@
-*  [NSF grants](HOWTOs/How-to-NSF)
-*  [General Chair](HOWTOs/How-to-GC)
+*  [NSF grants](HOWTOs/How-to-NSF.md)
+*  [General Chair](HOWTOs/How-to-GC.md)
+
 
