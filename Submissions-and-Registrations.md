@@ -13,7 +13,7 @@
 2013|Shenzhen, China|211|117|148|33
 2014|Orlando|106|103|146|29
 2015|San Francisco|204|88|113|24
-2016|Barcelona, Spain|207|108|?|25
+2016|Barcelona, Spain|207|108|136|25
 2017|Austin|180|114|149|26
 2018|Vienna, Austria|146|105|162|30
 2019|Washington DC|?|70|104|21
