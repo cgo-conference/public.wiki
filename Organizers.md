@@ -1,3 +1,9 @@
+## 2020 - San Diego
+
+* **General Chairs:** Lingjia Tang (University of Michigan) and Jason Mars (University of Michigan)
+* **Program Chairs:** Jingling Xue (UNSW) and Peng Wu (Huawei)
+* **Artifact Evaluation Chair:** Michel Steuwer (University of Glasgow) 
+
 ## 2019 - Washington DC
 
 * **General Chair:** Mahmut Taylan Kandemir (Penn State)
