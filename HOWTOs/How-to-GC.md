@@ -65,7 +65,7 @@ banquet (usually on Monday or Tuesday);
 if you organize a poster session, it's really good to plan for drinks, as it motivates people to come and keeps them in the room;
 drinks for the business meeting, it helps lighten up the atmosphere;
 and make sure you keep the SC happy with drinks and food for the private SC meeting :-)
-Internet connection: Make sure it will be provided for free or include it in your contract, you don't want to ask your attendees to pay for Internet connection.
+* Internet connection: Make sure it will be provided for free or include it in your contract, you don't want to ask your attendees to pay for Internet connection.
 * Hotel rooms: The key negotiation is how many room nights you pledge to buy. Beware that if you fill less than that, you will still have to pay for them. It can become a major issue for your budget if attendance is low. It might be worth planning for a conservative estimate of the number of room nights, and identifying a number of close-by hotels in case attendance is greater than expected. An alternative is to separate the venue and the hotel rooms.
 
 Pitfalls: 
@@ -183,7 +183,7 @@ The accepted papers and workshops/tutorials are known, you can now prepare the s
 ## M-4: Open registrations
 
 As soon as the PC is done, you can open registrations. You should not delay them beyond M-4 though: in some companies and institutions, they sometimes need to plan ahead of time.
-The now established policy at CGO is that corporate sponsors receive no free registration. 1 full (conference + workshops/tutorials) registration is granted to workshops/tutorials organizers to thank them for their efforts.
+The now established policy at CGO is that corporate sponsors receive no free registration. 1 workshops/tutorials registration is granted to workshops/tutorials organizers to thank them for their efforts.
 
 Pitfalls:
 * Corporate sponsors will most likely ask for free registrations; stay courteous but firm about it (what is the point of having corporate sponsorships if it's eaten by free registrations ?).
