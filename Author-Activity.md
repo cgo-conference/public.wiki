@@ -5,18 +5,18 @@
 5. Mahmut T. Kandemir: 9 papers: 2016 2015 2013 2012 2011x2 2007 2006 2005 
 6. Youfeng Wu: 9 papers: 2014 2013 2011x2 2010 2007x2 2006 2004 
 7. Michael F. P. O'Boyle: 8 papers: 2017 2016 2014 2013x2 2009 2007 2006 
-8. Cheng Wang 0013: 8 papers: 2014 2013 2011x2 2010 2007x2 2006 
+8. Cheng Wang: 8 papers: 2014 2013 2011x2 2010 2007x2 2006 
 9. Derek Bruening: 7 papers: 2015 2013 2011 2010 2006 2005 2003 
 10. Pen-Chung Yew: 7 papers: 2012 2010x2 2009 2005x2 2003 
 11. Fernando Magno Quint&#227;o Pereira: 7 papers: 2018 2017 2016x2 2013x2 2009 
-12. Xu Liu 0001: 7 papers: 2018x3 2016x2 2014 2011 
+12. Xu Liu: 7 papers: 2018x3 2016x2 2014 2011 
 13. Saman P. Amarasinghe: 7 papers: 2011 2010 2007 2005x3 2003 
 14. R. Govindarajan: 7 papers: 2017 2015 2014 2013 2012 2009 2008 
 15. Easwaran Raman: 6 papers: 2011 2008x2 2007 2005 2004 
 16. Neil Vachharajani: 6 papers: 2011 2010x2 2008 2005 2003 
-17. Xiaobing Feng 0002: 6 papers: 2018 2013 2011 2010x2 2009 
+17. Xiaobing Feng: 6 papers: 2018 2013 2011 2010x2 2009 
 18. Kunle Olukotun: 5 papers: 2016 2015 2014 2011 2003 
-19. Albert Cohen 0001: 5 papers: 2014 2013 2011x2 2007 
+19. Albert Cohen: 5 papers: 2014 2013 2011x2 2007 
 20. Sebastian Hack: 5 papers: 2018 2017 2015 2011 2008 
 21. John Cavazos: 5 papers: 2013 2012 2011 2007 2006 
 22. Markus P&#252;schel: 5 papers: 2018x2 2016 2014 2009 
@@ -29,13 +29,13 @@
 29. David Xinliang Li: 4 papers: 2017 2016 2011 2010 
 30. Vijay Sundaresan: 4 papers: 2013 2008 2006 2005 
 31. P. Sadayappan: 4 papers: 2015 2014 2011 2010 
-32. Rajiv Gupta 0001: 4 papers: 2014 2013 2004 2003 
+32. Rajiv Gupta: 4 papers: 2014 2013 2004 2003 
 33. Bruce R. Childers: 4 papers: 2009 2007 2005 2003 
 34. Chandra Krintz: 4 papers: 2007 2006 2005 2003 
 35. Chenggang Wu: 4 papers: 2014 2011 2010 2009 
 36. Tipp Moseley: 4 papers: 2016 2013 2009 2007 
 37. Ali-Reza Adl-Tabatabai: 4 papers: 2014 2008 2007 2004 
-38. Zheng Wang 0001: 4 papers: 2017x2 2013x2 
+38. Zheng Wang: 4 papers: 2017x2 2013x2 
 39. Craig B. Zilles: 4 papers: 2008x2 2005 2004 
 40. Edson Borin: 4 papers: 2011x2 2010 2006 
 41. Kim M. Hazelwood: 4 papers: 2007 2006 2004 2003 
@@ -47,7 +47,7 @@
 47. Guang R. Gao: 4 papers: 2015 2010 2004x2 
 48. Mary W. Hall: 4 papers: 2014 2005x2 2004 
 49. Dhruva R. Chakrabarti: 4 papers: 2011 2006x2 2004 
-50. Peng Wu 0001: 4 papers: 2014 2011 2009 2005 
+50. Peng Wu: 4 papers: 2014 2011 2009 2005 
 51. Jialu Huang: 3 papers: 2013 2012 2010 
 52. Tobias Grosser: 3 papers: 2018 2017 2014 
 53. Matthew J. Thazhuthaveetil: 3 papers: 2009 2007 2005 
@@ -56,7 +56,7 @@
 56. Michael D. Bond: 3 papers: 2017 2005 2004 
 57. Louis-No&#235;l Pouchet: 3 papers: 2015 2011 2007 
 58. Ben Hardekopf: 3 papers: 2015 2014 2011 
-59. Lei Wang 0004: 3 papers: 2011 2010 2009 
+59. Lei Wang: 3 papers: 2011 2010 2009 
 60. Jack W. Davidson: 3 papers: 2007 2006 2003 
 61. Shiliang Hu: 3 papers: 2011 2010 2004 
 62. Lieven Eeckhout: 3 papers: 2010 2008 2006 
@@ -73,7 +73,7 @@
 73. Manish Vachharajani: 3 papers: 2010x2 2003 
 74. Y. N. Srikant: 3 papers: 2009 2007 2005 
 75. R. Sekar: 3 papers: 2015 2012 2008 
-76. Jun Liu 0008: 3 papers: 2012 2011x2 
+76. Jun Liu: 3 papers: 2012 2011x2 
 77. Todd M. Austin: 3 papers: 2015 2013 2011 
 78. James Tuck: 3 papers: 2012 2011 2010 
 79. Xipeng Shen: 3 papers: 2013 2010 2009 
@@ -100,12 +100,12 @@
 100. Jos&#233; Nelson Amaral: 3 papers: 2011 2009 2007 
 101. Wei Ding: 3 papers: 2015 2013 2011 
 102. Brian T. Lewis: 3 papers: 2016 2014 2004 
-103. Xiangyu Zhang 0001: 3 papers: 2009 2004 2003 
+103. Xiangyu Zhang: 3 papers: 2009 2004 2003 
 104. Alexandra Jimborean: 3 papers: 2017x2 2014 
 105. Frank Mueller: 3 papers: 2013 2012 2003 
 106. David Black-Schaffer: 3 papers: 2014 2013 2012 
 107. Magnus Sj&#228;lander: 2 papers: 2017 2013 
-108. Naveen Kumar 0002: 2 papers: 2009 2003 
+108. Naveen Kumar: 2 papers: 2009 2003 
 109. Raksit Ashok: 2 papers: 2011 2010 
 110. Guilin Chen: 2 papers: 2007 2005 
 111. Sandya Mannarswamy: 2 papers: 2007 2006 
@@ -132,7 +132,7 @@
 132. Shin-Ming Liu: 2 papers: 2006 2004 
 133. Mauricio J. Serrano: 2 papers: 2009 2008 
 134. Josep M. Codina: 2 papers: 2007x2 
-135. Hai Jin 0001: 2 papers: 2018 2015 
+135. Hai Jin: 2 papers: 2018 2015 
 136. Kenneth Hoste: 2 papers: 2010 2008 
 137. Timothy Garnett: 2 papers: 2006 2003 
 138. Daniel M. Lavery: 2 papers: 2003x2 
@@ -180,7 +180,7 @@
 180. Jiwei Lu: 2 papers: 2006 2005 
 181. Subhajit Roy: 2 papers: 2013 2009 
 182. Kapil Vaswani: 2 papers: 2007 2005 
-183. Qiang Zeng 0001: 2 papers: 2018 2014 
+183. Qiang Zeng: 2 papers: 2018 2014 
 184. Nathan Clark: 2 papers: 2007 2004 
 185. Rei Odaira: 2 papers: 2010 2005 
 186. Wei-Yu Chen: 2 papers: 2018 2007 
@@ -192,11 +192,11 @@
 192. Roni Rosner: 2 papers: 2010 2004 
 193. C&#233;dric Bastoul: 2 papers: 2016 2007 
 194. Gu-Yeon Wei: 2 papers: 2015 2012 
-195. Bo Huang 0002: 2 papers: 2007 2006 
+195. Bo Huang: 2 papers: 2007 2006 
 196. Dirk Grunwald: 2 papers: 2009 2007 
 197. Chen Ding: 2 papers: 2013 2009 
 198. Vasileios Spiliopoulos: 2 papers: 2017 2014 
-199. Yun Zhang 0005: 2 papers: 2012 2010 
+199. Yun Zhang: 2 papers: 2012 2010 
 200. Dacong Yan: 2 papers: 2014x2 
 201. Tong Chen: 2 papers: 2008 2003 
 202. Vineeth Kashyap: 2 papers: 2015 2014 
@@ -210,7 +210,7 @@
 210. Guei-Yuan Lueh: 2 papers: 2018 2006 
 211. James E. Smith: 2 papers: 2004x2 
 212. Enric Gibert: 2 papers: 2014 2003 
-213. Bo Wu 0002: 2 papers: 2017 2013 
+213. Bo Wu: 2 papers: 2017 2013 
 214. Ho-Seop Kim: 2 papers: 2007 2003 
 215. Priya Nagpurkar: 2 papers: 2006 2005 
 216. Michael Franz: 2 papers: 2013 2010 
@@ -224,7 +224,7 @@
 224. Edward S. Davidson: 2 papers: 2004 2003 
 225. Ramesh Peri: 2 papers: 2009 2007 
 226. Milind Chabbi: 2 papers: 2014 2012 
-227. Long Zheng 0003: 2 papers: 2018 2015 
+227. Long Zheng: 2 papers: 2018 2015 
 228. Doug Simon: 2 papers: 2018 2013 
 229. Uma Srinivasan: 2 papers: 2009 2004 
 230. Santosh Pande: 2 papers: 2006 2005 
@@ -263,7 +263,7 @@
 263. Onur Mutlu: 2 papers: 2007 2006 
 264. William Arthur: 2 papers: 2015 2013 
 265. Sudhakar Yalamanchili: 2 papers: 2014 2012 
-266. James E. Smith 0001: 2 papers: 2004 2003 
+266. James E. Smith: 2 papers: 2004 2003 
 267. David Gregg: 2 papers: 2018 2010 
 268. Marius Pirvu: 2 papers: 2013 2011 
 269. Vitor Paisante: 2 papers: 2017 2016 
