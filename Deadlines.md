@@ -21,5 +21,7 @@
 | 2003 San Francisco | |  |  |  | Mar 23 - 26, 2003 | 
 
 * co-located with HPCA, PPoPP and CC
+
 ** co-located with HPCA and PPoPP
+
 *** co-located with PPoPP
