@@ -1,4 +1,4 @@
-| CGO | M E[L] | SM E[L] (1) | NM E[L] | SNM E[L] |
+| CGO | M E[L] | SLRM E[L] | NM E[L] | SNM E[L] |
 |---|---|---|---|---|
 | 2019 Washington DC | $720 [$864] | $504[$605] | $864[$1037] | $605[$726] |
 | 2018 Vienna | €495 [€605] | €319[€363] | €594[€704] | €363[€407] |
@@ -19,9 +19,8 @@
 | 2003 San Francisco | | | | |
 
 * M - IEEE/ACM member
-* SM - IEEE/ACM student member
+* SLRM - IEEE/ACM student/lifetime/retired member
 * NM - non-member
 * SNM - student non-member
-* E - early
-* L - late
-* 1 student rate includes lifetime and retired members
+* E - early registration rate
+* L - late registration rate
