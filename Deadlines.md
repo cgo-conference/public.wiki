@@ -9,7 +9,7 @@
 | 2015 San Francisco (2) | Aug 29, 2014 | Sept 5, 2014 | Nov 3, 2014 | Jan 11, 2015 | Feb 7 - 11, 2015 | 
 | 2014 Orlando (2) | Sept 6, 2013 | Sept 13, 2013 | Nov 8, 2013 | Jan 17, 2014 | Feb 15 - 19, 2014 | 
 | 2013 Shenzhen (2) | Sept 6, 2012 | Sept 12, 2012 | Oct 31, 2012 | Feb 2, 2013 | Feb 23 - 27, 2013 |
-| 2012 San Jose | Sept 13, 2011 | Sept 20, 2011 | Nov 1, 2011 | ? | Mar 31 - Apr 4, 2012 | 
+| 2012 San Jose | Sept 13, 2011 | Sept 20, 2011 | Nov 1, 2011 | Mar 9, 2012 | Mar 31 - Apr 4, 2012 | 
 | 2011 Chamonix | Sept 15, 2010 | Sept 22, 2010 | Nov 10, 2010 | Mar 11, 2011 | Apr 2 - 6, 2011 | 
 | 2010 Toronto | Sept 3, 2009 | Sept 10, 2009 | Nov 11, 2009 | Apr 5, 2010 | Apr 24 - 28, 2010 |
 | 2009 Seattle | Sept 12, 2008 | Sept 19, 2008 | Nov 12, 2008 | Mar 2, 2009 | Mar 22 - 25, 2009 | 
