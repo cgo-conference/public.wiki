@@ -1,4 +1,4 @@
-| CGO | Member Early/Late | Student/Lifetime/Retired Member Early/Late |
+| CGO | Member E/L | Student Member E/L (1) |
 |---|---|---|
 | 2019 Washington DC | $720/$864 | $504/$605 |
 | 2018 Vienna | €495/€605 | €319/€363 |
@@ -10,3 +10,5 @@
 | 2012 San Jose | ? | ? |
 | 2011 Chamonix | $491/$654 | $327/$360 |
 | 2010 Toronto | $550/650 | $325/$350 |
+
+* 1 student rate includes lifetime and retired members
