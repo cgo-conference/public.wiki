@@ -14,3 +14,5 @@
 | 2010 Toronto | Sept 3, 2009 | Sept 10, 2009 | Nov 11, 2009 | Apr 5, 2010 | Apr 24 - 28, 2010 |
 | 2009 Seattle | Sept 12, 2008 | Sept 19, 2008 | Nov 12, 2008 | Mar 2, 2009 | Mar 22 - 25, 2009 | 
 | 2008 Boston | Sept 7, 2007 | Sept 14, 2007 | Nov 9, 2007 | ? | Apr 6 - 9, 2008 | 
+| 2007 San Jose | Sept 8, 2006 | Sept 15, 2006 | Nov 8, 2006 | ? | Mar 11 - 14, 2007 | 
+| 2006 New York | Sept 9, 2005 | Sept 16, 2005 | Nov ?, 2005 | Feb 24, 2006 | Mar 26 - 29, 2006 | 
