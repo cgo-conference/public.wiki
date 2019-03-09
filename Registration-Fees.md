@@ -1,4 +1,5 @@
 | CGO | Member Early/Late | Student/Lifetime/Retired Member Early/Late |
+|---|---|---|
 | 2019 Washington DC | $720/$864 | $504/$605 |
 | 2018 Vienna | €495/€605 | €319/€363 |
 | 2017 Austin | $589/$707 | $324/389 |
