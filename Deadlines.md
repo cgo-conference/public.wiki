@@ -20,6 +20,6 @@
 | 2004 Palo Alto | |  | mid-Nov, 2003 | Feb 21, 2004 | Mar 21 - 24, 2004 | 
 | 2003 San Francisco | |  |  |  | Mar 23 - 26, 2003 | 
 
-1 co-located with HPCA, PPoPP and CC
-2 co-located with HPCA and PPoPP
-3 co-located with PPoPP
+* 1 co-located with HPCA, PPoPP and CC
+* 2 co-located with HPCA and PPoPP
+* 3 co-located with PPoPP
