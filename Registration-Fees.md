@@ -10,5 +10,12 @@
 | 2012 San Jose | ? | ? |
 | 2011 Chamonix | $491/$654 | $327/$360 |
 | 2010 Toronto | $550/650 | $325/$350 |
+| 2009 Seattle | | |
+| 2008 Boston | | |
+| 2007 San Jose (3) | | |
+| 2006 New York (3) | | |
+| 2005 San Jose | | | 
+| 2004 Palo Alto | | |
+| 2003 San Francisco | | |
 
 * 1 student rate includes lifetime and retired members
