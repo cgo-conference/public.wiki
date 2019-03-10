@@ -22,6 +22,7 @@ Statistics
 Awards
 * [Best Paper Awards](Best-Paper-Awards)
 * [Test of Time Awards](Test-of-Time-Awards)
+* [Best Student Presentation Awards](Best-Student-Presentation-Awards)
 
 Access policy (owners: can send invitations, collaborators: can create/edit/delete pages):
 * SC members are owners.
