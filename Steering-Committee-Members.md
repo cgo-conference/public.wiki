@@ -39,7 +39,7 @@
 | Uma Srinivasan |  | | |  | | PC | |   | | | | |
 | Greg Steffan |  | | |  | | | | | GC | | | |
 | David Tarditi |  | | |  | | | | | | GC | | |
-| Olivier Temam |  | | SC | SC | SC | RE | EL | GC | | | | |
+| Olivier Temam |  | | SC | SC | SC | X | EL | GC | | | | |
 | Chenggang Wu  |  | | | | | GC | | | | | | |
 | Youfeng Wu  |  | | PC | | | | | | | | | |
 | Ben Zorn |  | | | | | SC | SC | SC | RE | X | RE | X | EL |
