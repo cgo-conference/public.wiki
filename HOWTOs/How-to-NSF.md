@@ -2,7 +2,7 @@
 
 * Need a US university that does not charge to take responsibility for the NSF grant. They will apply for it and handle reimbursing students after the conference for their travel.
 * The NSF grant is only available to students at US universities. Note the student does not have to be a US citizen but they must be enrolled at a US university.
-* Need a chair across CGO/HPCA/PPoPP conferences who will handle the interaction with the institution. Preferably this person is at the same institution that will apply for the grant.
+* Need a chair across CGO/HPCA/PPoPP conferences who will handle the interaction with the institution that is managing the grant. By necessity this person should be at the same institution that is applying for the funding.
 * Typical amount: $30,000 or $10,000 per conference
 * Ratio per conference: split equally 1/3 among CGO/HPCA/PPoPP
 * Traditionally applied for by CGO for all conferences
