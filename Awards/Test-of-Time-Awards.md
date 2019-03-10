@@ -1,0 +1,12 @@
+| Year | Paper |
+|---|---|
+| 2019 | [Automatic Feature Generation for Machine Learning Based Optimizing Compilation](https://ieeexplore.ieee.org/document/4907653) |
+| 2018 | [Program Optimization Space Pruning for a Multithreaded GPU](https://dl.acm.org/citation.cfm?id=1356084) |
+| 2017 | [Rapidly Selecting Good Compiler Optimizations using Performance Counters](https://dl.acm.org/citation.cfm?id=1252540) |
+| 2016 | [BIRD: Binary Interpretation using Runtime Disassembly](https://ieeexplore.ieee.org/document/1611554/) |
+| 2015 | [SWIFT: Software Implemented Fault Tolerance](https://ieeexplore.ieee.org/document/1402092) |
+| 2014 | [LLVM: A Compilation Framework for Lifelong Program Analysis & Transformation](https://ieeexplore.ieee.org/document/1281665) |
+| 2013 | [An Infrastructure for Adaptive Dynamic Optimization](https://dl.acm.org/citation.cfm?id=776290) |
+
+
+

@@ -1,0 +1,82 @@
+## 2020 San Diego
+
+| Position | Organizer | Institution |
+|---|---|---|
+| General Chair | Lingjia Tang | University of Michigan |
+| General Chair | Jason Mars | University of Michigan |
+| Program Chair | Jingling Xue | UNSW |
+| Program Chair | Peng Wu | Huawei |
+| Finance Chair | TBD | |
+| Workshop & Tutorials Chair | TBD | |
+| Registration Chair | TBD | |
+| Sponsorship Chair | TBD | |
+| Proceedings Chair | TBD | |
+| Publicity Chair | TBD | |
+| Students Chair | TBD | |
+| ACM SRC Chair | TBD | |
+| Artifact Evaluation Chair | Michel Steuwer | University of Glasgow |
+| Web Chair | TBD | |
+
+## 2019 Washington DC
+
+| Position | Organizer | Institution |
+|---|---|---|
+| General Chair | Mahmut Taylan Kandemir | Penn State |
+| Program Chair | Tipp Moseley  | Google |
+| Program Chair | Alexandra Jimborean | Uppsala University |
+| Finance Chair | Zheng Zhang | Rutgers University |
+| Workshop & Tutorials Chair | Xipeng Shen | North Carolina State University |
+| Registration Chair | Mila Dalla Preda | University of Verona |
+| Sponsorship Chair | Zehra Sura | IBM |
+| Proceedings Chair | Jennifer Sartor | Vrije Universiteit Brussel and Ghent University |
+| Publicity Chair | Adwait Jog | The College of William and Mary |
+| Students Chair | Jack Sampson | Penn State |
+| ACM SRC Chair | Jagadish Kotra | AMD |
+| Artifact Evaluation Chair | Bruce Childers | University of Pittsburgh |
+| Artifact Evaluation Chair | Luis Oliveria | University of Pittsburgh |
+| Artifact Evaluation Chair | Michel Steuwer | University of Glasgow |
+| Web Chair | Gang Tan | Penn State |
+
+## 2018 Vienna
+
+| Position | Organizer | Institution |
+|---|---|---|
+| General Chair | Markus Schordan | Lawrence Livermore National Laboratory |
+| Program Chair | Teresa Johnson | Google |
+| Program Chair | Michael O'Boyle | University of Edinburgh |
+| Finance Chair | Jack W. Davidson | University of Virginia |
+| Workshop & Tutorials Chair | Stephen Siegel | University of Delaware |
+| Registration Chair | Mila Dalla Preda | University of Verona |
+| Sponsorship Chair | Aaron Smith | Microsoft Research  |
+| Proceedings Chair | Alexandra Jimborean | Uppsala University |
+| Publicity Chair | Franz Franchetti | Carnegie Mellon University |
+| Students Chair | Ronald Mak | San Jose State University |
+| ACM SRC Chair | Aaron Smith | Microsoft Research |
+| ACM SRC Chair |Simone Campanoni | Northwestern University |
+| Artifact Evaluation Chair | Michel Steuwer  | University of Glasgow |
+| Artifact Evaluation Chair | Grigori Fursin | Dividiti |
+| Web Chair | Chris Cummins | University of Edinburgh |
+
+## 2017 Austin
+
+| Position | Organizer | Institution |
+|---|---|---|
+| General Chair | Vijay Janapa Reddi | University of Texas at Austin |
+| Program Chair | Aaron Smith | Microsoft Research |
+| Program Chair | Lingjia Tang | University of Michigan |
+| Finance Chair | Carol Eidt | Microsoft |
+| Workshop & Tutorials Chair | Adrian Sampson | Cornell |
+| Local Arrangements Chair | Mauricio Breternitz | AMD |
+| Registration Chair | Carole Wu | Arizona State University |
+| Sponsorship Chair | Robert Hundt | Google |
+| Proceedings Chair | Antonia Zhai | University of Minnesota |
+| Publicity Chair (US) | Jason Mars | University of Michigan |
+| Publicity Chair (Asia) | Wei-Chung Hsu | NTU |
+| Publicity Chair (Europe) | Simone Campanoni | Northwestern |
+| Publicity Chair (Brazil) | Edson Borin | Unicamp |
+| Students Chair | Brandon Lucia | CMU |
+| Students Chair |Ronald Mak | San Jose State University |
+| ACM SRC Chair | Ramesh Peri  | Intel |
+| Artifact Evaluation Chair | Joseph Devietti | University of Pennsylvania |
+| Artifact Evaluation Chair | Grigori Fursin | Dividiti |
+| Web Chair | Matthew Halpern | University of Texas at Austin |

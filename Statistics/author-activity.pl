@@ -134,7 +134,7 @@ sub pretty_times {
 }
 
 sub catname {
-    my $author = shift @_;
+    my $author = shift @_; 
     my @author = split(" ",$author);
     my $last = pop @author;
     $last = (pop @author) . "_$last"  if (looks_like_number($last) || $last eq "Jr.");
