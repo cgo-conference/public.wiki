@@ -21,11 +21,13 @@
 
 | Member | 2018 |2017 | 2016 | 2015 | 2014 | 2013 | 2012 | 2011 | 2010 | 2009 | 2008 | 2007 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Saman Amarasinghe |  | | |  | |  | PC |  | | | | |
+| David August |  | | |  | | Term | X | X | RE | X | X | PC/EL |
 | David Kaeli |  | | |  | GC |  | |  | PC | | | |
 | Anne Holler |  | | |  |  |  | GC |  | | | | |
 | Robert Hundt | | Term | X | PC | RE | X | X | EL | | | | |
 | Teresa Johnson | PC | | | | | | | | | | | |
-
+| Ali-Reza Adl-Tabatabai | | | | | | | Term | X | X | GC/EL | | |
 
 * GC - general chair is an honorary member
 * EL - elected to steering committee for next three CGOs
