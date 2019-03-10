@@ -5,10 +5,9 @@
 | Jack Davidson | Term | X | X | RE | X | X | EL | | | GC | |
 | Carol Eidt | Term | X | X | RE | X | X | EL | | | | GC |
 | Alexandra Jimborean |  | | | PC |  | | | | | | |
-| Teresa Johnson |  | | | | PC  | | | | | | |
 | Mahmut Kandemir |  | | | GC |  | | | | | | |
 | Jason Mars |  | Term | GC | X | RE | X | X | PC/EL | | | |
-| Scott Mahlke |  | | | SC | SC | SC | X | RE | PC | X | EL |
+| Tipp Moseley |  | | | PC | | | | | GC | | |
 | Kunle Olukotun |  |  |  | Term | X | X | RE | GC | X | EL | |
 | Fabrice Rastello |  |  |  | Term | X | X | PC/EL | | | | |
 | Vijay Janapa Reddi |  |  |  | Term | X | GC | RE | X | PC | EL | |
@@ -24,6 +23,8 @@
 | David Kaeli |  |  |  | GC |  | |  | PC | | | |
 | Anne Holler |  |  |  |  |  | GC |  | | | | |
 | Robert Hundt | Term | X | PC | RE | X | X | EL | | | | |
+| Teresa Johnson |  | | | | PC  | | | | | | |
+| Scott Mahlke |  | | | SC | SC | SC | X | RE | PC | X | EL |
 
 * GC - general chair is an honorary member
 * EL - elected to steering committee for next three CGOs
