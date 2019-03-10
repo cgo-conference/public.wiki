@@ -4,13 +4,15 @@
 2. Decide the important dates and a location for the PC meeting
 3. Agree with the SC on the list of proposed PC members and start contacting them to ask if they would like to serve on the CGO PC. They must commit for a physical PC meeting and when possible propose a student for AE.
 4. Work with the GC to arrange a location for the PC meeting and PC dinner. Ideally you are doing this in parallel to creating your PC list so that you can let potential PC members know in the invitation email.
-5. Prepare for submissions by setting up HotCRP and open the site. 
-6. Continuing advertising the CFP. 
-7. Close the site and assign reviewers to the papers. As the rebuttal period gets closer keep start reminding reviewers about the upcoming deadline.
-7. Encourage online discussion during the rebuttal period and before the PC meeting.
-8. Hold the PC meeting and select the papers. Quickly notify the authors. Have a PC member for each paper add the feedback from the PC meeting to the review for the authors.
-9. Post the accepted papers on the website and inform the publisher and publications chair so they can begin to work with the authors on the proceedings.
-10. As the conference draws closer create a schedule and assign session chairs. Post the schedule on the CGO website.
+5. Create the CFP and start advertising once you know dates.
+6. Prepare for submissions by setting up HotCRP and open the site. 
+7. Continuing advertising the CFP. 
+8. Close the site and assign reviewers to the papers. As the rebuttal period gets closer keep start reminding reviewers about the upcoming deadline.
+9. Encourage online discussion during the rebuttal period and before the PC meeting.
+10. Hold the PC meeting and select the papers. Quickly notify the authors. Have a PC member for each paper add the feedback from the PC meeting to the review for the authors.
+11. Post the accepted papers on the website and inform the publisher and publications chair so they can begin to work with the authors on the proceedings.
+12. As the conference draws closer create a schedule and assign session chairs. Post the schedule on the CGO website.
+13. Invite a keynote speaker. Work with the SC and PC chairs of any co-located conferences to invite the CGO keynote speaker.
 
 ### Deciding on Dates
 
