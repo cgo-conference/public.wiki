@@ -6,7 +6,7 @@
 | Teresa Johnson |  | | | | PC  | | | | | | |
 | Mahmut Kandemir |  | | | GC |  | | | | | | |
 | Jason Mars |  | Term | GC | X | RE | X | X | PC/EL | | | |
-| Scott Mahlke |  | | | Term | X | X | X | RE | PC | X | EL |
+| Scott Mahlke |  | | | Term* | X* | X* | X | RE | PC | X | EL |
 | Kunle Olukotun |  |  |  | Term | X | X | RE | GC | X | EL | |
 | Fabrice Rastello |  |  |  | Term | X | X | PC/EL | | | | |
 | Vijay Janapa Reddi |  |  |  | Term | X | GC | RE | X | PC | EL | |
