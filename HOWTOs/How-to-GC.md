@@ -95,7 +95,7 @@ Pitfalls:
 There is a strict deadline for the COI, beware.
 
 ## M-17: Submit budget to ACM/IEEE
-Get the ACM/IEEE template spreadsheet for the budget and fill it up; you obtain it from your contact person at ACM/IEEE. You need to submit this budget on the ACM/IEEE web site; automatic verifications will indicate if your budget is accepted (make sure you do not wreck the special format of the spreadsheet). 
+Get the ACM/IEEE template spreadsheet for the budget and fill it up; you obtain it from your contact person at ACM/IEEE. You need to submit this budget on the ACM/IEEE web site; automatic verifications will indicate if your budget is accepted (make sure you do not wreck the special format of the spreadsheet). Look at the previous years [Main Conference Registration Fees](Main-Conference-Registration-Fees). The average early registration fee for the main conference is around $450 when outside North America and $550 when in North America.
 
 Pitfalls: 
 It's not an easy task as some of the lines are unclear; you will need to do back and forths with the ACM/IEEE to figure it out. 
