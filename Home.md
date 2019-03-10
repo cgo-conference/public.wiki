@@ -1,8 +1,10 @@
 This site is dedicated to the organization of the CGO conference. It is meant to assist new CGO organizers by benefiting from the experience of past organizers.
 
+[CGO Charter](Charter)
+
 Steering Committee
 * [Steering Committee Members](Steering-Committee-Members)
-* [CGO Charter](Charter)
+* Minutes 
 
 HowTo's
 * [How to be a General Chair of CGO](How-To-Gc)
@@ -13,10 +15,12 @@ HowTo's
 Statistics
 * [Publications per Author](Author-Activity)
 * [Conference Organizers](Conference-Organizers)
-* [Past Conference Registration Fees](Main-Conference-Registration-Fees)
+* [Conference Registration Fees](Main-Conference-Registration-Fees)
+* [Conference Deadlines](Conference-Deadlines)
+
+Awards
 * [Best Paper Awards](Best-Paper-Awards)
 * [Test of Time Awards](Test-of-Time-Awards)
-* [Conference Deadlines](Conference-Deadlines)
 
 Access policy (owners: can send invitations, collaborators: can create/edit/delete pages):
 * SC members are owners.
