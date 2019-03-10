@@ -6,7 +6,7 @@
 | Teresa Johnson |  | | | | PC  | | | | | | |
 | Mahmut Kandemir |  | | | GC |  | | | | | | |
 | Jason Mars |  | Term | GC | X | RE | X | X | PC/EL | | | |
-| Scott Mahlke |  | | | Term* | X* | X* | X | RE | PC | X | EL |
+| Scott Mahlke |  | | | SC | SC | SC | X | RE | PC | X | EL |
 | Kunle Olukotun |  |  |  | Term | X | X | RE | GC | X | EL | |
 | Fabrice Rastello |  |  |  | Term | X | X | PC/EL | | | | |
 | Vijay Janapa Reddi |  |  |  | Term | X | GC | RE | X | PC | EL | |
@@ -19,7 +19,7 @@
 * EL - elected to steering committee
 * PC - program chair is an honorary member
 * RE - re-elected to steering committee
-* SC - elected as steering committee chair
+* SC - steering committee chair
 
 *HOWTO Update*
 * The reported year corresponds to the year of the conference. e.g. PC chair selected in 2018 for CGO 2019 is reported PC 2019.
