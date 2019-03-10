@@ -9,18 +9,19 @@
 3. They must commit to participate physically in the PC meeting and if possible, provide the name of a student who will participate in artifact evaluation (AE).
 
 ### Place of PC meeting
-1. Sometimes on the east coast hosted by Google; or hosted by a university; or in an airport hotel such as the Chicago O'Hare Hilton or Detroit airport Marriott.
+1. Sometimes in NYC hosted by Google; or hosted by a university; or in an airport hotel such as the Chicago O'Hare Hilton or Detroit Airport Marriott.
 2. Several possible alternative ideas: 
     - co-located with PACT or MICRO
     - two half days @2/3 locations in parallel
     - organise a short workshop with the PC members before/after
 3. Make sure there is wifi for attendees and that it works.
+4. Make sure the location of the PC meeting is easily accessible to all attendees.
 
 ### Preparing for Submissions
 1. Ask a student to help setup EasyChair or HotCRP in preparation of accepting submissions.
 2. Test that the submissions site works.
 3. Decide if your times will be anywhere on earth (AoE) or some other time zone. Note this clearly so authors around the world are not confused by the deadline.
-4. In the early days of CGO it was traditional to offer a one week automatic extension for submissions. This has not been the case for some time and it is uncommon to extend the submission deadline.
+4. In the early days of CGO it was traditional to offer a one week automatic extension to the submission deadline. This has not been the case for some time and it is uncommon to extend the deadline.
 
 ### Call for Papers (CFP)
 1. Update the previous call for papers (CFP) with the new dates for the abstract, submission and notification.
@@ -30,10 +31,10 @@
 
 ### Running the PC Meeting
 
-1. Before the PC meeting assign one discussion lead for each paper.
+1. Before the PC meeting assign one discussion lead from the PC to each paper. Usually this would be someone who reviewed the paper.
 2. Arrive early and check that the room is setup and ready. Does the projector work? How about the wifi? 
 3. Make sure there is coffee and tea through out the day. Add several breaks into your schedule.
-4. Be aware that some PC members might need to leave early to catch flights. Ask before the meeting for conflicts and try to discuss papers that involve these PC members earlier in the schedule.
+4. Be aware that some PC members might need to leave early to catch flights. Ask before the meeting and try to discuss papers that involve these PC members earlier in the schedule.
 5. CGO uses double blind reviewing and conflicted PC members should be asked to leave the room during the discussion. 
 6. It is common for PC members to want to table papers for later discussion when they cannot reach a consensus. Try to avoid this as much as possible and force the PC to make a decision. It is often harder later to pick up the discussion where it left off.
 7. CGO traditional does not sheperd papers. One or two may be acceptable but ensure the shepherds are assigned in the PC meeting and that authors know their paper has been "conditionally" accepted per review by the shepherd. 
