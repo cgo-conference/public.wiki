@@ -5,10 +5,10 @@
 | Alexandra Jimborean |  | | | PC |  | | | | | | |
 | Teresa Johnson |  | | | | PC  | | | | | | |
 | Mahmut Kandemir |  | | | GC |  | | | | | | |
-| Jason Mars |  |  | GC | Term | X | X | EL | PC | | | |
+| Jason Mars |  | Term | GC | X | RE | X | X | PC/EL | | | |
 | Kunle Olukotun |  |  |  | Term | X | X | RE | GC | X | EL | |
-| Fabrice Rastello |  |  | Term | SC | X | X | PC/EL | | | | |
-| Vijay Janapa Reddi |  |  |  |  |  | GC | RE | X | PC | EL | |
+| Fabrice Rastello |  |  |  | Term | X | X | PC/EL | | | | |
+| Vijay Janapa Reddi |  |  |  | Term | X | GC | RE | X | PC | EL | |
 | Aaron Smith |  | Term | X | X | EL | PC | | GC | | | |
 | Lingjia Tang |  | | GC | |  | PC | | | | | |
 | Peng Wu |  | | PC | |  | | | | | | |
