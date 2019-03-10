@@ -1,7 +1,7 @@
 This site is dedicated to the organization of the CGO conference. It is meant to assist new CGO organizers by benefiting from the experience of past organizers.
 
 Steering Committee
-* All SC related information (notes, membership, logistics, policies,...)
+* [Steering Committee Members](Steering-Committee-Members)
 
 HowTo
 * [How to be a General Chair of CGO](How-To-Gc): a generic step-by-step description of the tasks of the CGO organizer, and a set of associated advices.
