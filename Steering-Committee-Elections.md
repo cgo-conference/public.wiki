@@ -25,7 +25,7 @@
 
 ## 2014 Elections
 
-* Robert Hundt was unanimously elected to the steering committee in 2014 for a 2014-2017 term.
+* Robert Hundt was unanimously re-elected to the steering committee in 2014 for a 2014-2017 term.
 * Kathryn McKinley was unanimously elected to the steering committee in 2014 for a 2014-2017 term.
 
 ## 2013 Elections
