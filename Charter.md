@@ -108,3 +108,26 @@ The original charter was ratified on 8/15/2001 by the following steering committ
 * Evelyn Duesterwald
 * CJ Newburn
 * Mike Smith
+
+## Steering Committee Elections
+
+* CJ Newburn was unanimously elected to a 3-year term as steering committee chair by that committee, starting 8/15/01.
+* Wen-mei Hwu was unanimously elected to a 3-year term as steering committee member by that committee, starting 2/17/02.
+* Richard Johnson was unanimously elected as an annual chair by the steering committee, starting 3/15/02.
+* Brad Calder was unanimously elected as the steering committee chair in 2006.
+* Wen-mei Hwu and CJ Newburn were unanimously re-elected to the steering committee in 2006 for a 2006-2009 term.
+* In 2006, Mike Smith’s term was set to expire in 2008, and Tom Conte and Evelyn Duesterwald’s terms were set to expire in 2007, for the sake of staggering.
+* Ben Zorn was unanimously elected to the steering committee in 2006 for a staggered 2006-2008 term.
+* Brad Calder retired from the steering committee in 2007, given his job responsibilities.
+* Mike Smith was unanimously elected as the steering committee chair in 2007.
+* Mike Smith was unanimously re-elected to the steering committee in 2007, for a staggered team ending in 2008.
+* Tom Conte and Evelyn Duesterwald were unanimously re-elected to the steering committee in 2007 for a 2007-2010 term.
+* David August was unanimously elected to the steering committee in 2007 for a 2007-2010 term.
+* Ben Zorn and Mike Smith were unanimously re-elected to the steering committee in 2008 for a 2008-2011 term.
+* Carol Eidt was unanimously elected to the steering committee in 2008 for a 2008-2011 term.
+* CJ Newburn was unanimously re-elected to the steering committee in 2009 for a 2009-2012 term.
+* Kim Hazelwood and Ali-Reza Adl-Tabatabai were unanimously elected to the steering committee in 2009 for a 2009-2012 term.
+* David August was unanimously re-elected to the steering committee in 2010 for a 2010-2013 term.
+* Mary Hall was unanimously elected to the steering committee in 2010 for a 2010-2013 term.
+* Ben Zorn was unanimously elected as the steering committee chair in 2010 for a 2010-2013 term.
+* Robert Hundt was unanimously elected to the steering committee in 2011 for a 2011-2014 term.
