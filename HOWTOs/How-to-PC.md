@@ -27,6 +27,6 @@
 4. Add the latest call to [WikiCFP](http://www.wikicfp.com/cfp/program?id=429&f=Symposium%20on%20Code%20Generation%20and%20Optimization)
 
 ### Dates
-1. **Submission deadline**: Always in September. See [past deadlines](Deadlines). Try not to move it earlier or we take the risk loosing European submissions
-2. **PC**: Always October or November. See [past deadlines](Deadlines). A few days before the notification is enough. Be careful not to conflict with another conference (e.g. PACT, MICRO). If possible try to co-locate.
-3. **Notification**: Always October or November. See [past deadlines](Deadlines). Must be before the PLDI deadline and must account for AE which takes time.  
+1. **Submission deadline**: Always in September. See [past deadlines](Conference-Deadlines). Try not to move it earlier or we take the risk loosing European submissions
+2. **PC**: Always October or November. See [past deadlines](Conference-Deadlines). A few days before the notification is enough. Be careful not to conflict with another conference (e.g. PACT, MICRO). If possible try to co-locate.
+3. **Notification**: Always October or November. See [past deadlines](Conference-Deadlines). Must be before the PLDI deadline and must account for AE which takes time.  
