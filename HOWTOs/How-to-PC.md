@@ -9,7 +9,7 @@
 3. They must commit to participate physically in the PC meeting and if possible, provide the name of a student who will participate in artifact evaluation (AE).
 
 ### Place of PC meeting
-1. Usually on the east coast hosted by Google; or hosted by a university; sometimes made it in a hotel in Chicago airport but this is quite expensive; ...
+1. Sometimes on the east coast hosted by Google; or hosted by a university; or in a hotel such as the Chicago O'Hare Hilton airport or Detroit airport.
 2. Several possible alternative ideas: 
     - co-located with PACT or MICRO
     - two half days @2/3 locations in parallel
