@@ -87,3 +87,24 @@ Proposals for future conferences should be handled as follows:
 * All proposals should specify a proposed program chair, general chair, approximate location, and an argument for that location. Ideally, they should include approximate hotel, venue and transportation costs, and expected attendance.
 * The steering committee will select the venue for year n+2 from among the competing proposals in the months after the conference in year n, and may request additional information from the proposers to make this decision.
 * The steering committee will vote to select the venue and annual chairs for year n+2.
+
+## Events
+
+The current charter was ratified on 4/28/2010 by the serving steering committee:
+
+* Ali-Reza Adl-Tabatabai
+* David August
+* Carol Edit
+* Mary Hall
+* Kim Hazelwood
+* CJ Newburn
+* Ben Zorn
+
+The original charter was ratified on 8/15/2001 by the following steering committee:
+
+* Brad Calder
+* Jong-Deok Choi
+* Tom Conte
+* Evelyn Duesterwald
+* CJ Newburn
+* Mike Smith
