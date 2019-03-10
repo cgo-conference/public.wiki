@@ -2,6 +2,7 @@ This site is dedicated to the organization of the CGO conference. It is meant to
 
 Steering Committee
 * [Steering Committee Members](Steering-Committee-Members)
+* [CGO Charter](Charter)
 
 HowTos
 * [How to be a General Chair of CGO](How-To-Gc) -- a generic step-by-step description of the tasks of the CGO organizer, and a set of associated advices.
