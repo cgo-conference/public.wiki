@@ -21,6 +21,7 @@
 
 | Member | 2018 |2017 | 2016 | 2015 | 2014 | 2013 | 2012 | 2011 | 2010 | 2009 | 2008 | 2007 | 2006 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Ali-Reza Adl-Tabatabai | | | | | | | Term | X | X | GC/EL | | | |
 | Saman Amarasinghe |  | | |  | |  | PC |  | | | | | |
 | David August |  | | |  | | Term | X | X | RE | X | X | PC/EL | GC |
 | Lieven Eeckhout |  | | |  | | PC | |  | | | | | |
@@ -34,7 +35,14 @@
 | David Kaeli |  | | |  | GC |  | |  | PC | | | | |
 | Kathryn McKinley |  | | | Dropped  | EL | PC | |  | | | | | |
 | Andreas Moshovos  |  | | |  | |  | |  | GC | | | | |
-| Ali-Reza Adl-Tabatabai | | | | | | | Term | X | X | GC/EL | | | |
+| Mary Lou Soffa |  | | |  | |  | |   | | GC | | |
+| Uma Srinivasan |  | | |  | | PC | |   | | | | |
+| Greg Steffan |  | | |  | | | | | GC | | | |
+| David Tarditi |  | | |  | | | | | | GC | | |
+| Olivier Temam |  | | SC | SC | SC | RE | EL | GC | | | | |
+| Chenggang Wu  |  | | | | | GC | | | | | | |
+| Youfeng Wu  |  | | PC | | | | | | | | | |
+| Ben Zorn |  | | | | | SC | SC | SC | RE | X | RE | X | EL |
 
 * GC - general chair is an honorary member
 * EL - elected to steering committee for next three CGOs
