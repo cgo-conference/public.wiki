@@ -6,7 +6,7 @@
 ### List of PC members
 1. PC members to have already published at CGO (see DBLP script)
 2. To favour diversity as much as possible man/women, USA/Europe/Asia, industry/academia, junior/senior...
-3. They must commit to participate physically to the PC meeting and provide the name of a student who will participate for AE
+3. They must commit to participate physically in the PC meeting and if possible, provide the name of a student who will participate in artifact evaluation (AE).
 
 ### Place of PC meeting
 1. Usually on the east coast hosted by Google; or hosted by a university; sometimes made it in a hotel in Chicago airport but this is quite expensive; ...
