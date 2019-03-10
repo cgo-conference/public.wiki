@@ -25,11 +25,15 @@
 | David August |  | | |  | | Term | X | X | RE | X | X | PC/EL | GC |
 | Lieven Eeckhout |  | | |  | | PC | |  | | | | | |
 | Bjorn Franke  |  | | GC |  | | | |  | | | | | |
-| David Kaeli |  | | |  | GC |  | |  | PC | | | | |
 | Mary Hall |  | | |  |  | Term  | X | X | EL | PC | | | |
+| Kim Hazelwood |  | | Term | X | X | RE | X | X | PC/EL |  | | | |
 | Anne Holler |  | | |  |  |  | GC |  | | | | | |
 | Robert Hundt | | Term | X | PC | RE | X | X | EL | | | | | |
 | Teresa Johnson | PC | | | | | | | | | | | | |
+| Roy Ju |  | | | | | | | | | | | GC | |
+| David Kaeli |  | | |  | GC |  | |  | PC | | | | |
+| Kathryn McKinley |  | | | Dropped  | EL | PC | |  | | | | | |
+| Andreas Moshovos  |  | | |  | |  | |  | GC | | | | |
 | Ali-Reza Adl-Tabatabai | | | | | | | Term | X | X | GC/EL | | | |
 
 * GC - general chair is an honorary member
