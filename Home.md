@@ -4,8 +4,10 @@ Steering Committee
 * [Steering Committee Members](Steering-Committee-Members)
 * [CGO Charter](Charter)
 
-HowTos
-* [How to be a General Chair of CGO](How-To-Gc) -- a generic step-by-step description of the tasks of the CGO organizer, and a set of associated advices.
+HowTo's
+* [How to be a General Chair of CGO](How-To-Gc)
+* [How to be a PC Chair of CGO](How-To-Pc)
+* [How to submit the NSF student travel grant](How-To-NSF)
 
 Statistics
 * [Publications per Author](Author-Activity)
