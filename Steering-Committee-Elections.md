@@ -7,12 +7,23 @@
 ## 2018 Elections
 
 * Aaron Smith was unanimously elected to the steering committee in 2018 for a 2018-2021 term.
+* Jason Mars was unanimously re-elected to the steering committee in 2018 for a 2018-2021 term.
 
 ## 2016 Elections
 
 * Scott Mahlke was unanimously elected as the steering committee chair in 2016 for a 2016-2019 term.
 * Carol Eidt was unanimously elected to the steering committee in 2016 for a 2016-2019 term.
 * Jack Davidson was unanimously elected to the steering committee in 2016 for a 2019-2019 term.
+* Fabrice Rastello was unanimously elected to the steering committee in 2016 for a 2019-2019 term.
+* Vijay Janapa Reddi was unanimously re-elected to the steering committee in 2016 for a 2016-2019 term.
+
+## 2015 Elections
+
+* Jason Mars was unanimously elected to the steering committee in 2015 for a 2015-2018 term.
+
+## 2013 Elections
+
+* Vijay Janapa Reddi was unanimously elected to the steering committee in 2013 for a 2013-2016 term.
 
 ## 2011 Elections
 
