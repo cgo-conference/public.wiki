@@ -20,10 +20,22 @@
 ## 2015 Elections
 
 * Jason Mars was unanimously elected to the steering committee in 2015 for a 2015-2018 term.
+* Scott Mahlke was unanimously re-elected to the steering committee in 2015 for a 2015-2018 term.
+* Kathryn McKinley retired from the steering committee in 2015, given her job responsibilities.
+
+## 2014 Elections
+
+* Robert Hundt was unanimously elected to the steering committee in 2014 for a 2014-2017 term.
+* Kathryn McKinley was unanimously elected to the steering committee in 2014 for a 2014-2017 term.
 
 ## 2013 Elections
 
 * Vijay Janapa Reddi was unanimously elected to the steering committee in 2013 for a 2013-2016 term.
+* Kim Hazelwood was unanimously re-elected to the steering committee in 2013 for a 2013-2016 term.
+
+## 2012 Elections
+
+* Olivier Temam was unanimously elected to the steering committee in 2012 for a 2012-2015 term.
 
 ## 2011 Elections
 
