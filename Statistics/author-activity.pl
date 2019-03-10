@@ -1,13 +1,15 @@
 #!/usr/bin/perl
 use HTML::Entities qw(decode_entities);
+use LWP::Simple qw(head);
+use Scalar::Util qw(looks_like_number);
 
 $now=2018;
 $WHAT="cgo";
 $myconf = "cgo";
-$forceload = 0;
+$forceload = 1;
 $minrelatedpublis = 3;
 $reallyminrelatedpublis = 2;
-$minmyconfpublis = 2;
+$minmyconfpublis = 1;
 $minsupermanpublisperyear = 5;
 $mingoodmanpublis = 5;
 $oldyear = $year-15;
@@ -101,18 +103,93 @@ sub stats_for_pc() {
 
 sub stats_for_cgo() {
     my $index=0;
-    foreach my $author (sort {$authors{$b}{$myconf."publis"} <=> $authors{$a}{$myconf."publis"}} keys %authors) {	
-	last if ($authors{$author}{$myconf."publis"} < $minmyconfpublis);
-	print ++$index,". ";
-	print $author, ": ", $authors{$author}{$myconf."publis"}, " papers \@CGO: ";
-	foreach my $year (sort {$b <=> $a} keys %{$authors{$author}{$myconf."publisperyear"}}) {
-	    print $year . pretty_times($authors{$author}{$myconf."publisperyear"}{$year}) . " ";
+    my %activity = ();
+    foreach my $author (keys %authors) {
+ 	my $howmany = $authors{$author}{$myconf."publis"};
+	$activity{$howmany}{$author}++;
+    }
+    my $sep="";
+    foreach my $howmany (sort {$b <=> $a} keys %activity) {
+	last if ($howmany < $minmyconfpublis);
+	print "$sep### $howmany publications \@CGO\n";
+	$sep="\n";
+	foreach my $author (sort compare_author keys %{$activity{$howmany}}) {
+	    @years = ();
+	    foreach my $year (sort {$b <=> $a} keys %{$authors{$author}{$myconf."publisperyear"}}) {
+		push @years, $year . pretty_times($authors{$author}{$myconf."publisperyear"}{$year});
+	    }
+	    print ++$index,". ",http($author)," (",join(" ",@years),")\n";
 	}
-	print "\n";
     }
 }
 
-sub pretty_times() {
+sub compare_author {
+    my ($a, $b) = @_;
+    return (({$authors{$b}{$myconf."publis"} <=> $authors{$a}{$myconf."publis"}}) || ($a cmp $b));
+}
+    
+sub pretty_times {
     my $prod = shift @_;
     return (($prod>1) ? "x$prod" : "");
+}
+
+sub catname {
+    my $author = shift @_;
+    my @author = split(" ",$author);
+    my $last = pop @author;
+    $last = (pop @author) . "_$last"  if (looks_like_number($last) || $last eq "Jr.");
+    my $fl = lc(substr($last,0,1));
+    my $catname = $last . ":" . join("_",@author);
+    $catname =~ s/[.'-]/=/g;
+    $catname =~ s/\((\w+)\)/$1/;
+    $catname =~ s/&#227;/=atilde=/g;
+    $catname =~ s/&#252;/=uuml=/g;
+    $catname =~ s/&#246;/=ouml=/g;
+    $catname =~ s/&#237;/=iacute=/g;
+    $catname =~ s/&#225;/=aacute=/g;
+    $catname =~ s/&#250;/=uacute=/g;
+    $catname =~ s/&#235;/=euml=/g;
+    $catname =~ s/&#233;/=eacute=/g;
+    $catname =~ s/&#238;/=icirc=/g;
+    $catname =~ s/&#228;/=auml=/g;
+    $catname =~ s/&#233;/=eacute=/g;
+    $catname =~ s/&#239;/=iuml=/g;
+    $catname =~ s/&#232;/=egrave=/g;
+    $catname =~ s/&#231;/=ccedil=/g;
+    $catname =~ s/&#232;/=egrave=/g;
+    $catname =~ s/&#214;/=Ouml=/g;
+    $catname =~ s/&#243;/=oacute=/g;
+    $catname =~ s/&#233;/=eacute=/g;
+    $catname =~ s/&#224;/=agrave=/g;
+    $catname =~ s/&#252;/=uuml=/g;
+    $catname =~ s/&#223;/=szlig=/g;
+    #$catname =~ s///g;
+    #$catname =~ s///g;
+    #$catname =~ s///g;
+
+    
+	
+    return $catname;
+}
+
+sub http {
+    my $author = shift @_;
+    my $catname = catname($author);
+    my $fl = lc(substr($catname,0,1));
+    my $url = "https://dblp.org/pers/hd/$fl/$catname";
+    load_xmlauthor($author);
+    return "[$author]($url)";    
+}
+
+
+sub load_xmlauthor {
+    my $author = shift @_;
+    my $catname = catname($author);
+    my $fl = lc(substr($catname,0,1));
+    my $url = "https://dblp.org/pers/xx/$fl/$catname.xml";
+    my $authorfile = "XML/$catname.xml";
+    if (!-e $authorfile) {
+	system("wget -P XML/ ".$url." &> /dev/null");
+	die "author=$author, url=$url" if (!-e $authorfile);
+    } 
 }
