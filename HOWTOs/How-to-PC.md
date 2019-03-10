@@ -16,14 +16,17 @@
     - organise a short workshop with the PC members before/after
 3. Make sure there is wifi for attendees and that it works.
 4. Make sure the location of the PC meeting is easily accessible to all attendees.
+5. The General Chair(s) and IEEE/ACM will need to be involved with any hotel contracts or financial matters.
 
 ### Preparing for Submissions
+
 1. Ask a student to help setup EasyChair or HotCRP in preparation of accepting submissions.
 2. Test that the submissions site works.
 3. Decide if your times will be anywhere on earth (AoE) or some other time zone. Note this clearly so authors around the world are not confused by the deadline.
 4. In the early days of CGO it was traditional to offer a one week automatic extension to the submission deadline. This has not been the case for some time and it is uncommon to extend the deadline.
 
 ### Call for Papers (CFP)
+
 1. Update the previous call for papers (CFP) with the new dates for the abstract, submission and notification.
 2. Review the CFP to make sure there are not new topics that need to be added or old ones that need to be removed. Ask the SC to approve the CFP.
 3. Advertise the CFP often. Email a pdf and text version to the PC and to your contacts at other institutions and ask them to help distribute.
@@ -39,8 +42,14 @@
 6. It is common for PC members to want to table papers for later discussion when they cannot reach a consensus. Try to avoid this as much as possible and force the PC to make a decision. It is often harder later to pick up the discussion where it left off.
 7. CGO traditional does not sheperd papers. One or two may be acceptable but ensure the shepherds are assigned in the PC meeting and that authors know their paper has been "conditionally" accepted per review by the shepherd. 
 
+### PC Dinner
+
+1. It is traditional to hold a dinner after the PC meeting to thank the PC members for their efforts.
+2. The budget needs to be agreed upon with the General Chair(s) and Finance Chair.
+3. The PC chair(s) are responsible for finding the location, figuring out how to get all the PC members there and working with the GC to make arrangements to pay the bill. Often one of the PC chair(s) will end up paying for the dinner on their personal credit card. This is not desirable and it is not the responsibility of the PC chair(s) to lend money to IEEE and ACM. Make sure arrangements have been made by the GC to pay the bill.
 
 ### Dates
+
 1. **Submission deadline**: Always in September. See [past deadlines](Conference-Deadlines). Try not to move it earlier or we take the risk loosing European submissions
 2. **PC**: Always October or November. See [past deadlines](Conference-Deadlines). A few days before the notification is enough. Be careful not to conflict with another conference (e.g. PACT, MICRO). If possible try to co-locate.
 3. **Notification**: Always October or November. See [past deadlines](Conference-Deadlines). Must be before the PLDI deadline and must account for AE which takes time.  
