@@ -12,3 +12,9 @@
 1. First contact the appropriate program officer at NSF to make sure they are accepting grant proposals and that funding is available. This has been Anindya Banerjee recently.
 2. Once you receive the OK from NSF, meet with your institute to discuss preparing the grant proposal. Universities have an office that knows how to prepare a grant proposal. This might be called something like "Research Foundation" or the "Office for Sponsored Research".
 3. After your institution prepares the proposal, they will need to submit it to NSF.
+
+## Administering the Grant
+
+1. Coordinate NSF support with the other sources of CGO student travel funding -- typically SIGPLAN, SIGMICRO, IEEE TCuARCH.
+2. US students that receive NSF support will have their travel expenses reimbursed after the conference is over. They must supply original receipts to the institution administering the grant to be reimbursed.
+3. Students cannot "double dip". If they are reimbursed from NSF for an expense they cannot then receive reimbursement for that same expense from another source of funding. Coordinate with the other sources of travel funding to ensure this does not happen.
