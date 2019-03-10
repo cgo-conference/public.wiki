@@ -23,7 +23,10 @@
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Saman Amarasinghe |  | | |  | |  | PC |  | | | | | |
 | David August |  | | |  | | Term | X | X | RE | X | X | PC/EL | GC |
+| Lieven Eeckhout |  | | |  | | PC | |  | | | | | |
+| Bjorn Franke  |  | | GC |  | | | |  | | | | | |
 | David Kaeli |  | | |  | GC |  | |  | PC | | | | |
+| Mary Hall |  | | |  |  | Term  | X | X | EL | PC | | | |
 | Anne Holler |  | | |  |  |  | GC |  | | | | | |
 | Robert Hundt | | Term | X | PC | RE | X | X | EL | | | | | |
 | Teresa Johnson | PC | | | | | | | | | | | | |
