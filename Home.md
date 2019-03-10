@@ -15,7 +15,7 @@ Statistics
 * [Past Conference Registration Fees](Main-Conference-Registration-Fees)
 * [Best Paper Awards](Best-Paper-Awards)
 * [Test of Time Awards](Test-of-Time-Awards)
-* [Conference Deadlines](Deadlines)
+* [Conference Deadlines](Conference-Deadlines)
 
 Access policy (owners: can send invitations, collaborators: can create/edit/delete pages):
 * SC members are owners.
