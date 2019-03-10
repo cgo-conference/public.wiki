@@ -1,6 +1,3 @@
-
-## Steering Committee Elections
-
 ## 2019 Elections
 
 * Fabrice Rastello was unanimously elected as the steering committee chair in 2019 for a 2019-2022 term.
