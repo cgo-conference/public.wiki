@@ -4,7 +4,7 @@
 3. Once the list is validated by the SC, contact PC members. They must commit for a physical PC meeting and when possible propose a student for AE.
 
 ### List of PC members
-1. PC members to have already published at CGO. See [Author Activity](Author-Activity) for a list.
+1. PC members need to have already published at CGO. See [Author Activity](Author-Activity) for a list.
 2. To favour diversity as much as possible -- men/women, USA/Europe/Asia, industry/academia, junior/senior, newcomers/oldtimers.
 3. They must commit to participate physically in the PC meeting and if possible, provide the name of a student who will participate in artifact evaluation (AE).
 
