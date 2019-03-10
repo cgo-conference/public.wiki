@@ -4,6 +4,7 @@ This site is dedicated to the organization of the CGO conference. It is meant to
 
 Steering Committee
 * [Steering Committee Members](Steering-Committee-Members)
+* [Steering Committee Elections](Steering-Committee-Elections)
 * [Minutes from Public Meetings](Minutes-From-Meetings) 
 
 How To's
