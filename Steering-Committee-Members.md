@@ -52,5 +52,6 @@
 
 *HOWTO Update*
 * The reported year corresponds to the year of the conference. e.g. PC chair selected in 2018 for CGO 2019 is reported PC 2019.
+* Note this is still an incomplete list. Perhaps a script is needed :)
 
 * Mailing lists https://groups.google.com/forum/#!managemembers/cgo-extended-sc/members/active & https://groups.google.com/forum/#!managemembers/cgo-sc/members/active
