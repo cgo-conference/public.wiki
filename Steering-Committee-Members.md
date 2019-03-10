@@ -6,6 +6,7 @@
 | Carol Eidt | Term | X | X | RE | X | X | EL | | | | GC |
 | Alexandra Jimborean |  | | | PC |  | | | | | | |
 | Mahmut Kandemir |  | | | GC |  | | | | | | |
+| Scott Mahlke |  | | | SC | SC | SC | X | RE | PC | X | EL |
 | Jason Mars |  | Term | GC | X | RE | X | X | PC/EL | | | |
 | Tipp Moseley |  | | | PC | | | | | GC | | |
 | Kunle Olukotun |  |  |  | Term | X | X | RE | GC | X | EL | |
@@ -18,13 +19,13 @@
 
 ### Past Steering Committee Members
 
-| Member | 2017 | 2016 | 2015 | 2014 | 2013 | 2012 | 2011 | 2010 | 2009 | 2008 | 2007 |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| David Kaeli |  |  |  | GC |  | |  | PC | | | |
-| Anne Holler |  |  |  |  |  | GC |  | | | | |
-| Robert Hundt | Term | X | PC | RE | X | X | EL | | | | |
-| Teresa Johnson |  | | | | PC  | | | | | | |
-| Scott Mahlke |  | | | SC | SC | SC | X | RE | PC | X | EL |
+| Member | 2018 |2017 | 2016 | 2015 | 2014 | 2013 | 2012 | 2011 | 2010 | 2009 | 2008 | 2007 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| David Kaeli |  | | |  | GC |  | |  | PC | | | |
+| Anne Holler |  | | |  |  |  | GC |  | | | | |
+| Robert Hundt | | Term | X | PC | RE | X | X | EL | | | | |
+| Teresa Johnson | PC | | | | | | | | | | | |
+
 
 * GC - general chair is an honorary member
 * EL - elected to steering committee for next three CGOs
