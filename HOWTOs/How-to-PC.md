@@ -21,7 +21,7 @@
 3. Decide if your times will be anywhere on earth (AoE) or some other time zone. Note this clearly so authors around the world are not confused by the deadline.
 
 ### Call for Papers (CFP)
-1. Update the previous years call for papers (CFP) with the new dates.
+1. Update the previous call for papers (CFP) with the new dates for the abstract, submission and notification.
 2. Review the CFP to make sure there are not new topics that need to be added or old ones that need to be removed. Ask the SC to approve the CFP.
 3. Advertise the CFP often. Email a pdf and text version to the PC and to your contacts at other institutions and ask them to help distribute.
 4. Add the latest call to [WikiCFP](http://www.wikicfp.com/cfp/program?id=429&f=Symposium%20on%20Code%20Generation%20and%20Optimization)
