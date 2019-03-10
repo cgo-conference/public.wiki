@@ -21,5 +21,6 @@
 * SC - elected as steering committee chair
 
 *HOWTO Update*
-* The reported year corresponds to the year of the conference. e.g. PC chair selected in 2018 for CGO 2019 is reported PC:2019. Identically member elected in 2018 will serve for CGO 2019 - 2021 so is reported as El:2019 - 2021
+* The reported year corresponds to the year of the conference. e.g. PC chair selected in 2018 for CGO 2019 is reported PC 2019.
+
 * Mailing lists https://groups.google.com/forum/#!managemembers/cgo-extended-sc/members/active & https://groups.google.com/forum/#!managemembers/cgo-sc/members/active
