@@ -6,7 +6,7 @@ Steering Committee
 * [Steering Committee Members](Steering-Committee-Members)
 * Minutes 
 
-HowTo's
+How To's
 * [How to be a General Chair of CGO](How-To-Gc)
 * [How to be a PC Chair of CGO](How-To-Pc)
 * [How to run Artifact Evaluation for CGO](How-To-Ae)
