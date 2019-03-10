@@ -20,6 +20,7 @@
 1. Ask a student to help setup EasyChair or HotCRP in preparation of accepting submissions.
 2. Test that the submissions site works.
 3. Decide if your times will be anywhere on earth (AoE) or some other time zone. Note this clearly so authors around the world are not confused by the deadline.
+4. In the early days of CGO it was traditional to offer a one week automatic extension for submissions. This has not been the case for some time and it is uncommon to extend the submission deadline.
 
 ### Call for Papers (CFP)
 1. Update the previous call for papers (CFP) with the new dates for the abstract, submission and notification.
