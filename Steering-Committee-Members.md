@@ -1,11 +1,12 @@
 | Member | 2022 | 2021 | 2020 | 2019 | 2018 | 2017 | 2016 | 2015 | 2014 | 2013 | 2012 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | Jack Davidson | Term | X | X | RE | X | X | EL | | | GC | |
-| Carol Eldt | Term | X | X | RE | X | X | EL | | | | GC |
+| Carol Eidt | Term | X | X | RE | X | X | EL | | | | GC |
 | Alexandra Jimborean |  | | | PC |  | | | | | | |
 | Teresa Johnson |  | | | | PC  | | | | | | |
 | Mahmut Kandemir |  | | | GC |  | | | | | | |
 | Jason Mars |  | Term | GC | X | RE | X | X | PC/EL | | | |
+| Scott Mahlke |  | | | Term | X | X | X | RE | PC | X | EL |
 | Kunle Olukotun |  |  |  | Term | X | X | RE | GC | X | EL | |
 | Fabrice Rastello |  |  |  | Term | X | X | PC/EL | | | | |
 | Vijay Janapa Reddi |  |  |  | Term | X | GC | RE | X | PC | EL | |
