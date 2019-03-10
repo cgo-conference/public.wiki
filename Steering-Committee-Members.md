@@ -16,9 +16,9 @@
 | Jingling Xu |  | | PC | |  | | | | | | |
 
 * GC - general chair is an honorary member
-* EL - elected to steering committee
+* EL - elected to steering committee for next three CGOs
 * PC - program chair is an honorary member
-* RE - re-elected to steering committee
+* RE - re-elected to steering committee for next three CGOs
 * SC - steering committee chair
 
 *HOWTO Update*
