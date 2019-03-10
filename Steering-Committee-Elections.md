@@ -13,8 +13,8 @@
 
 * Scott Mahlke was unanimously elected as the steering committee chair in 2016 for a 2016-2019 term.
 * Carol Eidt was unanimously elected to the steering committee in 2016 for a 2016-2019 term.
-* Jack Davidson was unanimously elected to the steering committee in 2016 for a 2019-2019 term.
-* Fabrice Rastello was unanimously elected to the steering committee in 2016 for a 2019-2019 term.
+* Jack Davidson was unanimously elected to the steering committee in 2016 for a 2016-2019 term.
+* Fabrice Rastello was unanimously elected to the steering committee in 2016 for a 2016-2019 term.
 * Vijay Janapa Reddi was unanimously re-elected to the steering committee in 2016 for a 2016-2019 term.
 
 ## 2015 Elections
