@@ -1,0 +1,63 @@
+
+## Steering Committee Elections
+
+## 2019 Elections
+
+* Fabrice Rastello was unanimously elected as the steering committee chair in 2019 for a 2019-2022 term.
+* Carol Eidt was unanimously re-elected to the steering committee in 2019 for a 2019-2022 term.
+* Jack Davidson was unanimously re-elected to the steering committee in 2019 for a 2019-2022 term.
+
+## 2018 Elections
+
+* Aaron Smith was unanimously elected to the steering committee in 2018 for a 2018-2021 term.
+
+## 2016 Elections
+
+* Scott Mahlke was unanimously elected as the steering committee chair in 2016 for a 2016-2019 term.
+* Carol Eidt was unanimously elected to the steering committee in 2016 for a 2016-2019 term.
+* Jack Davidson was unanimously elected to the steering committee in 2016 for a 2019-2019 term.
+
+## 2011 Elections
+
+* Robert Hundt was unanimously elected to the steering committee in 2011 for a 2011-2014 term.
+
+## 2010 Elections
+
+* David August was unanimously re-elected to the steering committee in 2010 for a 2010-2013 term.
+* Mary Hall was unanimously elected to the steering committee in 2010 for a 2010-2013 term.
+* Ben Zorn was unanimously elected as the steering committee chair in 2010 for a 2010-2013 term.
+
+## 2009 Elections
+
+* CJ Newburn was unanimously re-elected to the steering committee in 2009 for a 2009-2012 term.
+* Kim Hazelwood and Ali-Reza Adl-Tabatabai were unanimously elected to the steering committee in 2009 for a 2009-2012 term.
+
+## 2008 Elections 
+
+* Ben Zorn and Mike Smith were unanimously re-elected to the steering committee in 2008 for a 2008-2011 term.
+* Carol Eidt was unanimously elected to the steering committee in 2008 for a 2008-2011 term.
+
+
+## 2007 Elections
+
+* Brad Calder retired from the steering committee in 2007, given his job responsibilities.
+* Mike Smith was unanimously elected as the steering committee chair in 2007.
+* Mike Smith was unanimously re-elected to the steering committee in 2007, for a staggered team ending in 2008.
+* Tom Conte and Evelyn Duesterwald were unanimously re-elected to the steering committee in 2007 for a 2007-2010 term.
+* David August was unanimously elected to the steering committee in 2007 for a 2007-2010 term.
+
+## 2006 Elections
+
+* Brad Calder was unanimously elected as the steering committee chair in 2006.
+* Wen-mei Hwu and CJ Newburn were unanimously re-elected to the steering committee in 2006 for a 2006-2009 term.
+* In 2006, Mike Smith’s term was set to expire in 2008, and Tom Conte and Evelyn Duesterwald’s terms were set to expire in 2007, for the sake of staggering.
+* Ben Zorn was unanimously elected to the steering committee in 2006 for a staggered 2006-2008 term.
+
+## 2002 Elections
+
+* Wen-mei Hwu was unanimously elected to a 3-year term as steering committee member by that committee, starting 2/17/02.
+* Richard Johnson was unanimously elected as an annual chair by the steering committee, starting 3/15/02.
+
+## 2001 Elections
+
+* CJ Newburn was unanimously elected to a 3-year term as steering committee chair by that committee, starting 8/15/01.
