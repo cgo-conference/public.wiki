@@ -6,11 +6,11 @@
 | Carol Eidt | Term | X | X | RE | X | X | EL | | | | GC |
 | Alexandra Jimborean |  | | | PC |  | | | | | | |
 | Mahmut Kandemir |  | | | GC |  | | | | | | |
-| Scott Mahlke |  | | | SC | SC | SC | X | RE | PC | X | EL |
+| Scott Mahlke |  | | | Term* | X* | X* | X | RE | PC | X | EL |
 | Jason Mars |  | Term | GC | X | RE | X | X | PC/EL | | | |
 | Tipp Moseley |  | | | PC | | | | | GC | | |
 | Kunle Olukotun |  |  |  | Term | X | X | RE | GC | X | EL | |
-| Fabrice Rastello |  |  |  | Term | X | X | PC/EL | | | | |
+| Fabrice Rastello | Term* | X* | X* | RE | X | X | PC/EL | | | | |
 | Vijay Janapa Reddi |  |  |  | Term | X | GC | RE | X | PC | EL | |
 | Aaron Smith |  | Term | X | X | EL | PC | | GC | | | |
 | Lingjia Tang |  | | GC | |  | PC | | | | | |
@@ -39,16 +39,16 @@
 | Uma Srinivasan |  | | |  | | PC | |   | | | | |
 | Greg Steffan |  | | |  | | | | | GC | | | |
 | David Tarditi |  | | |  | | | | | | GC | | |
-| Olivier Temam |  | | SC | SC | SC | X | EL | GC | | | | |
+| Olivier Temam |  | | Term* | X* | X* | X | EL | GC | | | | |
 | Chenggang Wu  |  | | | | | GC | | | | | | |
 | Youfeng Wu  |  | | PC | | | | | | | | | |
-| Ben Zorn |  | | | | | SC | SC | SC | RE | X | RE | X | EL |
+| Ben Zorn |  | | | | | Term* | X* | X* | RE | X | RE | X | EL |
 
 * GC - general chair is an honorary member
 * EL - elected to steering committee for next three CGOs
 * PC - program chair is an honorary member
 * RE - re-elected to steering committee for next three CGOs
-* SC - steering committee chair
+* '*' - steering committee chair
 
 *HOWTO Update*
 * The reported year corresponds to the year of the conference. e.g. PC chair selected in 2018 for CGO 2019 is reported PC 2019.
