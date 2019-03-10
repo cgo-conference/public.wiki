@@ -11,7 +11,7 @@ HowTo's
 
 Statistics
 * [Publications per Author](Author-Activity)
-* [Conference Organizers](Organizers)
+* [Conference Organizers](Conference-Organizers)
 * [Past Conference Registration Fees](Main-Conference-Registration-Fees)
 * [Best Paper Awards](Best-Paper-Awards)
 * [Test of Time Awards](Test-of-Time-Awards)
