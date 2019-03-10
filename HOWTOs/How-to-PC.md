@@ -14,6 +14,7 @@
     - co-located with PACT or MICRO
     - two half days @2/3 locations in parallel
     - organise a short workshop with the PC members before/after
+3. Make sure there is wifi for attendees and that it works.
 
 ### Preparing for Submissions
 1. Ask a student to help setup EasyChair or HotCRP in preparation of accepting submissions.
@@ -25,6 +26,17 @@
 2. Review the CFP to make sure there are not new topics that need to be added or old ones that need to be removed. Ask the SC to approve the CFP.
 3. Advertise the CFP often. Email a pdf and text version to the PC and to your contacts at other institutions and ask them to help distribute.
 4. Add the latest call to [WikiCFP](http://www.wikicfp.com/cfp/program?id=429&f=Symposium%20on%20Code%20Generation%20and%20Optimization)
+
+### Running the PC Meeting
+
+1. Before the PC meeting assign one discussion lead for each paper.
+2. Arrive early and check that the room is setup and ready. Does the projector work? How about the wifi? 
+3. Make sure there is coffee and tea through out the day. Add several breaks into your schedule.
+4. Be aware that some PC members might need to leave early to catch flights. Ask before the meeting for conflicts and try to discuss papers that involve these PC members earlier in the schedule.
+5. CGO uses double blind reviewing and conflicted PC members should be asked to leave the room during the discussion. 
+6. It is common for PC members to want to table papers for later discussion when they cannot reach a consensus. Try to avoid this as much as possible and force the PC to make a decision. It is often harder later to pick up the discussion where it left off.
+7. CGO traditional does not sheperd papers. One or two may be acceptable but ensure the shepherds are assigned in the PC meeting and that authors know their paper has been "conditionally" accepted per review by the shepherd. 
+
 
 ### Dates
 1. **Submission deadline**: Always in September. See [past deadlines](Conference-Deadlines). Try not to move it earlier or we take the risk loosing European submissions
