@@ -3,7 +3,6 @@ The information is organized as follows:
 * All [Steering Committee](SC) related information (notes, membership, logistics, policies,...)
 * A Whiteboard for on-going discussions, issues, suggestions, etc
 * A [How To](HOWTOs) on CGO conference organization: a generic step-by-step description of the tasks of the CGO organizer, and a set of associated advices.
-* Information about past Sponsors
 * Statistics about past conferences, #publications per author, etc
 The per-year experience of past organizers.
 
