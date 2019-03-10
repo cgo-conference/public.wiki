@@ -1,274 +1,161 @@
-1. Scott A. Mahlke: 13 papers: 2013x2 2012x2 2011 2009 2008 2007 2006 2005 2004x2 2003 
-2. David I. August: 12 papers: 2017 2013 2012x3 2010 2008x2 2005x2 2004 2003 
-3. Jingling Xue: 12 papers: 2018x2 2017 2016x2 2014 2013 2012 2011x2 2010 2003 
-4. Robert Hundt: 10 papers: 2016 2013 2011 2010x3 2009 2007 2006 2004 
-5. Mahmut T. Kandemir: 9 papers: 2016 2015 2013 2012 2011x2 2007 2006 2005 
-6. Youfeng Wu: 9 papers: 2014 2013 2011x2 2010 2007x2 2006 2004 
-7. Michael F. P. O'Boyle: 8 papers: 2017 2016 2014 2013x2 2009 2007 2006 
-8. Cheng Wang: 8 papers: 2014 2013 2011x2 2010 2007x2 2006 
-9. Derek Bruening: 7 papers: 2015 2013 2011 2010 2006 2005 2003 
-10. Pen-Chung Yew: 7 papers: 2012 2010x2 2009 2005x2 2003 
-11. Fernando Magno Quint&#227;o Pereira: 7 papers: 2018 2017 2016x2 2013x2 2009 
-12. Xu Liu: 7 papers: 2018x3 2016x2 2014 2011 
-13. Saman P. Amarasinghe: 7 papers: 2011 2010 2007 2005x3 2003 
-14. R. Govindarajan: 7 papers: 2017 2015 2014 2013 2012 2009 2008 
-15. Easwaran Raman: 6 papers: 2011 2008x2 2007 2005 2004 
-16. Neil Vachharajani: 6 papers: 2011 2010x2 2008 2005 2003 
-17. Xiaobing Feng: 6 papers: 2018 2013 2011 2010x2 2009 
-18. Kunle Olukotun: 5 papers: 2016 2015 2014 2011 2003 
-19. Albert Cohen: 5 papers: 2014 2013 2011x2 2007 
-20. Sebastian Hack: 5 papers: 2018 2017 2015 2011 2008 
-21. John Cavazos: 5 papers: 2013 2012 2011 2007 2006 
-22. Markus P&#252;schel: 5 papers: 2018x2 2016 2014 2009 
-23. Mark G. Stoodley: 5 papers: 2011 2008 2007 2006 2005 
-24. David A. Padua: 5 papers: 2014 2013 2012 2005 2004 
-25. Fabrice Rastello: 5 papers: 2013 2009 2008 2007 2004 
-26. Qin Zhao: 5 papers: 2015 2011 2010 2008 2007 
-27. Mary Lou Soffa: 5 papers: 2012 2010 2009 2005 2003 
-28. Jason Mars: 4 papers: 2012 2010 2009 2007 
-29. David Xinliang Li: 4 papers: 2017 2016 2011 2010 
-30. Vijay Sundaresan: 4 papers: 2013 2008 2006 2005 
-31. P. Sadayappan: 4 papers: 2015 2014 2011 2010 
-32. Rajiv Gupta: 4 papers: 2014 2013 2004 2003 
-33. Bruce R. Childers: 4 papers: 2009 2007 2005 2003 
-34. Chandra Krintz: 4 papers: 2007 2006 2005 2003 
-35. Chenggang Wu: 4 papers: 2014 2011 2010 2009 
-36. Tipp Moseley: 4 papers: 2016 2013 2009 2007 
-37. Ali-Reza Adl-Tabatabai: 4 papers: 2014 2008 2007 2004 
-38. Zheng Wang: 4 papers: 2017x2 2013x2 
-39. Craig B. Zilles: 4 papers: 2008x2 2005 2004 
-40. Edson Borin: 4 papers: 2011x2 2010 2006 
-41. Kim M. Hazelwood: 4 papers: 2007 2006 2004 2003 
-42. Hanspeter M&#246;ssenb&#246;ck: 4 papers: 2018 2014 2008 2007 
-43. Mar&#237;a Jes&#250;s Garzar&#225;n: 4 papers: 2012 2009 2005 2004 
-44. Thomas B. Jablin: 4 papers: 2017 2013 2012 2010 
-45. Harish Patil: 4 papers: 2014 2012 2010 2004 
-46. Xiaotong Zhuang: 4 papers: 2009 2008 2006 2005 
-47. Guang R. Gao: 4 papers: 2015 2010 2004x2 
-48. Mary W. Hall: 4 papers: 2014 2005x2 2004 
-49. Dhruva R. Chakrabarti: 4 papers: 2011 2006x2 2004 
-50. Peng Wu: 4 papers: 2014 2011 2009 2005 
-51. Jialu Huang: 3 papers: 2013 2012 2010 
-52. Tobias Grosser: 3 papers: 2018 2017 2014 
-53. Matthew J. Thazhuthaveetil: 3 papers: 2009 2007 2005 
-54. John A. Stratton: 3 papers: 2015 2010 2008 
-55. Kathryn S. McKinley: 3 papers: 2016 2006 2005 
-56. Michael D. Bond: 3 papers: 2017 2005 2004 
-57. Louis-No&#235;l Pouchet: 3 papers: 2015 2011 2007 
-58. Ben Hardekopf: 3 papers: 2015 2014 2011 
-59. Lei Wang: 3 papers: 2011 2010 2009 
-60. Jack W. Davidson: 3 papers: 2007 2006 2003 
-61. Shiliang Hu: 3 papers: 2011 2010 2004 
-62. Lieven Eeckhout: 3 papers: 2010 2008 2006 
-63. Jianjun Li: 3 papers: 2014 2011 2009 
-64. Yulei Sui: 3 papers: 2016 2014 2013 
-65. Hongbo Rong: 3 papers: 2014 2004x2 
-66. Tao Zhang: 3 papers: 2008 2006 2005 
-67. Toshio Nakatani: 3 papers: 2011 2010 2003 
-68. Christos Margiolas: 3 papers: 2018 2016 2014 
-69. Edwin V. Bonilla: 3 papers: 2009 2007 2006 
-70. Hideaki Komatsu: 3 papers: 2010x2 2003 
-71. Ramaswamy Govindarajan: 3 papers: 2011 2004x2 
-72. Vijay Janapa Reddi: 3 papers: 2012 2007x2 
-73. Manish Vachharajani: 3 papers: 2010x2 2003 
-74. Y. N. Srikant: 3 papers: 2009 2007 2005 
-75. R. Sekar: 3 papers: 2015 2012 2008 
-76. Jun Liu: 3 papers: 2012 2011x2 
-77. Todd M. Austin: 3 papers: 2015 2013 2011 
-78. James Tuck: 3 papers: 2012 2011 2010 
-79. Xipeng Shen: 3 papers: 2013 2010 2009 
-80. Gregory Lueck: 3 papers: 2014 2012 2010 
-81. Ram Rangan: 3 papers: 2010 2008 2005 
-82. Seth Copen Goldstein: 3 papers: 2008 2005 2003 
-83. Jesse Fang: 3 papers: 2007 2004x2 
-84. John M. Mellor-Crummey: 3 papers: 2014 2012 2011 
-85. Guilherme Ottoni: 3 papers: 2017 2008 2005 
-86. Cristiano Pereira: 3 papers: 2014 2012 2010 
-87. Wen-mei W. Hwu: 3 papers: 2015 2010 2008 
-88. Nick P. Johnson: 3 papers: 2017 2013 2012 
-89. David B. Whalley: 3 papers: 2013 2007 2006 
-90. Weng-Fai Wong: 3 papers: 2008 2007 2004 
-91. Tatiana Shpeisman: 3 papers: 2016 2014 2008 
-92. Stefanos Kaxiras: 3 papers: 2017x2 2014 
-93. Hugh Leather: 3 papers: 2017x2 2009 
-94. Bj&#246;rn Franke: 3 papers: 2012 2010 2006 
-95. Brad Calder: 3 papers: 2006x2 2003 
-96. Daniele G. Spampinato: 3 papers: 2018 2016 2014 
-97. Yuanrui Zhang: 3 papers: 2013 2011x2 
-98. Christian Wimmer: 3 papers: 2013 2010 2008 
-99. Gagan Agrawal: 3 papers: 2018 2016 2013 
-100. Jos&#233; Nelson Amaral: 3 papers: 2011 2009 2007 
-101. Wei Ding: 3 papers: 2015 2013 2011 
-102. Brian T. Lewis: 3 papers: 2016 2014 2004 
-103. Xiangyu Zhang: 3 papers: 2009 2004 2003 
-104. Alexandra Jimborean: 3 papers: 2017x2 2014 
-105. Frank Mueller: 3 papers: 2013 2012 2003 
-106. David Black-Schaffer: 3 papers: 2014 2013 2012 
-107. Magnus Sj&#228;lander: 2 papers: 2017 2013 
-108. Naveen Kumar: 2 papers: 2009 2003 
-109. Raksit Ashok: 2 papers: 2011 2010 
-110. Guilin Chen: 2 papers: 2007 2005 
-111. Sandya Mannarswamy: 2 papers: 2007 2006 
-112. Brian R. Murphy: 2 papers: 2008 2004 
-113. Olivier Temam: 2 papers: 2007 2004 
-114. Christophe Dubach: 2 papers: 2018 2017 
-115. Tiark Rompf: 2 papers: 2018 2016 
-116. Stephen R. Beard: 2 papers: 2017 2013 
-117. Soo-Mook Moon: 2 papers: 2015 2010 
-118. Matthew J. Bridges: 2 papers: 2008 2005 
-119. Rajkishore Barik: 2 papers: 2016 2014 
-120. Spyridon Triantafyllis: 2 papers: 2005 2003 
-121. Alexandre E. Eichenberger: 2 papers: 2010 2005 
-122. Michael F. Spear: 2 papers: 2013 2009 
-123. F. Jes&#250;s S&#225;nchez: 2 papers: 2007 2003 
-124. Yang Ni: 2 papers: 2014 2012 
-125. Dehao Chen: 2 papers: 2016 2010 
-126. Jithendra Srinivas: 2 papers: 2015 2013 
-127. Bingsheng He: 2 papers: 2017 2015 
-128. Valeria Bertacco: 2 papers: 2013 2011 
-129. Sara S. Baghsorkhi: 2 papers: 2018 2008 
-130. Michael Bedford Taylor: 2 papers: 2016 2013 
-131. Gansha Wu: 2 papers: 2011 2006 
-132. Shin-Ming Liu: 2 papers: 2006 2004 
-133. Mauricio J. Serrano: 2 papers: 2009 2008 
-134. Josep M. Codina: 2 papers: 2007x2 
-135. Hai Jin: 2 papers: 2018 2015 
-136. Kenneth Hoste: 2 papers: 2010 2008 
-137. Timothy Garnett: 2 papers: 2006 2003 
-138. Daniel M. Lavery: 2 papers: 2003x2 
-139. Simone Campanoni: 2 papers: 2015 2012 
-140. Pavlos Petoumenos: 2 papers: 2017x2 
-141. Howard Chen: 2 papers: 2005 2003 
-142. Jacques A. Pienaar: 2 papers: 2016 2013 
-143. Brian Demsky: 2 papers: 2016 2015 
-144. Grigori Fursin: 2 papers: 2007 2006 
-145. Alexandre Duchateau: 2 papers: 2013 2007 
-146. Sanjay V. Rajopadhye: 2 papers: 2012 2010 
-147. Camil Demetrescu: 2 papers: 2016 2014 
-148. Byron Hawkins: 2 papers: 2016 2015 
-149. Atanas Rountev: 2 papers: 2014x2 
-150. Andr&#233; Seznec: 2 papers: 2015 2013 
-151. Huimin Cui: 2 papers: 2011 2010 
-152. Robert S. Cohn: 2 papers: 2006 2004 
-153. Rajiv A. Ravindran: 2 papers: 2005 2004 
-154. Laure Gonnord: 2 papers: 2017 2016 
-155. Mikhail Smelyanskiy: 2 papers: 2004 2003 
-156. Gary S. Tyson: 2 papers: 2007 2006 
-157. Steven S. Lumetta: 2 papers: 2015 2003 
-158. Beno&#238;t Dupont de Dinechin: 2 papers: 2009 2008 
-159. Pramod Ramarao: 2 papers: 2008 2006 
-160. Tatsushi Inagaki: 2 papers: 2010 2003 
-161. Mauricio Breternitz Jr.: 2 papers: 2010 2004 
-162. Mian Lu: 2 papers: 2015x2 
-163. Eunjung Park: 2 papers: 2012 2011 
-164. Erik Hagersten: 2 papers: 2013 2012 
-165. Vasileios Porpodas: 2 papers: 2018 2015 
-166. Glenn H. Holloway: 2 papers: 2015 2012 
-167. Jacqueline Chame: 2 papers: 2005x2 
-168. William Jalby: 2 papers: 2014 2007 
-169. Abhinav Das: 2 papers: 2006 2005 
-170. Yongpeng Zhang: 2 papers: 2013 2012 
-171. Timothy Sherwood: 2 papers: 2006 2005 
-172. Kevin Williams: 2 papers: 2011 2010 
-173. Michelle Mills Strout: 2 papers: 2018 2014 
-174. Maroua Maalej: 2 papers: 2017 2016 
-175. Peter Marwedel: 2 papers: 2012 2009 
-176. Paolo Bientinesi: 2 papers: 2018x2 
-177. Lukas Stadler: 2 papers: 2018 2014 
-178. Wenguang Chen: 2 papers: 2017 2010 
-179. Shih-Wei Liao: 2 papers: 2006 2004 
-180. Jiwei Lu: 2 papers: 2006 2005 
-181. Subhajit Roy: 2 papers: 2013 2009 
-182. Kapil Vaswani: 2 papers: 2007 2005 
-183. Qiang Zeng: 2 papers: 2018 2014 
-184. Nathan Clark: 2 papers: 2007 2004 
-185. Rei Odaira: 2 papers: 2010 2005 
-186. Wei-Yu Chen: 2 papers: 2018 2007 
-187. Xiaofei Liao: 2 papers: 2018 2015 
-188. David M. Brooks: 2 papers: 2015 2012 
-189. Probir Roy: 2 papers: 2018 2016 
-190. Peng Jiang: 2 papers: 2018 2016 
-191. Zhiyuan Li: 2 papers: 2013 2004 
-192. Roni Rosner: 2 papers: 2010 2004 
-193. C&#233;dric Bastoul: 2 papers: 2016 2007 
-194. Gu-Yeon Wei: 2 papers: 2015 2012 
-195. Bo Huang: 2 papers: 2007 2006 
-196. Dirk Grunwald: 2 papers: 2009 2007 
-197. Chen Ding: 2 papers: 2013 2009 
-198. Vasileios Spiliopoulos: 2 papers: 2017 2014 
-199. Yun Zhang: 2 papers: 2012 2010 
-200. Dacong Yan: 2 papers: 2014x2 
-201. Tong Chen: 2 papers: 2008 2003 
-202. Vineeth Kashyap: 2 papers: 2015 2014 
-203. Alban Douillet: 2 papers: 2004x2 
-204. Xinwei Xie: 2 papers: 2012 2011 
-205. Antonia Zhai: 2 papers: 2005 2004 
-206. Jayvant Anantpur: 2 papers: 2017 2013 
-207. Shuaiwen Leon Song: 2 papers: 2018x2 
-208. Arun Raman: 2 papers: 2010 2008 
-209. Byoungro So: 2 papers: 2011 2004 
-210. Guei-Yuan Lueh: 2 papers: 2018 2006 
-211. James E. Smith: 2 papers: 2004x2 
-212. Enric Gibert: 2 papers: 2014 2003 
-213. Bo Wu: 2 papers: 2017 2013 
-214. Ho-Seop Kim: 2 papers: 2007 2003 
-215. Priya Nagpurkar: 2 papers: 2006 2005 
-216. Michael Franz: 2 papers: 2013 2010 
-217. Feng Mao: 2 papers: 2010 2009 
-218. Alain Darte: 2 papers: 2009 2007 
-219. Hyoun Kyu Cho: 2 papers: 2013x2 
-220. Felix V. Agakov: 2 papers: 2007 2006 
-221. Konstantinos Koukos: 2 papers: 2017 2014 
-222. Marc Berndl: 2 papers: 2005 2003 
-223. Wei Huo: 2 papers: 2013 2010 
-224. Edward S. Davidson: 2 papers: 2004 2003 
-225. Ramesh Peri: 2 papers: 2009 2007 
-226. Milind Chabbi: 2 papers: 2014 2012 
-227. Long Zheng: 2 papers: 2018 2015 
-228. Doug Simon: 2 papers: 2018 2013 
-229. Uma Srinivasan: 2 papers: 2009 2004 
-230. Santosh Pande: 2 papers: 2006 2005 
-231. Zhaohui Du: 2 papers: 2011 2006 
-232. Erven Rohou: 2 papers: 2015 2011 
-233. Jaydeep Marathe: 2 papers: 2010 2003 
-234. Sebastian Winkel: 2 papers: 2008 2004 
-235. Thomas W&#252;rthinger: 2 papers: 2018 2014 
-236. Walter Binder: 2 papers: 2018 2012 
-237. Sally A. McKee: 2 papers: 2013 2003 
-238. Jae W. Lee: 2 papers: 2012x2 
-239. Vinod Grover: 2 papers: 2013 2010 
-240. Michael Hind: 2 papers: 2006 2005 
-241. Mark Stephenson: 2 papers: 2010 2005 
-242. Christophe Guillon: 2 papers: 2009 2004 
-243. Soham Chakraborty: 2 papers: 2017 2016 
-244. Dorit Nuzman: 2 papers: 2011 2006 
-245. Dong-yuan Chen: 2 papers: 2005 2003 
-246. Manjunath Kudlur: 2 papers: 2008 2004 
-247. Niranjan Hasabnis: 2 papers: 2015 2012 
-248. Krste Asanovic: 2 papers: 2013 2008 
-249. Thomas R. Gross: 2 papers: 2018 2012 
-250. Qi Zhang: 2 papers: 2006x2 
-251. Wei-Chung Hsu: 2 papers: 2005 2003 
-252. Michael L. Chu: 2 papers: 2006 2004 
-253. Xiaoming Li: 2 papers: 2005 2004 
-254. Denis Barthou: 2 papers: 2013 2007 
-255. Hyesoon Kim: 2 papers: 2007 2006 
-256. Santosh Nagarakatte: 2 papers: 2016 2014 
-257. Yuelu Duan: 2 papers: 2010 2009 
-258. David R. Kaeli: 2 papers: 2017 2007 
-259. Prasad A. Kulkarni: 2 papers: 2007 2006 
-260. Silvius Rus: 2 papers: 2011 2009 
-261. Chunling Hu: 2 papers: 2016 2014 
-262. Kevin Fan: 2 papers: 2008 2004 
-263. Onur Mutlu: 2 papers: 2007 2006 
-264. William Arthur: 2 papers: 2015 2013 
-265. Sudhakar Yalamanchili: 2 papers: 2014 2012 
-266. James E. Smith: 2 papers: 2004 2003 
-267. David Gregg: 2 papers: 2018 2010 
-268. Marius Pirvu: 2 papers: 2013 2011 
-269. Vitor Paisante: 2 papers: 2017 2016 
-270. Zhenjiang Wang: 2 papers: 2014 2010 
-271. Yale N. Patt: 2 papers: 2007 2006 
-272. Benoit Boissinot: 2 papers: 2009 2008 
-273. Heiko Falk: 2 papers: 2012 2009 
-274. Joseph L. Greathouse: 2 papers: 2017 2011 
+### 13 publications @CGO
+1. [Scott A. Mahlke](https://dblp.org/pers/hd/m/Mahlke:Scott_A=) (2013x2 2012x2 2011 2009 2008 2007 2006 2005 2004x2 2003)
+
+### 12 publications @CGO
+2. [David I. August](https://dblp.org/pers/hd/a/August:David_I=) (2017 2013 2012x3 2010 2008x2 2005x2 2004 2003)
+3. [Jingling Xue](https://dblp.org/pers/hd/x/Xue:Jingling) (2018x2 2017 2016x2 2014 2013 2012 2011x2 2010 2003)
+
+### 10 publications @CGO
+4. [Robert Hundt](https://dblp.org/pers/hd/h/Hundt:Robert) (2016 2013 2011 2010x3 2009 2007 2006 2004)
+
+### 9 publications @CGO
+5. [Mahmut T. Kandemir](https://dblp.org/pers/hd/k/Kandemir:Mahmut_T=) (2016 2015 2013 2012 2011x2 2007 2006 2005)
+6. [Youfeng Wu](https://dblp.org/pers/hd/w/Wu:Youfeng) (2014 2013 2011x2 2010 2007x2 2006 2004)
+
+### 8 publications @CGO
+7. [Cheng Wang](https://dblp.org/pers/hd/w/Wang_0013:Cheng) (2014 2013 2011x2 2010 2007x2 2006)
+8. [Michael F. P. O'Boyle](https://dblp.org/pers/hd/o/O=Boyle:Michael_F=_P=) (2017 2016 2014 2013x2 2009 2007 2006)
+
+### 7 publications @CGO
+9. [Derek Bruening](https://dblp.org/pers/hd/b/Bruening:Derek) (2015 2013 2011 2010 2006 2005 2003)
+10. [Xu Liu](https://dblp.org/pers/hd/l/Liu_0001:Xu) (2018x3 2016x2 2014 2011)
+11. [R. Govindarajan](https://dblp.org/pers/hd/g/Govindarajan:R=) (2017 2015 2014 2013 2012 2009 2008)
+12. [Fernando Magno Quint&#227;o Pereira](https://dblp.org/pers/hd/p/Pereira:Fernando_Magno_Quint=atilde=o) (2018 2017 2016x2 2013x2 2009)
+13. [Saman P. Amarasinghe](https://dblp.org/pers/hd/a/Amarasinghe:Saman_P=) (2011 2010 2007 2005x3 2003)
+14. [Pen-Chung Yew](https://dblp.org/pers/hd/y/Yew:Pen=Chung) (2012 2010x2 2009 2005x2 2003)
+
+### 6 publications @CGO
+15. [Xiaobing Feng](https://dblp.org/pers/hd/f/Feng_0002:Xiaobing) (2018 2013 2011 2010x2 2009)
+16. [Easwaran Raman](https://dblp.org/pers/hd/r/Raman:Easwaran) (2011 2008x2 2007 2005 2004)
+17. [Neil Vachharajani](https://dblp.org/pers/hd/v/Vachharajani:Neil) (2011 2010x2 2008 2005 2003)
+
+### 5 publications @CGO
+18. [David A. Padua](https://dblp.org/pers/hd/p/Padua:David_A=) (2014 2013 2012 2005 2004)
+19. [Mark G. Stoodley](https://dblp.org/pers/hd/s/Stoodley:Mark_G=) (2011 2008 2007 2006 2005)
+20. [Sebastian Hack](https://dblp.org/pers/hd/h/Hack:Sebastian) (2018 2017 2015 2011 2008)
+21. [John Cavazos](https://dblp.org/pers/hd/c/Cavazos:John) (2013 2012 2011 2007 2006)
+22. [Qin Zhao](https://dblp.org/pers/hd/z/Zhao:Qin) (2015 2011 2010 2008 2007)
+23. [Albert Cohen](https://dblp.org/pers/hd/c/Cohen_0001:Albert) (2014 2013 2011x2 2007)
+24. [Mary Lou Soffa](https://dblp.org/pers/hd/s/Soffa:Mary_Lou) (2012 2010 2009 2005 2003)
+25. [Markus P&#252;schel](https://dblp.org/pers/hd/p/P=uuml=schel:Markus) (2018x2 2016 2014 2009)
+26. [Fabrice Rastello](https://dblp.org/pers/hd/r/Rastello:Fabrice) (2013 2009 2008 2007 2004)
+27. [Kunle Olukotun](https://dblp.org/pers/hd/o/Olukotun:Kunle) (2016 2015 2014 2011 2003)
+
+### 4 publications @CGO
+28. [Dhruva R. Chakrabarti](https://dblp.org/pers/hd/c/Chakrabarti:Dhruva_R=) (2011 2006x2 2004)
+29. [Xiaotong Zhuang](https://dblp.org/pers/hd/z/Zhuang:Xiaotong) (2009 2008 2006 2005)
+30. [Guang R. Gao](https://dblp.org/pers/hd/g/Gao:Guang_R=) (2015 2010 2004x2)
+31. [Craig B. Zilles](https://dblp.org/pers/hd/z/Zilles:Craig_B=) (2008x2 2005 2004)
+32. [Chandra Krintz](https://dblp.org/pers/hd/k/Krintz:Chandra) (2007 2006 2005 2003)
+33. [Rajiv Gupta](https://dblp.org/pers/hd/g/Gupta_0001:Rajiv) (2014 2013 2004 2003)
+34. [Edson Borin](https://dblp.org/pers/hd/b/Borin:Edson) (2011x2 2010 2006)
+35. [Tipp Moseley](https://dblp.org/pers/hd/m/Moseley:Tipp) (2016 2013 2009 2007)
+36. [Kim M. Hazelwood](https://dblp.org/pers/hd/h/Hazelwood:Kim_M=) (2007 2006 2004 2003)
+37. [Harish Patil](https://dblp.org/pers/hd/p/Patil:Harish) (2014 2012 2010 2004)
+38. [Jason Mars](https://dblp.org/pers/hd/m/Mars:Jason) (2012 2010 2009 2007)
+39. [Mary W. Hall](https://dblp.org/pers/hd/h/Hall:Mary_W=) (2014 2005x2 2004)
+40. [Vijay Sundaresan](https://dblp.org/pers/hd/s/Sundaresan:Vijay) (2013 2008 2006 2005)
+41. [Zheng Wang](https://dblp.org/pers/hd/w/Wang_0001:Zheng) (2017x2 2013x2)
+42. [Ali-Reza Adl-Tabatabai](https://dblp.org/pers/hd/a/Adl=Tabatabai:Ali=Reza) (2014 2008 2007 2004)
+43. [Chenggang Wu](https://dblp.org/pers/hd/w/Wu:Chenggang) (2014 2011 2010 2009)
+44. [Thomas B. Jablin](https://dblp.org/pers/hd/j/Jablin:Thomas_B=) (2017 2013 2012 2010)
+45. [Hanspeter M&#246;ssenb&#246;ck](https://dblp.org/pers/hd/m/M=ouml=ssenb=ouml=ck:Hanspeter) (2018 2014 2008 2007)
+46. [Bruce R. Childers](https://dblp.org/pers/hd/c/Childers:Bruce_R=) (2009 2007 2005 2003)
+47. [David Xinliang Li](https://dblp.org/pers/hd/l/Li:David_Xinliang) (2017 2016 2011 2010)
+48. [Peng Wu](https://dblp.org/pers/hd/w/Wu_0001:Peng) (2014 2011 2009 2005)
+49. [P. Sadayappan](https://dblp.org/pers/hd/s/Sadayappan:P=) (2015 2014 2011 2010)
+50. [Mar&#237;a Jes&#250;s Garzar&#225;n](https://dblp.org/pers/hd/g/Garzar=aacute=n:Mar=iacute=a_Jes=uacute=s) (2012 2009 2005 2004)
+
+### 3 publications @CGO
+51. [Jack W. Davidson](https://dblp.org/pers/hd/d/Davidson:Jack_W=) (2007 2006 2003)
+52. [Lieven Eeckhout](https://dblp.org/pers/hd/e/Eeckhout:Lieven) (2010 2008 2006)
+53. [James Tuck](https://dblp.org/pers/hd/t/Tuck:James) (2012 2011 2010)
+54. [Louis-No&#235;l Pouchet](https://dblp.org/pers/hd/p/Pouchet:Louis=No=euml=l) (2015 2011 2007)
+55. [Xiangyu Zhang](https://dblp.org/pers/hd/z/Zhang_0001:Xiangyu) (2009 2004 2003)
+56. [Hugh Leather](https://dblp.org/pers/hd/l/Leather:Hugh) (2017x2 2009)
+57. [Kathryn S. McKinley](https://dblp.org/pers/hd/m/McKinley:Kathryn_S=) (2016 2006 2005)
+58. [Vijay Janapa Reddi](https://dblp.org/pers/hd/r/Reddi:Vijay_Janapa) (2012 2007x2)
+59. [Ramaswamy Govindarajan](https://dblp.org/pers/hd/g/Govindarajan:Ramaswamy) (2011 2004x2)
+60. [Ben Hardekopf](https://dblp.org/pers/hd/h/Hardekopf:Ben) (2015 2014 2011)
+61. [Christian Wimmer](https://dblp.org/pers/hd/w/Wimmer:Christian) (2013 2010 2008)
+62. [David B. Whalley](https://dblp.org/pers/hd/w/Whalley:David_B=) (2013 2007 2006)
+63. [Gagan Agrawal](https://dblp.org/pers/hd/a/Agrawal:Gagan) (2018 2016 2013)
+64. [Lei Wang](https://dblp.org/pers/hd/w/Wang_0004:Lei) (2011 2010 2009)
+65. [Brad Calder](https://dblp.org/pers/hd/c/Calder:Brad) (2006x2 2003)
+66. [Matthew J. Thazhuthaveetil](https://dblp.org/pers/hd/t/Thazhuthaveetil:Matthew_J=) (2009 2007 2005)
+67. [Y. N. Srikant](https://dblp.org/pers/hd/s/Srikant:Y=_N=) (2009 2007 2005)
+68. [Wei Ding](https://dblp.org/pers/hd/d/Ding:Wei) (2015 2013 2011)
+69. [Yulei Sui](https://dblp.org/pers/hd/s/Sui:Yulei) (2016 2014 2013)
+70. [Manish Vachharajani](https://dblp.org/pers/hd/v/Vachharajani:Manish) (2010x2 2003)
+71. [Jialu Huang](https://dblp.org/pers/hd/h/Huang:Jialu) (2013 2012 2010)
+72. [Gregory Lueck](https://dblp.org/pers/hd/l/Lueck:Gregory) (2014 2012 2010)
+73. [Hideaki Komatsu](https://dblp.org/pers/hd/k/Komatsu:Hideaki) (2010x2 2003)
+74. [Christos Margiolas](https://dblp.org/pers/hd/m/Margiolas:Christos) (2018 2016 2014)
+75. [Michael D. Bond](https://dblp.org/pers/hd/b/Bond:Michael_D=) (2017 2005 2004)
+76. [Alexandra Jimborean](https://dblp.org/pers/hd/j/Jimborean:Alexandra) (2017x2 2014)
+77. [Edwin V. Bonilla](https://dblp.org/pers/hd/b/Bonilla:Edwin_V=) (2009 2007 2006)
+78. [Jun Liu](https://dblp.org/pers/hd/l/Liu_0008:Jun) (2012 2011x2)
+79. [Guilherme Ottoni](https://dblp.org/pers/hd/o/Ottoni:Guilherme) (2017 2008 2005)
+80. [Yuanrui Zhang](https://dblp.org/pers/hd/z/Zhang:Yuanrui) (2013 2011x2)
+81. [Weng-Fai Wong](https://dblp.org/pers/hd/w/Wong:Weng=Fai) (2008 2007 2004)
+82. [Ram Rangan](https://dblp.org/pers/hd/r/Rangan:Ram) (2010 2008 2005)
+83. [Todd M. Austin](https://dblp.org/pers/hd/a/Austin:Todd_M=) (2015 2013 2011)
+84. [Tobias Grosser](https://dblp.org/pers/hd/g/Grosser:Tobias) (2018 2017 2014)
+85. [Bj&#246;rn Franke](https://dblp.org/pers/hd/f/Franke:Bj=ouml=rn) (2012 2010 2006)
+86. [Cristiano Pereira](https://dblp.org/pers/hd/p/Pereira:Cristiano) (2014 2012 2010)
+87. [John M. Mellor-Crummey](https://dblp.org/pers/hd/m/Mellor=Crummey:John_M=) (2014 2012 2011)
+88. [Stefanos Kaxiras](https://dblp.org/pers/hd/k/Kaxiras:Stefanos) (2017x2 2014)
+89. [Wen-mei W. Hwu](https://dblp.org/pers/hd/h/Hwu:Wen=mei_W=) (2015 2010 2008)
+90. [Tatiana Shpeisman](https://dblp.org/pers/hd/s/Shpeisman:Tatiana) (2016 2014 2008)
+91. [Jianjun Li](https://dblp.org/pers/hd/l/Li:Jianjun) (2014 2011 2009)
+92. [David Black-Schaffer](https://dblp.org/pers/hd/b/Black=Schaffer:David) (2014 2013 2012)
+93. [John A. Stratton](https://dblp.org/pers/hd/s/Stratton:John_A=) (2015 2010 2008)
+94. [Toshio Nakatani](https://dblp.org/pers/hd/n/Nakatani:Toshio) (2011 2010 2003)
+95. [Hongbo Rong](https://dblp.org/pers/hd/r/Rong:Hongbo) (2014 2004x2)
+96. [Xipeng Shen](https://dblp.org/pers/hd/s/Shen:Xipeng) (2013 2010 2009)
+97. [Daniele G. Spampinato](https://dblp.org/pers/hd/s/Spampinato:Daniele_G=) (2018 2016 2014)
+98. [Jesse Fang](https://dblp.org/pers/hd/f/Fang:Jesse) (2007 2004x2)
+99. [Shiliang Hu](https://dblp.org/pers/hd/h/Hu:Shiliang) (2011 2010 2004)
+100. [Brian T. Lewis](https://dblp.org/pers/hd/l/Lewis:Brian_T=) (2016 2014 2004)
+101. [Nick P. Johnson](https://dblp.org/pers/hd/j/Johnson:Nick_P=) (2017 2013 2012)
+102. [R. Sekar](https://dblp.org/pers/hd/s/Sekar:R=) (2015 2012 2008)
+103. [Frank Mueller](https://dblp.org/pers/hd/m/Mueller:Frank) (2013 2012 2003)
+104. [Jos&#233; Nelson Amaral](https://dblp.org/pers/hd/a/Amaral:Jos=eacute=_Nelson) (2011 2009 2007)
+105. [Tao Zhang](https://dblp.org/pers/hd/z/Zhang:Tao) (2008 2006 2005)
+106. [Seth Copen Goldstein](https://dblp.org/pers/hd/g/Goldstein:Seth_Copen) (2008 2005 2003)
+
+### 2 publications @CGO
+* **Last in 2018**: [Lukas Stadler](https://dblp.org/pers/hd/s/Stadler:Lukas), [Long Zheng](https://dblp.org/pers/hd/z/Zheng_0003:Long), [Shuaiwen Leon Song](https://dblp.org/pers/hd/s/Song:Shuaiwen_Leon), [Guei-Yuan Lueh](https://dblp.org/pers/hd/l/Lueh:Guei=Yuan), [Thomas W&#252;rthinger](https://dblp.org/pers/hd/w/W=uuml=rthinger:Thomas), [Hai Jin](https://dblp.org/pers/hd/j/Jin_0001:Hai), [Paolo Bientinesi](https://dblp.org/pers/hd/b/Bientinesi:Paolo), [Michelle Mills Strout](https://dblp.org/pers/hd/s/Strout:Michelle_Mills), [Thomas R. Gross](https://dblp.org/pers/hd/g/Gross:Thomas_R=), [Sara S. Baghsorkhi](https://dblp.org/pers/hd/b/Baghsorkhi:Sara_S=), [Vasileios Porpodas](https://dblp.org/pers/hd/p/Porpodas:Vasileios), [Probir Roy](https://dblp.org/pers/hd/r/Roy:Probir), [David Gregg](https://dblp.org/pers/hd/g/Gregg:David), [Qiang Zeng](https://dblp.org/pers/hd/z/Zeng_0001:Qiang), [Xiaofei Liao](https://dblp.org/pers/hd/l/Liao:Xiaofei), [Walter Binder](https://dblp.org/pers/hd/b/Binder:Walter), [Doug Simon](https://dblp.org/pers/hd/s/Simon:Doug), [Christophe Dubach](https://dblp.org/pers/hd/d/Dubach:Christophe), [Wei-Yu Chen](https://dblp.org/pers/hd/c/Chen:Wei=Yu), [Peng Jiang](https://dblp.org/pers/hd/j/Jiang:Peng), [Tiark Rompf](https://dblp.org/pers/hd/r/Rompf:Tiark)
+* **Last in 2017**: [Magnus Sj&#228;lander](https://dblp.org/pers/hd/s/Sj=auml=lander:Magnus), [Vitor Paisante](https://dblp.org/pers/hd/p/Paisante:Vitor), [Vasileios Spiliopoulos](https://dblp.org/pers/hd/s/Spiliopoulos:Vasileios), [Stephen R. Beard](https://dblp.org/pers/hd/b/Beard:Stephen_R=), [Wenguang Chen](https://dblp.org/pers/hd/c/Chen:Wenguang), [Konstantinos Koukos](https://dblp.org/pers/hd/k/Koukos:Konstantinos), [Jayvant Anantpur](https://dblp.org/pers/hd/a/Anantpur:Jayvant), [Bingsheng He](https://dblp.org/pers/hd/h/He:Bingsheng), [David R. Kaeli](https://dblp.org/pers/hd/k/Kaeli:David_R=), [Laure Gonnord](https://dblp.org/pers/hd/g/Gonnord:Laure), [Joseph L. Greathouse](https://dblp.org/pers/hd/g/Greathouse:Joseph_L=), [Maroua Maalej](https://dblp.org/pers/hd/m/Maalej:Maroua), [Soham Chakraborty](https://dblp.org/pers/hd/c/Chakraborty:Soham), [Bo Wu](https://dblp.org/pers/hd/w/Wu_0002:Bo), [Pavlos Petoumenos](https://dblp.org/pers/hd/p/Petoumenos:Pavlos)
+* **Last in 2016**: [Byron Hawkins](https://dblp.org/pers/hd/h/Hawkins:Byron), [Santosh Nagarakatte](https://dblp.org/pers/hd/n/Nagarakatte:Santosh), [Jacques A. Pienaar](https://dblp.org/pers/hd/p/Pienaar:Jacques_A=), [Chunling Hu](https://dblp.org/pers/hd/h/Hu:Chunling), [Rajkishore Barik](https://dblp.org/pers/hd/b/Barik:Rajkishore), [Camil Demetrescu](https://dblp.org/pers/hd/d/Demetrescu:Camil), [C&#233;dric Bastoul](https://dblp.org/pers/hd/b/Bastoul:C=eacute=dric), [Michael Bedford Taylor](https://dblp.org/pers/hd/t/Taylor:Michael_Bedford), [Dehao Chen](https://dblp.org/pers/hd/c/Chen:Dehao), [Brian Demsky](https://dblp.org/pers/hd/d/Demsky:Brian)
+* **Last in 2015**: [Jithendra Srinivas](https://dblp.org/pers/hd/s/Srinivas:Jithendra), [Mian Lu](https://dblp.org/pers/hd/l/Lu:Mian), [Niranjan Hasabnis](https://dblp.org/pers/hd/h/Hasabnis:Niranjan), [Glenn H. Holloway](https://dblp.org/pers/hd/h/Holloway:Glenn_H=), [Simone Campanoni](https://dblp.org/pers/hd/c/Campanoni:Simone), [Vineeth Kashyap](https://dblp.org/pers/hd/k/Kashyap:Vineeth), [Andr&#233; Seznec](https://dblp.org/pers/hd/s/Seznec:Andr=eacute=), [Erven Rohou](https://dblp.org/pers/hd/r/Rohou:Erven), [David M. Brooks](https://dblp.org/pers/hd/b/Brooks:David_M=), [Soo-Mook Moon](https://dblp.org/pers/hd/m/Moon:Soo=Mook), [Steven S. Lumetta](https://dblp.org/pers/hd/l/Lumetta:Steven_S=), [Gu-Yeon Wei](https://dblp.org/pers/hd/w/Wei:Gu=Yeon), [William Arthur](https://dblp.org/pers/hd/a/Arthur:William)
+* **Last in 2014**: [Milind Chabbi](https://dblp.org/pers/hd/c/Chabbi:Milind), [Atanas Rountev](https://dblp.org/pers/hd/r/Rountev:Atanas), [Yang Ni](https://dblp.org/pers/hd/n/Ni:Yang), [Zhenjiang Wang](https://dblp.org/pers/hd/w/Wang:Zhenjiang), [Sudhakar Yalamanchili](https://dblp.org/pers/hd/y/Yalamanchili:Sudhakar), [Enric Gibert](https://dblp.org/pers/hd/g/Gibert:Enric), [Dacong Yan](https://dblp.org/pers/hd/y/Yan:Dacong), [William Jalby](https://dblp.org/pers/hd/j/Jalby:William)
+* **Last in 2013**: [Wei Huo](https://dblp.org/pers/hd/h/Huo:Wei), [Yongpeng Zhang](https://dblp.org/pers/hd/z/Zhang:Yongpeng), [Vinod Grover](https://dblp.org/pers/hd/g/Grover:Vinod), [Hyoun Kyu Cho](https://dblp.org/pers/hd/c/Cho:Hyoun_Kyu), [Zhiyuan Li](https://dblp.org/pers/hd/l/Li:Zhiyuan), [Marius Pirvu](https://dblp.org/pers/hd/p/Pirvu:Marius), [Alexandre Duchateau](https://dblp.org/pers/hd/d/Duchateau:Alexandre), [Chen Ding](https://dblp.org/pers/hd/d/Ding:Chen), [Subhajit Roy](https://dblp.org/pers/hd/r/Roy:Subhajit), [Krste Asanovic](https://dblp.org/pers/hd/a/Asanovic:Krste), [Denis Barthou](https://dblp.org/pers/hd/b/Barthou:Denis), [Michael Franz](https://dblp.org/pers/hd/f/Franz:Michael), [Sally A. McKee](https://dblp.org/pers/hd/m/McKee:Sally_A=), [Erik Hagersten](https://dblp.org/pers/hd/h/Hagersten:Erik), [Michael F. Spear](https://dblp.org/pers/hd/s/Spear:Michael_F=), [Valeria Bertacco](https://dblp.org/pers/hd/b/Bertacco:Valeria)
+* **Last in 2012**: [Heiko Falk](https://dblp.org/pers/hd/f/Falk:Heiko), [Eunjung Park](https://dblp.org/pers/hd/p/Park:Eunjung), [Xinwei Xie](https://dblp.org/pers/hd/x/Xie:Xinwei), [Jae W. Lee](https://dblp.org/pers/hd/l/Lee:Jae_W=), [Yun Zhang](https://dblp.org/pers/hd/z/Zhang_0005:Yun), [Peter Marwedel](https://dblp.org/pers/hd/m/Marwedel:Peter), [Sanjay V. Rajopadhye](https://dblp.org/pers/hd/r/Rajopadhye:Sanjay_V=)
+* **Last in 2011**: [Silvius Rus](https://dblp.org/pers/hd/r/Rus:Silvius), [Zhaohui Du](https://dblp.org/pers/hd/d/Du:Zhaohui), [Raksit Ashok](https://dblp.org/pers/hd/a/Ashok:Raksit), [Gansha Wu](https://dblp.org/pers/hd/w/Wu:Gansha), [Kevin Williams](https://dblp.org/pers/hd/w/Williams:Kevin), [Huimin Cui](https://dblp.org/pers/hd/c/Cui:Huimin), [Dorit Nuzman](https://dblp.org/pers/hd/n/Nuzman:Dorit), [Byoungro So](https://dblp.org/pers/hd/s/So:Byoungro)
+* **Last in 2010**: [Feng Mao](https://dblp.org/pers/hd/m/Mao:Feng), [Tatsushi Inagaki](https://dblp.org/pers/hd/i/Inagaki:Tatsushi), [Rei Odaira](https://dblp.org/pers/hd/o/Odaira:Rei), [Roni Rosner](https://dblp.org/pers/hd/r/Rosner:Roni), [Mark Stephenson](https://dblp.org/pers/hd/s/Stephenson:Mark), [Alexandre E. Eichenberger](https://dblp.org/pers/hd/e/Eichenberger:Alexandre_E=), [Yuelu Duan](https://dblp.org/pers/hd/d/Duan:Yuelu), [Kenneth Hoste](https://dblp.org/pers/hd/h/Hoste:Kenneth), [Jaydeep Marathe](https://dblp.org/pers/hd/m/Marathe:Jaydeep), [Mauricio Breternitz Jr.](https://dblp.org/pers/hd/b/Breternitz_Jr=:Mauricio), [Arun Raman](https://dblp.org/pers/hd/r/Raman:Arun)
+* **Last in 2009**: [Naveen Kumar](https://dblp.org/pers/hd/k/Kumar_0002:Naveen), [Uma Srinivasan](https://dblp.org/pers/hd/s/Srinivasan:Uma), [Beno&#238;t Dupont de Dinechin](https://dblp.org/pers/hd/d/Dinechin:Beno=icirc=t_Dupont_de), [Ramesh Peri](https://dblp.org/pers/hd/p/Peri:Ramesh), [Alain Darte](https://dblp.org/pers/hd/d/Darte:Alain), [Christophe Guillon](https://dblp.org/pers/hd/g/Guillon:Christophe), [Benoit Boissinot](https://dblp.org/pers/hd/b/Boissinot:Benoit), [Mauricio J. Serrano](https://dblp.org/pers/hd/s/Serrano:Mauricio_J=), [Dirk Grunwald](https://dblp.org/pers/hd/g/Grunwald:Dirk)
+* **Last in 2008**: [Pramod Ramarao](https://dblp.org/pers/hd/r/Ramarao:Pramod), [Manjunath Kudlur](https://dblp.org/pers/hd/k/Kudlur:Manjunath), [Tong Chen](https://dblp.org/pers/hd/c/Chen:Tong), [Sebastian Winkel](https://dblp.org/pers/hd/w/Winkel:Sebastian), [Brian R. Murphy](https://dblp.org/pers/hd/m/Murphy:Brian_R=), [Matthew J. Bridges](https://dblp.org/pers/hd/b/Bridges:Matthew_J=), [Kevin Fan](https://dblp.org/pers/hd/f/Fan:Kevin)
+* **Last in 2007**: [Bo Huang](https://dblp.org/pers/hd/h/Huang_0002:Bo), [Felix V. Agakov](https://dblp.org/pers/hd/a/Agakov:Felix_V=), [Nathan Clark](https://dblp.org/pers/hd/c/Clark:Nathan), [Prasad A. Kulkarni](https://dblp.org/pers/hd/k/Kulkarni:Prasad_A=), [Olivier Temam](https://dblp.org/pers/hd/t/Temam:Olivier), [Yale N. Patt](https://dblp.org/pers/hd/p/Patt:Yale_N=), [Ho-Seop Kim](https://dblp.org/pers/hd/k/Kim:Ho=Seop), [Grigori Fursin](https://dblp.org/pers/hd/f/Fursin:Grigori), [F. Jes&#250;s S&#225;nchez](https://dblp.org/pers/hd/s/S=aacute=nchez:F=_Jes=uacute=s), [Sandya Mannarswamy](https://dblp.org/pers/hd/m/Mannarswamy:Sandya), [Josep M. Codina](https://dblp.org/pers/hd/c/Codina:Josep_M=), [Guilin Chen](https://dblp.org/pers/hd/c/Chen:Guilin), [Kapil Vaswani](https://dblp.org/pers/hd/v/Vaswani:Kapil), [Hyesoon Kim](https://dblp.org/pers/hd/k/Kim:Hyesoon), [Onur Mutlu](https://dblp.org/pers/hd/m/Mutlu:Onur), [Gary S. Tyson](https://dblp.org/pers/hd/t/Tyson:Gary_S=)
+* **Last in 2006**: [Michael Hind](https://dblp.org/pers/hd/h/Hind:Michael), [Priya Nagpurkar](https://dblp.org/pers/hd/n/Nagpurkar:Priya), [Shin-Ming Liu](https://dblp.org/pers/hd/l/Liu:Shin=Ming), [Robert S. Cohn](https://dblp.org/pers/hd/c/Cohn:Robert_S=), [Michael L. Chu](https://dblp.org/pers/hd/c/Chu:Michael_L=), [Santosh Pande](https://dblp.org/pers/hd/p/Pande:Santosh), [Timothy Sherwood](https://dblp.org/pers/hd/s/Sherwood:Timothy), [Qi Zhang](https://dblp.org/pers/hd/z/Zhang:Qi), [Timothy Garnett](https://dblp.org/pers/hd/g/Garnett:Timothy), [Abhinav Das](https://dblp.org/pers/hd/d/Das:Abhinav), [Shih-Wei Liao](https://dblp.org/pers/hd/l/Liao:Shih=Wei), [Jiwei Lu](https://dblp.org/pers/hd/l/Lu:Jiwei)
+* **Last in 2005**: [Wei-Chung Hsu](https://dblp.org/pers/hd/h/Hsu:Wei=Chung), [Antonia Zhai](https://dblp.org/pers/hd/z/Zhai:Antonia), [Jacqueline Chame](https://dblp.org/pers/hd/c/Chame:Jacqueline), [Rajiv A. Ravindran](https://dblp.org/pers/hd/r/Ravindran:Rajiv_A=), [Howard Chen](https://dblp.org/pers/hd/c/Chen:Howard), [Dong-yuan Chen](https://dblp.org/pers/hd/c/Chen:Dong=yuan), [Spyridon Triantafyllis](https://dblp.org/pers/hd/t/Triantafyllis:Spyridon), [Xiaoming Li](https://dblp.org/pers/hd/l/Li:Xiaoming), [Marc Berndl](https://dblp.org/pers/hd/b/Berndl:Marc)
+* **Last in 2004**: [James E. Smith](https://dblp.org/pers/hd/s/Smith:James_E=), [Alban Douillet](https://dblp.org/pers/hd/d/Douillet:Alban), [Mikhail Smelyanskiy](https://dblp.org/pers/hd/s/Smelyanskiy:Mikhail), [James E. Smith](https://dblp.org/pers/hd/s/Smith_0001:James_E=), [Edward S. Davidson](https://dblp.org/pers/hd/d/Davidson:Edward_S=)
+* **Last in 2003**: [Daniel M. Lavery](https://dblp.org/pers/hd/l/Lavery:Daniel_M=)
+
+### 1 publications @CGO
+* **In 2018**: [Alen Stojanov](https://dblp.org/pers/hd/s/Stojanov:Alen), [Artur Andrzejak](https://dblp.org/pers/hd/a/Andrzejak:Artur), [Michael Pradel](https://dblp.org/pers/hd/p/Pradel:Michael), [Kaiyu Chen](https://dblp.org/pers/hd/c/Chen:Kaiyu), [Biagio Cosenza](https://dblp.org/pers/hd/c/Cosenza:Biagio), [Xinwei Fu](https://dblp.org/pers/hd/f/Fu:Xinwei), [Savvas Sioutas](https://dblp.org/pers/hd/s/Sioutas:Savvas), [Qinggang Wang](https://dblp.org/pers/hd/w/Wang:Qinggang), [Catherine Olschanowsky](https://dblp.org/pers/hd/o/Olschanowsky:Catherine), [Pratik Ashar](https://dblp.org/pers/hd/a/Ashar:Pratik), [Marcos Yukio Siraichi](https://dblp.org/pers/hd/s/Siraichi:Marcos_Yukio), [Lixin Zhang](https://dblp.org/pers/hd/z/Zhang_0002:Lixin), [Sriram Krishnamoorthy](https://dblp.org/pers/hd/k/Krishnamoorthy:Sriram), [Qing Zhou](https://dblp.org/pers/hd/z/Zhou:Qing), [Lannan Luo](https://dblp.org/pers/hd/l/Luo:Lannan), [Zhoujun Li](https://dblp.org/pers/hd/l/Li:Zhoujun), [Eddie C. Davis](https://dblp.org/pers/hd/d/Davis:Eddie_C=), [Yu-Ping Wang](https://dblp.org/pers/hd/w/Wang:Yu=Ping), [Andrew Anderson](https://dblp.org/pers/hd/a/Anderson_0001:Andrew), [Sylvain Collange](https://dblp.org/pers/hd/c/Collange:Sylvain), [Ivaylo Toskov](https://dblp.org/pers/hd/t/Toskov:Ivaylo), [Lu&#237;s F. W. G&#243;es](https://dblp.org/pers/hd/g/G=oacute=es:Lu=iacute=s_F=_W=), [Christopher Curtis](https://dblp.org/pers/hd/c/Curtis:Christopher), [David Leopoldseder](https://dblp.org/pers/hd/l/Leopoldseder:David), [Henk Corporaal](https://dblp.org/pers/hd/c/Corporaal:Henk), [Mingwei Zhang](https://dblp.org/pers/hd/z/Zhang:Mingwei), [Jia-Ju Bai](https://dblp.org/pers/hd/b/Bai:Jia=Ju), [Daniel Maier](https://dblp.org/pers/hd/m/Maier:Daniel), [Shi-Min Hu](https://dblp.org/pers/hd/h/Hu:Shi=Min), [Erick Bauman](https://dblp.org/pers/hd/b/Bauman:Erick), [Huibo Wang](https://dblp.org/pers/hd/w/Wang:Huibo), [Buqi Cheng](https://dblp.org/pers/hd/c/Cheng:Buqi), [Larisa Stoltzfus](https://dblp.org/pers/hd/s/Stoltzfus:Larisa), [Diego Costa](https://dblp.org/pers/hd/c/Costa:Diego), [Vin&#237;cius Fernandes dos Santos](https://dblp.org/pers/hd/s/Santos:Vin=iacute=cius_Fernandes_dos), [Wanling Gao](https://dblp.org/pers/hd/g/Gao:Wanling), [Luca Della Toffola](https://dblp.org/pers/hd/t/Toffola:Luca_Della), [Ang Li](https://dblp.org/pers/hd/l/Li:Ang), [Jianfeng Zhan](https://dblp.org/pers/hd/z/Zhan:Jianfeng), [Bastian Hagedorn](https://dblp.org/pers/hd/h/Hagedorn:Bastian), [Dongyoon Lee](https://dblp.org/pers/hd/l/Lee:Dongyoon), [Jieshan Zhao](https://dblp.org/pers/hd/z/Zhao:Jieshan), [Sander Stuijk](https://dblp.org/pers/hd/s/Stuijk:Sander), [Zhen Jia](https://dblp.org/pers/hd/j/Jia:Zhen), [Xiwen He](https://dblp.org/pers/hd/h/He:Xiwen), [Lou J. Somers](https://dblp.org/pers/hd/s/Somers:Lou_J=), [Josef Eisl](https://dblp.org/pers/hd/e/Eisl:Josef), [Andreas Fried](https://dblp.org/pers/hd/f/Fried:Andreas), [Lei Wang](https://dblp.org/pers/hd/w/Wang:Lei), [Lian Li](https://dblp.org/pers/hd/l/Li_0002:Lian), [Sebastian Buchwald](https://dblp.org/pers/hd/b/Buchwald:Sebastian), [Andrea Ros&#224;](https://dblp.org/pers/hd/r/Ros=agrave=:Andrea), [Michael Kruse](https://dblp.org/pers/hd/k/Kruse:Michael), [Sergei Gorlatch](https://dblp.org/pers/hd/g/Gorlatch:Sergei), [Du Shen](https://dblp.org/pers/hd/s/Shen:Du), [Marcin Copik](https://dblp.org/pers/hd/c/Copik:Marcin), [Twan Basten](https://dblp.org/pers/hd/b/Basten:Twan), [Diego Fabregat-Traver](https://dblp.org/pers/hd/f/Fabregat=Traver:Diego), [Changhee Jung](https://dblp.org/pers/hd/j/Jung:Changhee), [Rodrigo C. O. Rocha](https://dblp.org/pers/hd/r/Rocha:Rodrigo_C=_O=), [Biwei Xie](https://dblp.org/pers/hd/x/Xie:Biwei), [Ben H. H. Juurlink](https://dblp.org/pers/hd/j/Juurlink:Ben_H=_H=), [Henrik Barthels](https://dblp.org/pers/hd/b/Barthels:Henrik), [Eduardo Rosales](https://dblp.org/pers/hd/r/Rosales:Eduardo), [Sara-Jane Dunn](https://dblp.org/pers/hd/d/Dunn:Sara=Jane), [Zhiqiang Lin](https://dblp.org/pers/hd/l/Lin:Zhiqiang), [Xiaojiang Du](https://dblp.org/pers/hd/d/Du:Xiaojiang), [Philip Brisk](https://dblp.org/pers/hd/b/Brisk:Philip), [Zhiyun Qian](https://dblp.org/pers/hd/q/Qian:Zhiyun), [Feng Zhang](https://dblp.org/pers/hd/z/Zhang:Feng), [Daniel T. Grissom](https://dblp.org/pers/hd/g/Grissom:Daniel_T=)
+* **In 2017**: [Paolo Bonzini](https://dblp.org/pers/hd/b/Bonzini:Paolo), [Amir Kavyan Ziabari](https://dblp.org/pers/hd/z/Ziabari:Amir_Kavyan), [Chris Cummins](https://dblp.org/pers/hd/c/Cummins:Chris), [Patrick W. Sathyanathan](https://dblp.org/pers/hd/s/Sathyanathan:Patrick_W=), [Manish K. Gupta](https://dblp.org/pers/hd/g/Gupta:Manish_K=), [Antonio Gonz&#225;lez](https://dblp.org/pers/hd/g/Gonz=aacute=lez_0001:Antonio), [Yeonbok Lee](https://dblp.org/pers/hd/l/Lee:Yeonbok), [Rafael Ubal](https://dblp.org/pers/hd/u/Ubal:Rafael), [Bertrand Maher](https://dblp.org/pers/hd/m/Maher:Bertrand), [Luca P. Carloni](https://dblp.org/pers/hd/c/Carloni:Luca_P=), [Kiyoung Choi](https://dblp.org/pers/hd/c/Choi:Kiyoung), [Xiangke Liao](https://dblp.org/pers/hd/l/Liao:Xiangke), [Sukjin Kim](https://dblp.org/pers/hd/k/Kim:Sukjin), [Viktor Vafeiadis](https://dblp.org/pers/hd/v/Vafeiadis:Viktor), [Mehdi Amini](https://dblp.org/pers/hd/a/Amini:Mehdi), [Gregory Rodgers](https://dblp.org/pers/hd/r/Rodgers:Gregory), [Timothy M. Jones](https://dblp.org/pers/hd/j/Jones_0001:Timothy_M=), [Soonhoi Ha](https://dblp.org/pers/hd/h/Ha:Soonhoi), [Patricia Suriana](https://dblp.org/pers/hd/s/Suriana:Patricia), [Pedro Ramos](https://dblp.org/pers/hd/r/Ramos:Pedro), [Xing Su](https://dblp.org/pers/hd/s/Su:Xing), [Johannes Doerfert](https://dblp.org/pers/hd/d/Doerfert:Johannes), [Emilio G. Cota](https://dblp.org/pers/hd/c/Cota:Emilio_G=), [Alex Benn&#233;e](https://dblp.org/pers/hd/b/Benn=eacute=e:Alex), [Jonatan Waern](https://dblp.org/pers/hd/w/Waern:Jonatan), [Hochan Lee](https://dblp.org/pers/hd/l/Lee:Hochan), [Alberto Ros](https://dblp.org/pers/hd/r/Ros:Alberto), [Sasa Misailovic](https://dblp.org/pers/hd/m/Misailovic:Sasa), [Ashwin M. Aji](https://dblp.org/pers/hd/a/Aji:Ashwin_M=), [Gem Dot](https://dblp.org/pers/hd/d/Dot:Gem), [Ten H. Tzen](https://dblp.org/pers/hd/t/Tzen:Ten_H=), [Shoaib Kamil](https://dblp.org/pers/hd/k/Kamil:Shoaib), [Mansureh S. Moghaddam](https://dblp.org/pers/hd/m/Moghaddam:Mansureh_S=), [Subrata Mitra](https://dblp.org/pers/hd/m/Mitra:Subrata), [Zhongliang Chen](https://dblp.org/pers/hd/c/Chen:Zhongliang), [Aritra Sengupta](https://dblp.org/pers/hd/s/Sengupta:Aritra), [Saurabh Bagchi](https://dblp.org/pers/hd/b/Bagchi:Saurabh), [Feng Zhang](https://dblp.org/pers/hd/z/Zhang_0007:Feng), [Bernhard Egger](https://dblp.org/pers/hd/e/Egger:Bernhard), [Youngchul Cho](https://dblp.org/pers/hd/c/Cho:Youngchul), [Apan Qasem](https://dblp.org/pers/hd/q/Qasem:Apan), [William F. Ogilvie](https://dblp.org/pers/hd/o/Ogilvie:William_F=), [Toomas Remmelg](https://dblp.org/pers/hd/r/Remmelg:Toomas), [Man Cao](https://dblp.org/pers/hd/c/Cao:Man), [Kim-Anh Tran](https://dblp.org/pers/hd/t/Tran:Kim=Anh), [Mike Collins](https://dblp.org/pers/hd/c/Collins:Mike), [Sam Ainsworth](https://dblp.org/pers/hd/a/Ainsworth:Sam), [Xiang Gong](https://dblp.org/pers/hd/g/Gong:Xiang), [Teresa Johnson](https://dblp.org/pers/hd/j/Johnson:Teresa), [Christopher Erb](https://dblp.org/pers/hd/e/Erb:Christopher), [Wenlei He](https://dblp.org/pers/hd/h/He:Wenlei), [Michel Steuwer](https://dblp.org/pers/hd/s/Steuwer:Michel), [Philip Ginsbach](https://dblp.org/pers/hd/g/Ginsbach:Philip), [Andrew Adams](https://dblp.org/pers/hd/a/Adams:Andrew), [Per Ekemark](https://dblp.org/pers/hd/e/Ekemark:Per), [Jidong Zhai](https://dblp.org/pers/hd/z/Zhai:Jidong), [Milind Kulkarni](https://dblp.org/pers/hd/k/Kulkarni_0001:Milind), [Taewook Oh](https://dblp.org/pers/hd/o/Oh:Taewook), [Trevor E. Carlson](https://dblp.org/pers/hd/c/Carlson:Trevor_E=), [Alejandro Mart&#237;nez](https://dblp.org/pers/hd/m/Mart=iacute=nez:Alejandro), [Jordan Fix](https://dblp.org/pers/hd/f/Fix:Jordan), [Duseok Kang](https://dblp.org/pers/hd/k/Kang:Duseok)
+* **In 2016**: [Leonardo Barbosa e Oliveira](https://dblp.org/pers/hd/o/Oliveira:Leonardo_Barbosa_e), [Jos&#233; M. Andi&#243;n](https://dblp.org/pers/hd/a/Andi=oacute=n:Jos=eacute=_M=), [Chris Leary](https://dblp.org/pers/hd/l/Leary:Chris), [Reid Copeland](https://dblp.org/pers/hd/c/Copeland:Reid), [Oleksandr Zinenko](https://dblp.org/pers/hd/z/Zinenko:Oleksandr), [St&#233;phane Huot](https://dblp.org/pers/hd/h/Huot:St=eacute=phane), [L&#233;na&#239;c Bagn&#232;res](https://dblp.org/pers/hd/b/Bagn=egrave=res:L=eacute=na=iuml=c), [Vassilis Vassiliadis](https://dblp.org/pers/hd/v/Vassiliadis:Vassilis), [Adarsh Yoga](https://dblp.org/pers/hd/y/Yoga:Adarsh), [Ignacio Laguna](https://dblp.org/pers/hd/l/Laguna:Ignacio), [Rob Springer](https://dblp.org/pers/hd/s/Springer:Rob), [Jongeun Lee](https://dblp.org/pers/hd/l/Lee:Jongeun), [Motohiro Kawahito](https://dblp.org/pers/hd/k/Kawahito:Motohiro), [Jan Riehme](https://dblp.org/pers/hd/r/Riehme:Jan), [Uwe Naumann](https://dblp.org/pers/hd/n/Naumann:Uwe), [Hao Zhou](https://dblp.org/pers/hd/z/Zhou:Hao), [Arvind K. Sujeeth](https://dblp.org/pers/hd/s/Sujeeth:Arvind_K=), [Martin Schulz](https://dblp.org/pers/hd/s/Schulz_0001:Martin), [Konstantinos Parasyris](https://dblp.org/pers/hd/p/Parasyris:Konstantinos), [Melanie Kambadur](https://dblp.org/pers/hd/k/Kambadur:Melanie), [David F. Richards](https://dblp.org/pers/hd/r/Richards:David_F=), [Xuetian Weng](https://dblp.org/pers/hd/w/Weng:Xuetian), [Spyros Lalis](https://dblp.org/pers/hd/l/Lalis:Spyros), [Rubens E. A. Moreira](https://dblp.org/pers/hd/m/Moreira:Rubens_E=_A=), [Dong Nguyen](https://dblp.org/pers/hd/n/Nguyen:Dong), [Mark Heffernan](https://dblp.org/pers/hd/h/Heffernan:Mark), [Peng Di](https://dblp.org/pers/hd/d/Di:Peng), [Jingyue Wu](https://dblp.org/pers/hd/w/Wu:Jingyue), [Tongping Liu](https://dblp.org/pers/hd/l/Liu:Tongping), [Eli Bendersky](https://dblp.org/pers/hd/b/Bendersky:Eli), [Moriyoshi Ohara](https://dblp.org/pers/hd/o/Ohara:Moriyoshi), [Naila Farooqui](https://dblp.org/pers/hd/f/Farooqui:Naila), [Christopher R. Aberger](https://dblp.org/pers/hd/a/Aberger:Christopher_R=), [Artem Belevich](https://dblp.org/pers/hd/b/Belevich:Artem), [Kevin J. Brown](https://dblp.org/pers/hd/b/Brown:Kevin_J=), [Christopher De Sa](https://dblp.org/pers/hd/s/Sa:Christopher_De), [Ivan Jibaja](https://dblp.org/pers/hd/j/Jibaja:Ivan), [Daniele Cono D'Elia](https://dblp.org/pers/hd/d/D=Elia:Daniele_Cono), [Ting Cao](https://dblp.org/pers/hd/c/Cao:Ting), [Mateus Tymburib&#225;](https://dblp.org/pers/hd/t/Tymburib=aacute=:Mateus), [Jens Deussen](https://dblp.org/pers/hd/d/Deussen:Jens), [Jon Calhoun](https://dblp.org/pers/hd/c/Calhoun:Jon), [Toshihiko Koju](https://dblp.org/pers/hd/k/Koju:Toshihiko), [HyoukJoong Lee](https://dblp.org/pers/hd/l/Lee:HyoukJoong), [Martha A. Kim](https://dblp.org/pers/hd/k/Kim:Martha_A=), [Luke N. Olson](https://dblp.org/pers/hd/o/Olson:Luke_N=), [Linchuan Chen](https://dblp.org/pers/hd/c/Chen:Linchuan), [Bjarke Roune](https://dblp.org/pers/hd/r/Roune:Bjarke)
+* **In 2015**: [Yi Yang](https://dblp.org/pers/hd/y/Yang:Yi), [Hee-Seok Kim](https://dblp.org/pers/hd/k/Kim:Hee=Seok), [Huiyang Zhou](https://dblp.org/pers/hd/z/Zhou:Huiyang), [Xiaochun Zhang](https://dblp.org/pers/hd/z/Zhang:Xiaochun), [Naznin Fauzia](https://dblp.org/pers/hd/f/Fauzia:Naznin), [Tianshi Chen](https://dblp.org/pers/hd/c/Chen:Tianshi), [Tulika Mitra](https://dblp.org/pers/hd/m/Mitra:Tulika), [James Pallister](https://dblp.org/pers/hd/p/Pallister:James), [Huynh Phung Huynh](https://dblp.org/pers/hd/h/Huynh:Huynh_Phung), [Huynh Phung Huyng](https://dblp.org/pers/hd/h/Huyng:Huynh_Phung), [JinSeok Oh](https://dblp.org/pers/hd/o/Oh:JinSeok), [Reetuparna Das](https://dblp.org/pers/hd/d/Das:Reetuparna), [Evgeniy Stepanov](https://dblp.org/pers/hd/s/Stepanov:Evgeniy), [Weiwu Hu](https://dblp.org/pers/hd/h/Hu:Weiwu), [Cosmin E. Oancea](https://dblp.org/pers/hd/o/Oancea:Cosmin_E=), [Rui Qiao](https://dblp.org/pers/hd/q/Qiao:Rui), [Roland Lei&#223;a](https://dblp.org/pers/hd/l/Lei=szlig=a:Roland), [Ben Mehne](https://dblp.org/pers/hd/m/Mehne:Ben), [Konstantin Serebryany](https://dblp.org/pers/hd/s/Serebryany:Konstantin), [Yun Liang](https://dblp.org/pers/hd/l/Liang_0001:Yun), [Rick Siow Mong Goh](https://dblp.org/pers/hd/g/Goh:Rick_Siow_Mong), [Qing Jiao](https://dblp.org/pers/hd/j/Jiao:Qing), [Ruizhe Zhao](https://dblp.org/pers/hd/z/Zhao:Ruizhe), [Yunji Chen](https://dblp.org/pers/hd/c/Chen:Yunji), [Sunil Shrestha](https://dblp.org/pers/hd/s/Shrestha:Sunil), [Joseph B. Manzano](https://dblp.org/pers/hd/m/Manzano:Joseph_B=), [Vaivaswatha Nagaraj](https://dblp.org/pers/hd/n/Nagaraj:Vaivaswatha), [Lawrence C. McAfee](https://dblp.org/pers/hd/m/McAfee:Lawrence_C=), [Qi Guo](https://dblp.org/pers/hd/g/Guo:Qi), [Luis Ceze](https://dblp.org/pers/hd/c/Ceze:Luis), [Alberto Magni](https://dblp.org/pers/hd/m/Magni:Alberto), [Marcel K&#246;ster](https://dblp.org/pers/hd/k/K=ouml=ster:Marcel), [Xibai Li](https://dblp.org/pers/hd/l/Li:Xibai), [Simon J. Hollis](https://dblp.org/pers/hd/h/Hollis:Simon_J=), [Zhen Lin](https://dblp.org/pers/hd/l/Lin:Zhen), [Andr&#232;s M&#225;rquez](https://dblp.org/pers/hd/m/M=aacute=rquez:Andr=egrave=s), [Bharath Narasimha Swamy](https://dblp.org/pers/hd/s/Swamy:Bharath_Narasimha), [Lawrence Rauchwerger](https://dblp.org/pers/hd/r/Rauchwerger:Lawrence), [John Feo](https://dblp.org/pers/hd/f/Feo:John), [Wai Teng Tang](https://dblp.org/pers/hd/t/Tang:Wai_Teng), [Kyle Dewey](https://dblp.org/pers/hd/d/Dewey:Kyle), [Izzat El Hajj](https://dblp.org/pers/hd/h/Hajj:Izzat_El), [Brandon Lucia](https://dblp.org/pers/hd/l/Lucia:Brandon), [Kerstin Eder](https://dblp.org/pers/hd/e/Eder:Kerstin), [Song Wu](https://dblp.org/pers/hd/w/Wu_0001:Song)
+* **In 2014**: [Guoqing (Harry) Xu](https://dblp.org/pers/hd/x/Xu:Guoqing_Harry), [Juan Carlos Juega](https://dblp.org/pers/hd/j/Juega:Juan_Carlos), [Junghwan Rhee](https://dblp.org/pers/hd/r/Rhee:Junghwan), [Jennifer Widom](https://dblp.org/pers/hd/w/Widom:Jennifer), [Haichuan Wang](https://dblp.org/pers/hd/w/Wang:Haichuan), [Nilanjan Goswami](https://dblp.org/pers/hd/g/Goswami:Nilanjan), [Zolt&#225;n Herczeg](https://dblp.org/pers/hd/h/Herczeg:Zolt=aacute=n), [Rui Wang](https://dblp.org/pers/hd/w/Wang_0014:Rui), [Tim Sheard](https://dblp.org/pers/hd/s/Sheard:Tim), [Hui Zhang](https://dblp.org/pers/hd/z/Zhang_0002:Hui), [Chadi Akel](https://dblp.org/pers/hd/a/Akel:Chadi), [Peng Liu](https://dblp.org/pers/hd/l/Liu_0005:Peng), [John Sartori](https://dblp.org/pers/hd/s/Sartori:John), [Gregory F. Diamos](https://dblp.org/pers/hd/d/Diamos:Gregory_F=), [Mihail Popov](https://dblp.org/pers/hd/p/Popov:Mihail), [Amoghavarsha Suresh](https://dblp.org/pers/hd/s/Suresh:Amoghavarsha), [Prasanna Pandit](https://dblp.org/pers/hd/p/Pandit:Prasanna), [John Earnest](https://dblp.org/pers/hd/e/Earnest:John), [Lan Gao](https://dblp.org/pers/hd/g/Gao:Lan), [Irene Finocchi](https://dblp.org/pers/hd/f/Finocchi:Irene), [Rashid Kaleem](https://dblp.org/pers/hd/k/Kaleem:Rashid), [Semih Salihoglu](https://dblp.org/pers/hd/s/Salihoglu:Semih), [Yuriy Kashnikov](https://dblp.org/pers/hd/k/Kashnikov:Yuriy), [Sungpack Hong](https://dblp.org/pers/hd/h/Hong:Sungpack), [Yan Wang](https://dblp.org/pers/hd/w/Wang:Yan), [Sean Baxter](https://dblp.org/pers/hd/b/Baxter:Sean), [Molham Aref](https://dblp.org/pers/hd/a/Aref:Molham), [Steve Zdancewic](https://dblp.org/pers/hd/z/Zdancewic:Steve), [Kyriakos Stavrou](https://dblp.org/pers/hd/s/Stavrou:Kyriakos), [Hyunchul Park](https://dblp.org/pers/hd/p/Park:Hyunchul), [Nipun Arora](https://dblp.org/pers/hd/a/Arora:Nipun), [Depei Qian](https://dblp.org/pers/hd/q/Qian:Depei), [Michael Garland](https://dblp.org/pers/hd/g/Garland:Michael), [Aleksandar Brankovic](https://dblp.org/pers/hd/b/Brankovic:Aleksandar), [Christian Tenllado](https://dblp.org/pers/hd/t/Tenllado:Christian), [Romolo Marotta](https://dblp.org/pers/hd/m/Marotta:Romolo), [Yunlong Xu](https://dblp.org/pers/hd/x/Xu:Yunlong), [Soner &#214;nder](https://dblp.org/pers/hd/=/=Ouml=nder:Soner), [Pablo de Oliveira Castro](https://dblp.org/pers/hd/c/Castro:Pablo_de_Oliveira), [Justin Holewinski](https://dblp.org/pers/hd/h/Holewinski:Justin), [Anand Venkat](https://dblp.org/pers/hd/v/Venkat:Anand), [Francky Catthoor](https://dblp.org/pers/hd/c/Catthoor:Francky), [Manu Shantharam](https://dblp.org/pers/hd/s/Shantharam:Manu), [Di Xu](https://dblp.org/pers/hd/x/Xu:Di), [Guofei Jiang](https://dblp.org/pers/hd/j/Jiang:Guofei), [Milo M. K. Martin](https://dblp.org/pers/hd/m/Martin:Milo_M=_K=), [Deepak Majeti](https://dblp.org/pers/hd/m/Majeti:Deepak), [Tao Li](https://dblp.org/pers/hd/l/Li_0006:Tao), [Emilio Coppa](https://dblp.org/pers/hd/c/Coppa:Emilio), [Ding Ye](https://dblp.org/pers/hd/y/Ye:Ding), [Haicheng Wu](https://dblp.org/pers/hd/w/Wu:Haicheng), [Shengqian Yang](https://dblp.org/pers/hd/y/Yang:Shengqian), [Shuhan Ding](https://dblp.org/pers/hd/d/Ding:Shuhan), [Iulian Neamtiu](https://dblp.org/pers/hd/n/Neamtiu:Iulian)
+* **In 2013**: [Tomi Poutanen](https://dblp.org/pers/hd/p/Poutanen:Tomi), [Guangming Tan](https://dblp.org/pers/hd/t/Tan:Guangming), [Raphael Ernani Rodrigues](https://dblp.org/pers/hd/r/Rodrigues:Raphael_Ernani), [David Eklov](https://dblp.org/pers/hd/e/Eklov:David), [Yufei Ding](https://dblp.org/pers/hd/d/Ding:Yufei), [Feng Li](https://dblp.org/pers/hd/l/Li:Feng), [Ramshankar Chouhan](https://dblp.org/pers/hd/c/Chouhan:Ramshankar), [Stefan Brunthaler](https://dblp.org/pers/hd/b/Brunthaler:Stefan), [Marcelo Cintra](https://dblp.org/pers/hd/c/Cintra:Marcelo), [Ian Gartley](https://dblp.org/pers/hd/g/Gartley:Ian), [Murali Krishna Emani](https://dblp.org/pers/hd/e/Emani:Murali_Krishna), [Chao Wang](https://dblp.org/pers/hd/w/Wang:Chao), [Victor Hugo Sperle Campos](https://dblp.org/pers/hd/c/Campos:Victor_Hugo_Sperle), [Jie Yan](https://dblp.org/pers/hd/y/Yan:Jie), [Min Feng](https://dblp.org/pers/hd/f/Feng_0001:Min), [Per Stenstr&#246;m](https://dblp.org/pers/hd/s/Stenstr=ouml=m:Per), [Surender Baswana](https://dblp.org/pers/hd/b/Baswana:Surender), [Wenjia Ruan](https://dblp.org/pers/hd/r/Ruan:Wenjia), [Yue Li](https://dblp.org/pers/hd/l/Li_0006:Yue), [Biruk Mammo](https://dblp.org/pers/hd/m/Mammo:Biruk), [Donghwan Jeon](https://dblp.org/pers/hd/j/Jeon:Donghwan), [Nikola Grcevski](https://dblp.org/pers/hd/g/Grcevski:Nikola), [Mingzhou Zhou](https://dblp.org/pers/hd/z/Zhou:Mingzhou), [Alen Bardizbanyan](https://dblp.org/pers/hd/b/Bardizbanyan:Alen), [Bin Ren](https://dblp.org/pers/hd/r/Ren:Bin), [Yunsup Lee](https://dblp.org/pers/hd/l/Lee:Yunsup), [Yin Wang](https://dblp.org/pers/hd/w/Wang_0001:Yin), [Ronny Krashinsky](https://dblp.org/pers/hd/k/Krashinsky:Ronny), [Bin Bao](https://dblp.org/pers/hd/b/Bao:Bin), [Lujie Zhong](https://dblp.org/pers/hd/z/Zhong:Lujie), [Wolfram Schulte](https://dblp.org/pers/hd/s/Schulte:Wolfram), [Richard E. Hank](https://dblp.org/pers/hd/h/Hank:Richard_E=), [Marc de Kruijf](https://dblp.org/pers/hd/k/Kruijf:Marc_de), [Per Larsson-Edefors](https://dblp.org/pers/hd/l/Larsson=Edefors:Per), [Terence Kelly](https://dblp.org/pers/hd/k/Kelly:Terence), [Andrei Homescu](https://dblp.org/pers/hd/h/Homescu:Andrei), [Nikos Nikoleris](https://dblp.org/pers/hd/n/Nikoleris:Nikos), [Ricardo Rodriguez](https://dblp.org/pers/hd/r/Rodriguez:Ricardo), [Boubacar Diouf](https://dblp.org/pers/hd/d/Diouf:Boubacar), [Congming Chen](https://dblp.org/pers/hd/c/Chen:Congming), [Yujie Liu](https://dblp.org/pers/hd/l/Liu:Yujie), [Erlin Yao](https://dblp.org/pers/hd/y/Yao:Erlin), [P&#233;ricles Rafael Oliveira Alves](https://dblp.org/pers/hd/a/Alves:P=eacute=ricles_Rafael_Oliveira), [Stephen W. Keckler](https://dblp.org/pers/hd/k/Keckler:Stephen_W=), [Steven Neisius](https://dblp.org/pers/hd/n/Neisius:Steven), [Karthikeyan Sankaralingam](https://dblp.org/pers/hd/s/Sankaralingam:Karthikeyan), [St&#233;phane Lafortune](https://dblp.org/pers/hd/l/Lafortune:St=eacute=phane), [Hongwei Liao](https://dblp.org/pers/hd/l/Liao:Hongwei), [Li Tan](https://dblp.org/pers/hd/t/Tan:Li), [Henrique Nazar&#233; Santos](https://dblp.org/pers/hd/s/Santos:Henrique_Nazar=eacute=), [Igor Rafael de Assis Costa](https://dblp.org/pers/hd/c/Costa:Igor_Rafael_de_Assis), [Sameer Kulkarni](https://dblp.org/pers/hd/k/Kulkarni:Sameer), [Per Larsen](https://dblp.org/pers/hd/l/Larsen:Per), [James R. Larus](https://dblp.org/pers/hd/l/Larus:James_R=), [Todd Mytkowicz](https://dblp.org/pers/hd/m/Mytkowicz:Todd), [Saturnino Garcia](https://dblp.org/pers/hd/g/Garcia:Saturnino), [Xiuxia Zhang](https://dblp.org/pers/hd/z/Zhang:Xiuxia), [Dominik Grewe](https://dblp.org/pers/hd/g/Grewe:Dominik), [Ninghui Sun](https://dblp.org/pers/hd/s/Sun:Ninghui), [Praveen Yedlapalli](https://dblp.org/pers/hd/y/Yedlapalli:Praveen), [Junjie Lai](https://dblp.org/pers/hd/l/Lai:Junjie), [Peter Gavin](https://dblp.org/pers/hd/g/Gavin:Peter)
+* **In 2012**: [Lydia Y. Chen](https://dblp.org/pers/hd/c/Chen:Lydia_Y=), [Zoltan Majo](https://dblp.org/pers/hd/m/Majo:Zoltan), [Andrew Kerr](https://dblp.org/pers/hd/k/Kerr:Andrew), [Gregory Frederick Diamos](https://dblp.org/pers/hd/d/Diamos:Gregory_Frederick), [Hanjun Kim](https://dblp.org/pers/hd/k/Kim:Hanjun), [Saumya Debray](https://dblp.org/pers/hd/d/Debray:Saumya), [Soumyadeep Ghosh](https://dblp.org/pers/hd/g/Ghosh:Soumyadeep), [Lingjia Tang](https://dblp.org/pers/hd/t/Tang:Lingjia), [Sangmin Seo](https://dblp.org/pers/hd/s/Seo:Sangmin), [Jan-Jan Wu](https://dblp.org/pers/hd/w/Wu:Jan=Jan), [Jun Lee](https://dblp.org/pers/hd/l/Lee:Jun), [Srimat T. Chakradhar](https://dblp.org/pers/hd/c/Chakradhar:Srimat_T=), [Rajeshwar Vanka](https://dblp.org/pers/hd/v/Vanka:Rajeshwar), [Ding-Yong Hong](https://dblp.org/pers/hd/h/Hong:Ding=Yong), [Andreas Sembrant](https://dblp.org/pers/hd/s/Sembrant:Andreas), [Lei Shang](https://dblp.org/pers/hd/s/Shang:Lei), [Yeh-Ching Chung](https://dblp.org/pers/hd/c/Chung:Yeh=Ching), [Chun-Chen Hsu](https://dblp.org/pers/hd/h/Hsu:Chun=Chen), [Nishkam Ravi](https://dblp.org/pers/hd/r/Ravi:Nishkam), [Ivan Matosevic](https://dblp.org/pers/hd/m/Matosevic:Ivan), [Chien-Min Wang](https://dblp.org/pers/hd/w/Wang:Chien=Min), [Abbas Heydarnoori](https://dblp.org/pers/hd/h/Heydarnoori:Abbas), [Richard T. Snodgrass](https://dblp.org/pers/hd/s/Snodgrass:Richard_T=), [Jaejin Lee](https://dblp.org/pers/hd/l/Lee:Jaejin), [Choonki Jang](https://dblp.org/pers/hd/j/Jang:Choonki), [Sascha Plazar](https://dblp.org/pers/hd/p/Plazar:Sascha), [Rui Zhang](https://dblp.org/pers/hd/z/Zhang:Rui), [Danilo Ansaloni](https://dblp.org/pers/hd/a/Ansaloni:Danilo), [Prakash Prabhu](https://dblp.org/pers/hd/p/Prabhu:Prakash), [Jean Pierre Giacalone](https://dblp.org/pers/hd/g/Giacalone:Jean_Pierre), [Sandya S. Mannarswamy](https://dblp.org/pers/hd/m/Mannarswamy:Sandya_S=), [Marco A. Alvarez](https://dblp.org/pers/hd/a/Alvarez:Marco_A=), [James A. Jablin](https://dblp.org/pers/hd/j/Jablin:James_A=), [Tarek S. Abdelrahman](https://dblp.org/pers/hd/a/Abdelrahman:Tarek_S=), [Yun Zou](https://dblp.org/pers/hd/z/Zou:Yun), [Xing Zhou](https://dblp.org/pers/hd/z/Zhou:Xing), [Jan C. Kleinsorge](https://dblp.org/pers/hd/k/Kleinsorge:Jan_C=), [Robert H. Kuhn](https://dblp.org/pers/hd/k/Kuhn:Robert_H=), [Ashish Misra](https://dblp.org/pers/hd/m/Misra:Ashish), [Alastair Colin Murray](https://dblp.org/pers/hd/m/Murray:Alastair_Colin), [Feng Liu](https://dblp.org/pers/hd/l/Liu:Feng)
+* **In 2011**: [Chelsea LeBlanc](https://dblp.org/pers/hd/l/LeBlanc:Chelsea), [Ayal Zaks](https://dblp.org/pers/hd/z/Zaks:Ayal), [Dan Zhang](https://dblp.org/pers/hd/z/Zhang:Dan), [Sanghoon Lee](https://dblp.org/pers/hd/l/Lee_0006:Sanghoon), [Dominique Chanet](https://dblp.org/pers/hd/c/Chanet:Dominique), [Taylan Yemliha](https://dblp.org/pers/hd/y/Yemliha:Taylan), [Prithviraj Banerjee](https://dblp.org/pers/hd/b/Banerjee:Prithviraj), [David Yuste](https://dblp.org/pers/hd/y/Yuste:David), [Jonas Maebe](https://dblp.org/pers/hd/m/Maebe:Jonas), [Qing Yi](https://dblp.org/pers/hd/y/Yi:Qing), [Peng Guo](https://dblp.org/pers/hd/g/Guo:Peng), [Xavier Leroy](https://dblp.org/pers/hd/l/Leroy:Xavier), [Ben Hertzberg](https://dblp.org/pers/hd/h/Hertzberg:Ben), [Zhanglin Liu](https://dblp.org/pers/hd/l/Liu:Zhanglin), [Ira Rosen](https://dblp.org/pers/hd/r/Rosen:Ira), [Ralf Karrenberg](https://dblp.org/pers/hd/k/Karrenberg:Ralf), [Yee Lok Wong](https://dblp.org/pers/hd/w/Wong:Yee_Lok), [Anwar M. Ghuloum](https://dblp.org/pers/hd/g/Ghuloum:Anwar_M=), [Sandro Bartolini](https://dblp.org/pers/hd/b/Bartolini:Sandro), [Michael D. McCool](https://dblp.org/pers/hd/m/McCool:Michael_D=), [Sergei Dyshel](https://dblp.org/pers/hd/d/Dyshel:Sergei), [Yongjian Chen](https://dblp.org/pers/hd/c/Chen:Yongjian), [Martin Thuresson](https://dblp.org/pers/hd/t/Thuresson:Martin), [Hiroshige Hayashizaki](https://dblp.org/pers/hd/h/Hayashizaki:Hiroshige), [Hiroshi Inoue](https://dblp.org/pers/hd/i/Inoue:Hiroshi), [Yang Yang](https://dblp.org/pers/hd/y/Yang:Yang), [Hridesh Rajan](https://dblp.org/pers/hd/r/Rajan:Hridesh), [Stefanus Du Toit](https://dblp.org/pers/hd/t/Toit:Stefanus_Du), [Pramod G. Joisha](https://dblp.org/pers/hd/j/Joisha:Pramod_G=), [Hans-Juergen Boehm](https://dblp.org/pers/hd/b/Boehm:Hans=Juergen), [Chris J. Newburn](https://dblp.org/pers/hd/n/Newburn:Chris_J=), [Ricardo Nabinger Sanchez](https://dblp.org/pers/hd/s/Sanchez:Ricardo_Nabinger), [Cy P. Chan](https://dblp.org/pers/hd/c/Chan:Cy_P=), [Jason Ansel](https://dblp.org/pers/hd/a/Ansel:Jason), [Mojtaba Mehrara](https://dblp.org/pers/hd/m/Mehrara:Mojtaba), [Alan Edelman](https://dblp.org/pers/hd/e/Edelman:Alan), [Erik R. Altman](https://dblp.org/pers/hd/a/Altman:Erik_R=), [Marek Olszewski](https://dblp.org/pers/hd/o/Olszewski:Marek), [Duane Szafron](https://dblp.org/pers/hd/s/Szafron:Duane), [Dongrui Fan](https://dblp.org/pers/hd/f/Fan:Dongrui), [Zhi-Gang Wang](https://dblp.org/pers/hd/w/Wang:Zhi=Gang), [Tyler Sondag](https://dblp.org/pers/hd/s/Sondag:Tyler), [Zhenying Liu](https://dblp.org/pers/hd/l/Liu:Zhenying), [Robert S. Schreiber](https://dblp.org/pers/hd/s/Schreiber:Robert_S=), [Calvin Lin](https://dblp.org/pers/hd/l/Lin:Calvin)
+* **In 2010**: [Sanket Tavarageri](https://dblp.org/pers/hd/t/Tavarageri:Sanket), [Mike Murphy](https://dblp.org/pers/hd/m/Murphy:Mike), [Lakshminarayanan Renganarayanan](https://dblp.org/pers/hd/r/Renganarayanan:Lakshminarayanan), [Matthew Ho](https://dblp.org/pers/hd/h/Ho:Matthew), [Liang Han](https://dblp.org/pers/hd/h/Han:Liang), [Shai Rotem](https://dblp.org/pers/hd/r/Rotem:Shai), [David L. Dill](https://dblp.org/pers/hd/d/Dill:David_L=), [Mithuna Soundararaj](https://dblp.org/pers/hd/s/Soundararaj:Mithuna), [Michael D. Linderman](https://dblp.org/pers/hd/l/Linderman:Michael_D=), [Teresa H. Y. Meng](https://dblp.org/pers/hd/m/Meng:Teresa_H=_Y=), [Shih-wei Liao](https://dblp.org/pers/hd/l/Liao:Shih=wei), [Junqing Yu](https://dblp.org/pers/hd/y/Yu:Junqing), [Eddy Z. Zhang](https://dblp.org/pers/hd/z/Zhang:Eddy_Z=), [Esfir Natanzon](https://dblp.org/pers/hd/n/Natanzon:Esfir), [Vinodha Ramasamy](https://dblp.org/pers/hd/r/Ramasamy:Vinodha), [Wei Liu](https://dblp.org/pers/hd/l/Liu:Wei), [Tzu-Han Hung](https://dblp.org/pers/hd/h/Hung:Tzu=Han), [Justin Emile Gottschlich](https://dblp.org/pers/hd/g/Gottschlich:Justin_Emile), [Tobias J. K. Edler von Koch](https://dblp.org/pers/hd/k/Koch:Tobias_J=_K=_Edler_von), [Thomas Knauth](https://dblp.org/pers/hd/k/Knauth:Thomas), [Graham D. Price](https://dblp.org/pers/hd/p/Price:Graham_D=), [Charles Anderson](https://dblp.org/pers/hd/a/Anderson:Charles), [Albert Hartono](https://dblp.org/pers/hd/h/Hartono:Albert), [Ziang Hu](https://dblp.org/pers/hd/h/Hu:Ziang), [Benjamin G. Zorn](https://dblp.org/pers/hd/z/Zorn:Benjamin_G=), [Yaoqing Gao](https://dblp.org/pers/hd/g/Gao:Yaoqing), [Arquimedes Canedo](https://dblp.org/pers/hd/c/Canedo:Arquimedes), [Hyeong-Seok Oh](https://dblp.org/pers/hd/o/Oh:Hyeong=Seok), [Takuya Nakaike](https://dblp.org/pers/hd/n/Nakaike:Takuya), [Zhaoqing Zhang](https://dblp.org/pers/hd/z/Zhang:Zhaoqing), [Martin Meinhold](https://dblp.org/pers/hd/m/Meinhold:Martin), [Bastiaan Aarts](https://dblp.org/pers/hd/a/Aarts:Bastiaan), [Huafei Yu](https://dblp.org/pers/hd/y/Yu:Huafei), [Igor B&#246;hm](https://dblp.org/pers/hd/b/B=ouml=hm:Igor), [J. Ramanujam](https://dblp.org/pers/hd/r/Ramanujam:J=), [Wei Liu](https://dblp.org/pers/hd/l/Liu_0014:Wei), [Kevin O'Brien](https://dblp.org/pers/hd/o/O=Brien:Kevin), [Weimin Zheng](https://dblp.org/pers/hd/z/Zheng:Weimin), [Garry P. Nolan](https://dblp.org/pers/hd/n/Nolan:Garry_P=), [Yunlian Jiang](https://dblp.org/pers/hd/j/Jiang:Yunlian), [Martin S&#252;&#223;kraut](https://dblp.org/pers/hd/s/S=uuml==szlig=kraut:Martin), [Jason McCandless](https://dblp.org/pers/hd/m/McCandless:Jason), [Kai Tian](https://dblp.org/pers/hd/t/Tian:Kai), [Thomas Henretty](https://dblp.org/pers/hd/h/Henretty:Thomas), [Stefan Weigert](https://dblp.org/pers/hd/w/Weigert:Stefan), [Chris C. J. Newburn](https://dblp.org/pers/hd/n/Newburn:Chris_C=_J=), [Paul Yuan](https://dblp.org/pers/hd/y/Yuan:Paul), [Emmanuel Yashchin](https://dblp.org/pers/hd/y/Yashchin:Emmanuel), [Muthu Manikandan Baskaran](https://dblp.org/pers/hd/b/Baskaran:Muthu_Manikandan), [Haitao Wei](https://dblp.org/pers/hd/w/Wei:Haitao), [Tomofumi Yuki](https://dblp.org/pers/hd/y/Yuki:Tomofumi), [Christof Fetzer](https://dblp.org/pers/hd/f/Fetzer:Christof), [Ute Schiffel](https://dblp.org/pers/hd/s/Schiffel:Ute), [Eric Van Hensbergen](https://dblp.org/pers/hd/h/Hensbergen:Eric_Van), [Dong-Heon Jung](https://dblp.org/pers/hd/j/Jung:Dong=Heon), [Yu Shang](https://dblp.org/pers/hd/s/Shang:Yu), [Takeo Yoshizawa](https://dblp.org/pers/hd/y/Yoshizawa:Takeo), [James Cownie](https://dblp.org/pers/hd/c/Cownie:James), [Fang Lu](https://dblp.org/pers/hd/l/Lu:Fang), [Myra B. Cohen](https://dblp.org/pers/hd/c/Cohen:Myra_B=), [Mack Stallcup](https://dblp.org/pers/hd/s/Stallcup:Mack), [Malcom Gethers](https://dblp.org/pers/hd/g/Gethers:Malcom), [Witawas Srisa-an](https://dblp.org/pers/hd/s/Srisa=an:Witawas), [Hongtao Yu](https://dblp.org/pers/hd/y/Yu:Hongtao)
+* **In 2009**: [Ra&#250;l Silvera](https://dblp.org/pers/hd/s/Silvera:Ra=uacute=l), [Suresh Jagannathan](https://dblp.org/pers/hd/j/Jagannathan:Suresh), [John Cuthbertson](https://dblp.org/pers/hd/c/Cuthbertson:John), [Rayson Ho](https://dblp.org/pers/hd/h/Ho:Rayson), [Armand Navabi](https://dblp.org/pers/hd/n/Navabi:Armand), [Jing Yu](https://dblp.org/pers/hd/y/Yu:Jing), [Stefan Sch&#228;ckeler](https://dblp.org/pers/hd/s/Sch=auml=ckeler:Stefan), [Yevgen Voronenko](https://dblp.org/pers/hd/v/Voronenko:Yevgen), [Trevor N. Mudge](https://dblp.org/pers/hd/m/Mudge:Trevor_N=), [Fr&#233;d&#233;ric de Mesmay](https://dblp.org/pers/hd/m/Mesmay:Fr=eacute=d=eacute=ric_de), [Kirk Kelsey](https://dblp.org/pers/hd/k/Kelsey:Kirk), [Konstantin Bobrovsky](https://dblp.org/pers/hd/b/Bobrovsky:Konstantin), [Tongxin Bai](https://dblp.org/pers/hd/b/Bai:Tongxin), [Yoonseo Choi](https://dblp.org/pers/hd/c/Choi:Yoonseo), [Maged M. Michael](https://dblp.org/pers/hd/m/Michael:Maged_M=), [Abhishek Udupa](https://dblp.org/pers/hd/u/Udupa:Abhishek), [Weijia Shang](https://dblp.org/pers/hd/s/Shang:Weijia), [Marc Snir](https://dblp.org/pers/hd/s/Snir:Marc), [Yuan Lin](https://dblp.org/pers/hd/l/Lin_0002:Yuan), [Greg Bronevetsky](https://dblp.org/pers/hd/b/Bronevetsky:Greg), [Ivan D. Baev](https://dblp.org/pers/hd/b/Baev:Ivan_D=), [Daniel Berlin](https://dblp.org/pers/hd/b/Berlin:Daniel), [Daniel Cordes](https://dblp.org/pers/hd/c/Cordes:Daniel), [Sandhya Viswanathan](https://dblp.org/pers/hd/v/Viswanathan:Sandhya), [Paul Berube](https://dblp.org/pers/hd/b/Berube:Paul), [Nathan Chong](https://dblp.org/pers/hd/c/Chong:Nathan), [Lixia Liu](https://dblp.org/pers/hd/l/Liu:Lixia), [Mikael Collin](https://dblp.org/pers/hd/c/Collin:Mikael), [Mats Brorsson](https://dblp.org/pers/hd/b/Brorsson:Mats), [Alexander Astapchuk](https://dblp.org/pers/hd/a/Astapchuk:Alexander), [Chengliang Zhang](https://dblp.org/pers/hd/z/Zhang:Chengliang), [Paul Lokuciejewski](https://dblp.org/pers/hd/l/Lokuciejewski:Paul), [Chao Zhang](https://dblp.org/pers/hd/z/Zhang:Chao), [Eric Kaczmarek](https://dblp.org/pers/hd/k/Kaczmarek:Eric)
+* **In 2008**: [Vivek Sarkar](https://dblp.org/pers/hd/s/Sarkar:Vivek), [Norm Rubin](https://dblp.org/pers/hd/r/Rubin:Norm), [Shane Ryoo](https://dblp.org/pers/hd/r/Ryoo:Shane), [Aditya V. Thakur](https://dblp.org/pers/hd/t/Thakur:Aditya_V=), [Rakesh Krishnaiyer](https://dblp.org/pers/hd/k/Krishnaiyer:Rakesh), [Vijay Menon](https://dblp.org/pers/hd/m/Menon:Vijay), [Charles Tucker](https://dblp.org/pers/hd/t/Tucker:Charles), [Sain-Zee Ueng](https://dblp.org/pers/hd/u/Ueng:Sain=Zee), [Hyunchul Park](https://dblp.org/pers/hd/p/Park_0001:Hyunchul), [Suhyun Kim](https://dblp.org/pers/hd/k/Kim:Suhyun), [Edward Lee](https://dblp.org/pers/hd/l/Lee:Edward), [Jong-Deok Choi](https://dblp.org/pers/hd/c/Choi:Jong=Deok), [Christopher I. Rodrigues](https://dblp.org/pers/hd/r/Rodrigues:Christopher_I=), [Ioana Cutcutache](https://dblp.org/pers/hd/c/Cutcutache:Ioana), [Philippe Clauss](https://dblp.org/pers/hd/c/Clauss:Philippe), [Pierre Salverda](https://dblp.org/pers/hd/s/Salverda:Pierre), [Marc Gonz&#225;lez Tallada](https://dblp.org/pers/hd/t/Tallada:Marc_Gonz=aacute=lez), [David Ryan Koes](https://dblp.org/pers/hd/k/Koes:David_Ryan), [Dayong Gu](https://dblp.org/pers/hd/g/Gu:Dayong), [Daniel Grund](https://dblp.org/pers/hd/g/Grund:Daniel), [Florian T. Schneider](https://dblp.org/pers/hd/s/Schneider:Florian_T=), [Robyn Sampson](https://dblp.org/pers/hd/s/Sampson:Robyn), [Sam S. Stone](https://dblp.org/pers/hd/s/Stone:Sam_S=), [Robert Griesemer](https://dblp.org/pers/hd/g/Griesemer:Robert), [Zehra Sura](https://dblp.org/pers/hd/s/Sura:Zehra), [Clark Verbrugge](https://dblp.org/pers/hd/v/Verbrugge:Clark), [Varun Puranik](https://dblp.org/pers/hd/p/Puranik:Varun), [Prateek Saxena](https://dblp.org/pers/hd/s/Saxena:Prateek), [Alain Ketterlin](https://dblp.org/pers/hd/k/Ketterlin:Alain), [Mark Hampton](https://dblp.org/pers/hd/h/Hampton:Mark)
+* **In 2007**: [Chris Grzegorczyk](https://dblp.org/pers/hd/g/Grzegorczyk:Chris), [S&#233;bastien Donadio](https://dblp.org/pers/hd/d/Donadio:S=eacute=bastien), [Somu Perianayagam](https://dblp.org/pers/hd/p/Perianayagam:Somu), [Jos&#233; A. Joao](https://dblp.org/pers/hd/j/Joao:Jos=eacute=_A=), [Michael D. Smith](https://dblp.org/pers/hd/s/Smith_0001:Michael_D=), [Alex Alet&#224;](https://dblp.org/pers/hd/a/Alet=agrave=:Alex), [David Dice](https://dblp.org/pers/hd/d/Dice:David), [Ingrid Fischer](https://dblp.org/pers/hd/f/Fischer:Ingrid), [Mike Fulton](https://dblp.org/pers/hd/f/Fulton:Mike), [Jonathan Levesque](https://dblp.org/pers/hd/l/Levesque:Jonathan), [Jinquan Dai](https://dblp.org/pers/hd/d/Dai:Jinquan), [Florent Bouchez](https://dblp.org/pers/hd/b/Bouchez:Florent), [Gregory R. Andrews](https://dblp.org/pers/hd/a/Andrews:Gregory_R=), [Sunil Soman](https://dblp.org/pers/hd/s/Soman:Sunil), [Dan Connors](https://dblp.org/pers/hd/c/Connors:Dan), [Saumya K. Debray](https://dblp.org/pers/hd/d/Debray:Saumya_K=), [Ozcan Ozturk](https://dblp.org/pers/hd/o/Ozturk_0001:Ozcan), [Robert Cohn](https://dblp.org/pers/hd/c/Cohn:Robert), [Mustafa Karak&#246;y](https://dblp.org/pers/hd/k/Karak=ouml=y:Mustafa), [Neil Birkbeck](https://dblp.org/pers/hd/b/Birkbeck:Neil), [Amir Hormati](https://dblp.org/pers/hd/h/Hormati:Amir), [Patrick Carribault](https://dblp.org/pers/hd/c/Carribault:Patrick), [Haifeng He](https://dblp.org/pers/hd/h/He:Haifeng), [Nir Shavit](https://dblp.org/pers/hd/s/Shavit:Nir), [John Trimble](https://dblp.org/pers/hd/t/Trimble:John), [Wei Hu](https://dblp.org/pers/hd/h/Hu:Wei), [Thorsten Meinl](https://dblp.org/pers/hd/m/Meinl:Thorsten), [A. Dreweke](https://dblp.org/pers/hd/d/Dreweke:A=), [Alex Shye](https://dblp.org/pers/hd/s/Shye:Alex), [Daniel W. Williams](https://dblp.org/pers/hd/w/Williams:Daniel_W=), [Richard Wolski](https://dblp.org/pers/hd/w/Wolski:Richard), [Long Li](https://dblp.org/pers/hd/l/Li:Long), [Michael Philippsen](https://dblp.org/pers/hd/p/Philippsen:Michael), [Larry Rudolph](https://dblp.org/pers/hd/r/Rudolph:Larry), [Jason Hiser](https://dblp.org/pers/hd/h/Hiser:Jason), [Ian Buck](https://dblp.org/pers/hd/b/Buck:Ian), [Victor Ying](https://dblp.org/pers/hd/y/Ying:Victor), [Marc W&#246;rlein](https://dblp.org/pers/hd/w/W=ouml=rlein:Marc), [Steven Wallace](https://dblp.org/pers/hd/w/Wallace:Steven), [Rodric M. Rabbah](https://dblp.org/pers/hd/r/Rabbah:Rodric_M=), [P. J. Joseph](https://dblp.org/pers/hd/j/Joseph:P=_J=), [D. Schell](https://dblp.org/pers/hd/s/Schell:D=), [Bratin Saha](https://dblp.org/pers/hd/s/Saha:Bratin), [Nicolas Vasilache](https://dblp.org/pers/hd/v/Vasilache:Nicolas), [Thomas Kotzmann](https://dblp.org/pers/hd/k/Kotzmann:Thomas)
+* **In 2006**: [Vladimir Kiriansky](https://dblp.org/pers/hd/k/Kiriansky:Vladimir), [Suresh Srinivas](https://dblp.org/pers/hd/s/Srinivas:Suresh), [Shu Xu](https://dblp.org/pers/hd/x/Xu:Shu), [Seung Woo Son](https://dblp.org/pers/hd/s/Son:Seung_Woo), [Christopher Lupo](https://dblp.org/pers/hd/l/Lupo:Christopher), [Peter F. Sweeney](https://dblp.org/pers/hd/s/Sweeney:Peter_F=), [Anant Agarwal](https://dblp.org/pers/hd/a/Agarwal:Anant), [Weifeng Zhang](https://dblp.org/pers/hd/z/Zhang:Weifeng), [Guangyu Chen](https://dblp.org/pers/hd/c/Chen:Guangyu), [John Thomson](https://dblp.org/pers/hd/t/Thomson:John), [Lap-Chung Lam](https://dblp.org/pers/hd/l/Lam:Lap=Chung), [Aaron Smith](https://dblp.org/pers/hd/s/Smith:Aaron), [Miaobo Chen](https://dblp.org/pers/hd/c/Chen:Miaobo), [Subhash Suri](https://dblp.org/pers/hd/s/Suri:Subhash), [Koen De Bosschere](https://dblp.org/pers/hd/b/Bosschere:Koen_De), [Nisheeth Shrivastava](https://dblp.org/pers/hd/s/Shrivastava:Nisheeth), [Nicholas Nethercote](https://dblp.org/pers/hd/n/Nethercote:Nicholas), [Erez Perelman](https://dblp.org/pers/hd/p/Perelman:Erez), [Susanta Nanda](https://dblp.org/pers/hd/n/Nanda:Susanta), [Jeremy Lau](https://dblp.org/pers/hd/l/Lau:Jeremy), [Young Wang](https://dblp.org/pers/hd/w/Wang:Young), [Tzi-cker Chiueh](https://dblp.org/pers/hd/c/Chiueh:Tzi=cker), [Christopher K. I. Williams](https://dblp.org/pers/hd/w/Williams:Christopher_K=_I=), [James H. Burrill](https://dblp.org/pers/hd/b/Burrill:James_H=), [Sanjeev Banerji](https://dblp.org/pers/hd/b/Banerji:Sanjeev), [Jon Gibson](https://dblp.org/pers/hd/g/Gibson:Jon), [Banit Agrawal](https://dblp.org/pers/hd/a/Agrawal:Banit), [Mikko H. Lipasti](https://dblp.org/pers/hd/l/Lipasti:Mikko_H=), [Lixin Su](https://dblp.org/pers/hd/s/Su:Lixin), [Rudolf Eigenmann](https://dblp.org/pers/hd/e/Eigenmann:Rudolf), [Jianhui Li](https://dblp.org/pers/hd/l/Li:Jianhui), [Yoav Zach](https://dblp.org/pers/hd/z/Zach:Yoav), [Kent D. Wilken](https://dblp.org/pers/hd/w/Wilken:Kent_D=), [David Wentzlaff](https://dblp.org/pers/hd/w/Wentzlaff:David), [Guido Araujo](https://dblp.org/pers/hd/a/Araujo:Guido), [Richard Henderson](https://dblp.org/pers/hd/h/Henderson:Richard), [Daryl Maier](https://dblp.org/pers/hd/m/Maier:Daryl), [Shalom Goldenberg](https://dblp.org/pers/hd/g/Goldenberg:Shalom), [Eric Lin](https://dblp.org/pers/hd/l/Lin:Eric), [Bertrand A. Maher](https://dblp.org/pers/hd/m/Maher:Bertrand_A=), [Dean M. Tullsen](https://dblp.org/pers/hd/t/Tullsen:Dean_M=), [Shashidhar Mysore](https://dblp.org/pers/hd/m/Mysore:Shashidhar), [Kris Venstermans](https://dblp.org/pers/hd/v/Venstermans:Kris), [Valery Ushakov](https://dblp.org/pers/hd/u/Ushakov:Valery), [M. Aater Suleman](https://dblp.org/pers/hd/s/Suleman:M=_Aater), [Keith D. Cooper](https://dblp.org/pers/hd/c/Cooper:Keith_D=), [V. T. Rajan](https://dblp.org/pers/hd/r/Rajan:V=_T=), [Wei Li](https://dblp.org/pers/hd/l/Li_0020:Wei), [Doug Burger](https://dblp.org/pers/hd/b/Burger:Doug), [Bill Yoder](https://dblp.org/pers/hd/y/Yoder:Bill), [Marc Toussaint](https://dblp.org/pers/hd/t/Toussaint:Marc), [Zhelong Pan](https://dblp.org/pers/hd/p/Pan:Zhelong), [Anshuman Dasgupta](https://dblp.org/pers/hd/d/Dasgupta:Anshuman)
+* **In 2005**: [Eric D. Marsman](https://dblp.org/pers/hd/m/Marsman:Eric_D=), [Pracheeti D. Nagarkar](https://dblp.org/pers/hd/n/Nagarkar:Pracheeti_D=), [Jaewook Shin](https://dblp.org/pers/hd/s/Shin:Jaewook), [Xiaoru Dai](https://dblp.org/pers/hd/d/Dai:Xiaoru), [Shiwen Hu](https://dblp.org/pers/hd/h/Hu:Shiwen), [Madhavi Gopal Valluri](https://dblp.org/pers/hd/v/Valluri:Madhavi_Gopal), [David Detlefs](https://dblp.org/pers/hd/d/Detlefs:David), [Martin Burtscher](https://dblp.org/pers/hd/b/Burtscher:Martin), [Naveen Neelakantam](https://dblp.org/pers/hd/n/Neelakantam:Naveen), [Chun Chen](https://dblp.org/pers/hd/c/Chen:Chun), [Richard B. Brown](https://dblp.org/pers/hd/b/Brown:Richard_B=), [Nana B. Sam](https://dblp.org/pers/hd/s/Sam:Nana_B=), [Kei Hiraki](https://dblp.org/pers/hd/h/Hiraki:Kei), [David Koes](https://dblp.org/pers/hd/k/Koes:David), [Mathew Zaleski](https://dblp.org/pers/hd/z/Zaleski:Mathew), [Jonathan Chang](https://dblp.org/pers/hd/c/Chang:Jonathan), [Matthew Arnold](https://dblp.org/pers/hd/a/Arnold:Matthew), [Angela Demke Brown](https://dblp.org/pers/hd/b/Brown:Angela_Demke), [George A. Reis](https://dblp.org/pers/hd/r/Reis:George_A=), [Benjamin Vitale](https://dblp.org/pers/hd/v/Vitale:Benjamin), [Ganesh S. Dasika](https://dblp.org/pers/hd/d/Dasika:Ganesh_S=), [Amy Wang](https://dblp.org/pers/hd/w/Wang:Amy), [Min Zhao](https://dblp.org/pers/hd/z/Zhao:Min), [Bolei Guo](https://dblp.org/pers/hd/g/Guo:Bolei), [Jinpyo Kim](https://dblp.org/pers/hd/k/Kim:Jinpyo), [Robert M. Senger](https://dblp.org/pers/hd/s/Senger:Robert_M=), [Lizy Kurian John](https://dblp.org/pers/hd/j/John:Lizy_Kurian)
+* **In 2004**: [Yonghua Ding](https://dblp.org/pers/hd/d/Ding:Yonghua), [Chris Lattner](https://dblp.org/pers/hd/l/Lattner:Chris), [Vikram S. Adve](https://dblp.org/pers/hd/a/Adve:Vikram_S=), [Fran&#231;ois de Ferri&#232;re](https://dblp.org/pers/hd/f/Ferri=egrave=re:Fran=ccedil=ois_de), [John Paul Shen](https://dblp.org/pers/hd/s/Shen:John_Paul), [Ramon Canal](https://dblp.org/pers/hd/c/Canal:Ramon), [Xinliang D. Li](https://dblp.org/pers/hd/l/Li:Xinliang_D=), [Orna Etzion](https://dblp.org/pers/hd/e/Etzion:Orna), [Luis A. Lozano](https://dblp.org/pers/hd/l/Lozano:Luis_A=), [Douglas W. Clark](https://dblp.org/pers/hd/c/Clark:Douglas_W=), [Nathalie Drach](https://dblp.org/pers/hd/d/Drach:Nathalie), [Justin Quek](https://dblp.org/pers/hd/q/Quek:Justin), [P. Geoffrey Lowney](https://dblp.org/pers/hd/l/Lowney:P=_Geoffrey), [Artem Pyatakov](https://dblp.org/pers/hd/p/Pyatakov:Artem), [Todd C. Mowry](https://dblp.org/pers/hd/m/Mowry:Todd_C=), [Heidi E. Ziegler](https://dblp.org/pers/hd/z/Ziegler:Heidi_E=), [Milind Girkar](https://dblp.org/pers/hd/g/Girkar:Milind), [Christopher B. Colohan](https://dblp.org/pers/hd/c/Colohan:Christopher_B=), [Sriraman Tallam](https://dblp.org/pers/hd/t/Tallam:Sriraman), [Dongkeun Kim](https://dblp.org/pers/hd/k/Kim:Dongkeun), [Juan del Cuvillo](https://dblp.org/pers/hd/c/Cuvillo:Juan_del), [James M. Stichnoth](https://dblp.org/pers/hd/s/Stichnoth:James_M=), [Zhizhong Tang](https://dblp.org/pers/hd/t/Tang:Zhizhong), [Rahul Joshi](https://dblp.org/pers/hd/j/Joshi:Rahul), [Xinmin Tian](https://dblp.org/pers/hd/t/Tian:Xinmin), [Michal Cierniak](https://dblp.org/pers/hd/c/Cierniak:Michal), [Donald Yeung](https://dblp.org/pers/hd/y/Yeung:Donald), [Qiang Wu](https://dblp.org/pers/hd/w/Wu:Qiang), [Ari Schmorak](https://dblp.org/pers/hd/s/Schmorak:Ari), [Yoav Almog](https://dblp.org/pers/hd/a/Almog:Yoav), [Hong Wang](https://dblp.org/pers/hd/w/Wang_0003:Hong), [Naftali Schwartz](https://dblp.org/pers/hd/s/Schwartz:Naftali), [J. Gregory Steffan](https://dblp.org/pers/hd/s/Steffan:J=_Gregory), [Sungdo Moon](https://dblp.org/pers/hd/m/Moon:Sungdo), [Alexey Spiridonov](https://dblp.org/pers/hd/s/Spiridonov:Alexey), [Xiang Zou](https://dblp.org/pers/hd/z/Zou:Xiang), [Michael Dupr&#233;](https://dblp.org/pers/hd/d/Dupr=eacute=:Michael), [Amit Sasturkar](https://dblp.org/pers/hd/s/Sasturkar:Amit), [Perry H. Wang](https://dblp.org/pers/hd/w/Wang:Perry_H=), [Vlad-Mihai Panait](https://dblp.org/pers/hd/p/Panait:Vlad=Mihai), [Robert Muth](https://dblp.org/pers/hd/m/Muth:Robert), [Chi-Keung Luk](https://dblp.org/pers/hd/l/Luk:Chi=Keung), [Jay Bharadwaj](https://dblp.org/pers/hd/b/Bharadwaj:Jay), [Marsha Eng](https://dblp.org/pers/hd/e/Eng:Marsha)
+* **In 2003**: [Andy Yoo](https://dblp.org/pers/hd/y/Yoo:Andy), [Alexander Klaiber](https://dblp.org/pers/hd/k/Klaiber:Alexander), [Vadim Eisenberg](https://dblp.org/pers/hd/e/Eisenberg:Vadim), [Alex Settle](https://dblp.org/pers/hd/s/Settle:Alex), [Ava Jarvis](https://dblp.org/pers/hd/j/Jarvis:Ava), [Erik Eckstein](https://dblp.org/pers/hd/e/Eckstein:Erik), [Mihai Budiu](https://dblp.org/pers/hd/b/Budiu:Mihai), [Jeanne Ferrante](https://dblp.org/pers/hd/f/Ferrante:Jeanne), [Jin Lin](https://dblp.org/pers/hd/l/Lin:Jin), [David Grove](https://dblp.org/pers/hd/g/Grove:David), [S. Velusamy](https://dblp.org/pers/hd/v/Velusamy:S=), [Richard Johnson](https://dblp.org/pers/hd/j/Johnson:Richard), [Moshe Klausner](https://dblp.org/pers/hd/k/Klausner:Moshe), [Feng Qian](https://dblp.org/pers/hd/q/Qian:Feng), [Weihaw Chuang](https://dblp.org/pers/hd/c/Chuang:Weihaw), [Michael K. Chen](https://dblp.org/pers/hd/c/Chen:Michael_K=), [Brian Fahs](https://dblp.org/pers/hd/f/Fahs:Brian), [Milenko Drinic](https://dblp.org/pers/hd/d/Drinic:Milenko), [Brian Grant](https://dblp.org/pers/hd/g/Grant:Brian), [Bronis R. de Supinski](https://dblp.org/pers/hd/s/Supinski:Bronis_R=_de), [Jean-Francois Collard](https://dblp.org/pers/hd/c/Collard:Jean=Francois), [Stephen J. Fink](https://dblp.org/pers/hd/f/Fink:Stephen_J=), [Hoi Vo](https://dblp.org/pers/hd/v/Vo:Hoi), [Qiong Cai](https://dblp.org/pers/hd/c/Cai:Qiong), [Laurie J. Hendren](https://dblp.org/pers/hd/h/Hendren:Laurie_J=), [Kevin Scott](https://dblp.org/pers/hd/s/Scott:Kevin), [Jim Mattson](https://dblp.org/pers/hd/m/Mattson:Jim), [Gerolf Hoflehner](https://dblp.org/pers/hd/h/Hoflehner:Gerolf), [Sam Kamin](https://dblp.org/pers/hd/k/Kamin:Sam), [Maxim Gurevich](https://dblp.org/pers/hd/g/Gurevich:Maxim), [Francesco Spadini](https://dblp.org/pers/hd/s/Spadini:Francesco), [Bernhard Scholz](https://dblp.org/pers/hd/s/Scholz:Bernhard), [Darko Kirovski](https://dblp.org/pers/hd/k/Kirovski:Darko), [John P. Banning](https://dblp.org/pers/hd/b/Banning:John_P=), [Daniel A. Connors](https://dblp.org/pers/hd/c/Connors:Daniel_A=), [Gadi Haber](https://dblp.org/pers/hd/h/Haber:Gadi), [Hsien-Hsin S. Lee](https://dblp.org/pers/hd/l/Lee:Hsien=Hsin_S=), [Thomas Kistler](https://dblp.org/pers/hd/k/Kistler:Thomas), [James W. Thomas](https://dblp.org/pers/hd/t/Thomas:James_W=), [Tushar Mohan](https://dblp.org/pers/hd/m/Mohan:Tushar), [James C. Dehnert](https://dblp.org/pers/hd/d/Dehnert:James_C=), [Lars Clausen](https://dblp.org/pers/hd/c/Clausen:Lars), [Bilha Mendelson](https://dblp.org/pers/hd/m/Mendelson:Bilha), [Sanjay J. Patel](https://dblp.org/pers/hd/p/Patel:Sanjay_J=), [Scott McFarling](https://dblp.org/pers/hd/m/McFarling:Scott)
