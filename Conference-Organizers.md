@@ -76,7 +76,7 @@
 | Publicity Chair (Brazil) | Edson Borin | Unicamp |
 | Students Chair | Brandon Lucia | CMU |
 | Students Chair |Ronald Mak | San Jose State University |
-| ACM SRC Chair | ? | |
+| ACM SRC Chair | Ramesh Peri  | Intel |
 | Artifact Evaluation Chair | Joseph Devietti | University of Pennsylvania |
 | Artifact Evaluation Chair | Grigori Fursin | Dividiti |
 | Web Chair | Matthew Halpern | University of Texas at Austin |
