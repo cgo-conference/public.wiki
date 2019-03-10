@@ -17,7 +17,7 @@ Statistics
 * [Test of Time Awards](Test-of-Time-Awards)
 * [Conference Deadlines](Deadlines)
 
-Access policy (owners: can send invitations, collaborators: can create/edit/delete pages, viewers: read-only access):
+Access policy (owners: can send invitations, collaborators: can create/edit/delete pages):
 * SC members are owners.
 * GC of current and next years are owners; they invite the organizing committee as collaborators.
 * The new GCs review the existing list of collaborators and update it (i.e., add and remove people).
