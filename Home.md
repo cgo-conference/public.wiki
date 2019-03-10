@@ -1,4 +1,4 @@
-This site is dedicated to the organization of the CGO conferences. It is meant to assist new CGO organizers by benefiting from the experience of past organizers.
+This site is dedicated to the organization of the CGO conference. It is meant to assist new CGO organizers by benefiting from the experience of past organizers.
 The information is organized as follows:
 * All [Steering Committee](SC) related information (notes, membership, logistics, policies,...)
 * A Whiteboard for on-going discussions, issues, suggestions, etc
