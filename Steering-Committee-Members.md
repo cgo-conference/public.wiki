@@ -1,3 +1,5 @@
+### Current Steering Committee Members
+
 | Member | 2022 | 2021 | 2020 | 2019 | 2018 | 2017 | 2016 | 2015 | 2014 | 2013 | 2012 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | Jack Davidson | Term | X | X | RE | X | X | EL | | | GC | |
@@ -14,6 +16,14 @@
 | Lingjia Tang |  | | GC | |  | PC | | | | | |
 | Peng Wu |  | | PC | |  | | | | | | |
 | Jingling Xu |  | | PC | |  | | | | | | |
+
+### Past Steering Committee Members
+
+| Member | 2017 | 2016 | 2015 | 2014 | 2013 | 2012 | 2011 | 2010 | 2009 | 2008 | 2007 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| David Kaeli |  |  |  | GC |  | |  | PC | | | |
+| Anne Holler |  |  |  |  |  | GC |  | | | | |
+| Robert Hundt | Term | X | PC | RE | X | X | EL | | | | |
 
 * GC - general chair is an honorary member
 * EL - elected to steering committee for next three CGOs
