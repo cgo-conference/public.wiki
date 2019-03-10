@@ -10,6 +10,8 @@ Statistics
 * [Publications per Author](Author-Activity)
 * [Past Conference Organizers](Organizers)
 * [Past Conference Registration Fees](Main-Conference-Registration-Fees)
+* [Best Paper Awards](Best-Paper-Awards)
+* [Test of Time Awards](Test-of-Time-Awards)
 
 Access policy (owners: can send invitations, collaborators: can create/edit/delete pages, viewers: read-only access):
 * SC members are owners.
