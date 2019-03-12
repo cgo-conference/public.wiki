@@ -1,0 +1,69 @@
+\documentclass{standalone}
+\usepackage{pgfgantt}
+\usetikzlibrary{shapes.misc, positioning}
+
+\begin{document}
+
+\definecolor{pccolor}{RGB}{0,153,255}
+\definecolor{gccolor}{RGB}{0,255,50}
+\definecolor{sccolor}{RGB}{255,50,50}
+\newganttchartelement{pcbar}{
+  pcbar/.style={
+    shape=rounded rectangle,
+    inner sep=0pt,
+    draw=pccolor!50!black,
+    very thick,
+    top color=white,
+    bottom color=pccolor!50,
+  },
+  pcbar left shift=-0.7,
+  pcbar right shift=-0.7
+}
+\newganttchartelement{gcbar}{
+  gcbar/.style={
+    shape=rounded rectangle,
+    inner sep=0pt,
+    draw=gccolor!50!black,
+    very thick,
+    top color=white,
+    bottom color=gccolor!50,
+  },
+  gcbar left shift=-0.7,
+  gcbar right shift=-0.7
+}
+\newganttchartelement{scbar}{
+  scbar/.style={
+    shape=rounded rectangle,
+    inner sep=0pt,
+    draw=sccolor!50!black,
+    very thick,
+    top color=white,
+    bottom color=sccolor!50
+  },
+  scbar left shift=+0.3,
+  scbar right shift=-0.7
+}
+\newganttchartelement{sccbar}{
+  sccbar/.style={
+    shape=rounded rectangle,
+    inner sep=0pt,
+    draw=sccolor!50!black,
+    very thick,
+    bottom color=sccolor!50!black
+  },
+  sccbar left shift=+0.3,
+  sccbar right shift=-0.7
+}
+\begin{ganttchart}[
+    hgrid,
+    vgrid,
+    x unit=7.5mm,
+    y unit chart=5mm,
+    time slot format=isodate-year,
+    today=2019, today rule/.style={draw=blue, ultra thick}, today label=,
+    time slot unit=year
+  ]{2001}{2022}
+  \gantttitlecalendar{year} \\
+  \input{content.tex}
+\end{ganttchart}
+\end{document}
