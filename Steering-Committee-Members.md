@@ -1,3 +1,4 @@
+![timeline](SC/timeline.jpg)
 ### Current Steering Committee Members
 
 | Member | 2022 | 2021 | 2020 | 2019 | 2018 | 2017 | 2016 | 2015 | 2014 | 2013 | 2012 |
@@ -51,7 +52,6 @@
 * '*' - steering committee chair
 
 *HOWTO Update*
-* The reported year corresponds to the year of the conference. e.g. PC chair selected in 2018 for CGO 2019 is reported PC 2019.
-* Note this is still an incomplete list. Perhaps a script is needed :)
+* See the repo
 
 * Mailing lists https://groups.google.com/forum/#!managemembers/cgo-extended-sc/members/active & https://groups.google.com/forum/#!managemembers/cgo-sc/members/active
