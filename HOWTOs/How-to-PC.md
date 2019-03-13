@@ -22,13 +22,13 @@
 
 ### Deciding on PC Members
 
-1. PC members need to have already published at CGO. See [Author Activity](Author-Activity) for a list.
+1. Most PC members must have already published at CGO. See [Author Activity](Author-Activity) for a list.
 2. To favour diversity as much as possible -- men/women, USA/Europe/Asia, industry/academia, junior/senior, newcomers/oldtimers.
-3. They must commit to participate physically in the PC meeting and if possible, provide the name of a student who will participate in artifact evaluation (AE).
+3. They must commit to participate physically in the PC meeting and (if possible for industrial but imposed for academia), provide the name of a student who will participate in artifact evaluation (AE).
 
 ### Location of the PC Meeting
 
-1. Sometimes in NYC hosted by Google; or hosted by a university; or in an airport hotel such as the Chicago O'Hare Hilton or Detroit Airport Marriott.
+1. Must be easy to reach (east coast such as NYC convenient for Europeans; big airport such as Chicago/Detroit convenient for US). Sometimes hosted by a company; or hosted by a university; or in an airport hotel such as the Chicago O'Hare Hilton or Detroit Airport Marriott.
 2. Several possible alternative ideas: 
     - co-located with PACT or MICRO
     - two half days @2/3 locations in parallel
@@ -59,7 +59,7 @@
 4. Be aware that some PC members might need to leave early to catch flights. Ask before the meeting and try to discuss papers that involve these PC members earlier in the schedule.
 5. CGO uses double blind reviewing and conflicted PC members should be asked to leave the room during the discussion. 
 6. It is common for PC members to want to table papers for later discussion when they cannot reach a consensus. Try to avoid this as much as possible and force the PC to make a decision. It is often harder later to pick up the discussion where it left off.
-7. CGO traditional does not sheperd papers. One or two may be acceptable but ensure the shepherds are assigned in the PC meeting and that authors know their paper has been "conditionally" accepted and what exactly is expected to be improved (new experiments, clarifications to text, missing references are common requests).
+7. CGO traditional does not shepherd papers. One or two may be acceptable but ensure the shepherds are assigned in the PC meeting and that authors know their paper has been "conditionally" accepted and what exactly is expected to be improved (new experiments, clarifications to text, missing references are common requests).
 
 ### PC Dinner
 
