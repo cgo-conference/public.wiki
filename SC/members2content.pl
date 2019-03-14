@@ -59,16 +59,24 @@ sub recent {
     my ($a, $b) = @_;
     my ($aw,$ay) = split(':',$a);
     my ($bw,$by) = split(':',$b);
+    if ($aw ~~ ["El", "El*", "Re"]) {
+	$ay=~ /(\d+)(?:\-(\d+))?/;
+	$ay = $2 ? int($2) : int($1)+3;
+    }
+    if ($bw ~~ ["El", "El*", "Re"]) {
+	$by=~ /(\d+)(?:\-(\d+))?/;
+	$by = $2 ? int($2) : int($1)+3;
+    }
     print "\t\tcompare $a / $b: " if ($DEBUG);
     if ($aw ~~ ["El", "El*", "Re"] && $bw ~~ ["PC", "GC"]) {
-	return debug(1,1) if (int($ay)+3>$now);
-	return debug(1,2) if (int($ay)+3 == int($by));
-	return debug((int($ay)+3 <=> int($by)),3);
+	return debug(1,1) if (int($ay)>$now);
+	return debug(1,2) if (int($ay) == int($by));
+	return debug((int($ay) <=> int($by)),3);
     }
     if ($bw ~~ ["El", "El*", "Re"] && $aw ~~ ["PC", "GC"]) {
-	return debug(-1,4) if (int($by)+3>$now);
-	return debug(-1,5) if (int($by)+3 == int($ay));
-	return debug(int($ay) <=> (int($by)+3),6);
+	return debug(-1,4) if (int($by)>$now);
+	return debug(-1,5) if (int($by) == int($ay));
+	return debug(int($ay) <=> (int($by)),6);
     }
     if ($aw ~~ ["PC", "GC"] && $bw ~~ ["PC", "GC"]) {
 	return debug((int($ay)<=>int($by)),7);
