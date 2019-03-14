@@ -19,6 +19,7 @@ Statistics
 * [Conference Registration Fees](Main-Conference-Registration-Fees)
 * [Conference Deadlines](Conference-Deadlines)
 * [Conference Attendee Surveys](Surveys)
+* [Conference Submission and Registration Numbers](Submissions-And-Registrations)
 
 Awards
 * [Best Paper Awards](Best-Paper-Awards)
