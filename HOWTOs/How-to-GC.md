@@ -253,3 +253,4 @@ Thank your organizing committee for their hard work !
 Send the final numbers to IEEE/ACM for auditing.
 Organize a survey about your conference and send it to all registered participants.
 Send the report to NSF and SIGPLAN EC.
+Send the list of attendees (ACM members to SIGPLAN) for them to get a one year complimentary membership
