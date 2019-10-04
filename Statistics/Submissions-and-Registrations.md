@@ -1,7 +1,7 @@
 **Year**|**City**|**Registrations**|**Paper Submissions**|**Abstract Submissions**|**Accepted Papers**
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:
 2021|Seoul, Korea|?|?|?|?
-2020|San Diego|?|?|?|?
+2020|San Diego|?|95|110|?
 2019|Washington DC|141|70|104|21
 2018|Vienna, Austria|146|105|162|30
 2017|Austin|180|114|149|26
