@@ -163,6 +163,8 @@ You will need to open it soon after the PC. Make sure you have listed all option
 * Hotel selection, if applicable;
 
 Check that the confirmation mail is OK as well. Have several organizing committee members test it.
+Need to make sure you can collect email addresses (to be sent to SIGMICRO who provides free membership -- contact Michael Gschwind). 
+If possible provide a SIGMICRO membership registration link to the participants. 
 
 ## M-5: Select workshops and tutorials
 You can do this in different ways: let the workshops/tutorials chairs do it, have an organizing committee confcall, etc. You want quality workshops/tutorials but remember also (and again) that they will play an important role in attracting participants.
@@ -253,4 +255,4 @@ Thank your organizing committee for their hard work !
 Send the final numbers to IEEE/ACM for auditing.
 Organize a survey about your conference and send it to all registered participants.
 Send the report to NSF and SIGPLAN EC.
-Send the list of attendees (ACM members to SIGPLAN) for them to get a one year complimentary membership
+Send the list of attendees + email addresses (ACM members to SIGPLAN) for them to get a one year complimentary membership

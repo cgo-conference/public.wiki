@@ -3,6 +3,7 @@
 * Fabrice Rastello was unanimously elected as the steering committee chair in 2019 for a 2019-2022 term.
 * Carol Eidt was unanimously re-elected to the steering committee in 2019 for a 2019-2022 term.
 * Jack Davidson was unanimously re-elected to the steering committee in 2019 for a 2019-2022 term.
+* Vijay Janapa Reddi was unanimously re-elected to the steering committee in 2019 for a 2019-2021 term.
 
 ## 2018 Elections
 
