@@ -15,6 +15,7 @@
 | ACM SRC Chair | TBD | |
 | Artifact Evaluation Chair | TBD| |
 | Web Chair | TBD |  |
+| Leading conference | PPoPP | |
 
 ## 2020 San Diego
 
@@ -36,6 +37,7 @@
 | Artifact Evaluation Chair | Bastian Hagedorn | University of Glasgow |
 | Artifact Evaluation Chair | Michael Laurenzano | University of Michigan/Clinc |
 | Web Chair | Dongjie He | UNSW Sydney |
+| Leading conference | CGO | |
 
 
 ## 2019 Washington DC
@@ -57,6 +59,7 @@
 | Artifact Evaluation Chair | Luis Oliveria | University of Pittsburgh |
 | Artifact Evaluation Chair | Michel Steuwer | University of Glasgow |
 | Web Chair | Gang Tan | Penn State |
+| Leading conference | HPCA | |
 
 ## 2018 Vienna
 
@@ -77,6 +80,7 @@
 | Artifact Evaluation Chair | Michel Steuwer  | University of Glasgow |
 | Artifact Evaluation Chair | Grigori Fursin | Dividiti |
 | Web Chair | Chris Cummins | University of Edinburgh |
+| Leading conference | PPoPP | |
 
 ## 2017 Austin
 
