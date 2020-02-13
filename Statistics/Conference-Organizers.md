@@ -2,7 +2,7 @@
 
 | Position | Organizer | Institution |
 |---|---|---|
-| General Chair | Jae Lee | SNU |
+| General Chair | Jaejin Lee | SNU |
 | Program Chair | Ayal Zaks | Intel |
 | Program Chair | Mary Lou Soffa | University of Virginia |
 | Finance Chair | TBD| |
