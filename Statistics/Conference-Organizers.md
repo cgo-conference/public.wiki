@@ -2,7 +2,7 @@
 
 | Position | Organizer | Institution |
 |---|---|---|
-| General Chair | Jaejin Lee | SNU |
+| General Chair | Jae Wook Lee | SNU |
 | Program Chair | Ayal Zaks | Intel |
 | Program Chair | Mary Lou Soffa | University of Virginia |
 | Finance Chair | TBD| |
@@ -15,7 +15,7 @@
 | ACM SRC Chair | TBD | |
 | Artifact Evaluation Chair | TBD| |
 | Web Chair | TBD |  |
-| Leading conference | PPoPP | |
+| Leading conference | PPoPP (Jeajin Lee)| SNU |
 
 ## 2020 San Diego
 
