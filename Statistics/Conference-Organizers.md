@@ -15,7 +15,7 @@
 | ACM SRC Chair | TBD | |
 | Artifact Evaluation Chair | TBD| |
 | Web Chair | TBD |  |
-| Leading conference | PPoPP (Jeajin Lee)| SNU |
+| Leading conference | PPoPP (Jaejin Lee)| SNU |
 
 ## 2020 San Diego
 
