@@ -1,11 +1,14 @@
 #!/usr/bin/perl
 
-my @lists=`ls PC*.list`;
+my ($minyear,$maxyear)=(2100, 2000);
+my @lists=`ls PastPCs/PC*.list`;
 foreach my $PCyear (sort @lists) {
     my $year;
-    if ($PCyear =~ /PC(\d+)\.list/) {
+    if ($PCyear =~ /PastPCs\/PC(\d+)\.list/) {
 	$year=$1;
     } else {die "pb parsing file name $PCyear"; }
+    $minyear=$year<$minyear ? $year : $minyear;
+    $maxyear=$year>$maxyear ? $year : $maxyear;
     my @members = `cat $PCyear`;
     foreach my $member (@members) {
 	my $name, $affiliation;
@@ -24,6 +27,8 @@ foreach my $PCyear (sort @lists) {
     }
 }
 
+print "# Past PC Members ($minyear-$maxyear)\n\n";
+
 foreach my $member (sort keys %pastmembers) {
-    print "$member ($pastmembers{$member}{affiliation}): ", join(", ", sort keys %{$pastmembers{$member}{years}}), "\n";
+    print "* $member ($pastmembers{$member}{affiliation}): ", join(", ", sort keys %{$pastmembers{$member}{years}}), "\n";
 }
