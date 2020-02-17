@@ -16,6 +16,7 @@ How To's
 Statistics
 * [Publications per Author](Author-Activity)
 * [Conference Organizers](Conference-Organizers)
+* [Past PC members](PC-Members)
 * [Conference Registration Fees](Main-Conference-Registration-Fees)
 * [Conference Deadlines](Conference-Deadlines)
 * [Conference Attendee Surveys](Surveys)
