@@ -27,9 +27,6 @@
 2. To favour diversity as much as possible -- men/women, USA/Europe/Asia, industry/academia, junior/senior, newcomers/oldtimers.
 3. They must commit to participate physically in the PC meeting and (if possible for industrial but imposed for academia), provide the name of a student who will participate in artifact evaluation (AE).
 
-List of PC member candidates considered in previous editions:
-https://docs.google.com/spreadsheets/d/1sbr8zckOTpAcKKxdfzvxfsCS7PYD39HGqgA1S00ijuw/edit#gid=2057643538
-
 ### Location of the PC Meeting
 
 1. Must be easy to reach (east coast such as NYC convenient for Europeans; big airport such as Chicago/Detroit convenient for US). Sometimes hosted by a company; or hosted by a university; or in an airport hotel such as the Chicago O'Hare Hilton or Detroit Airport Marriott.

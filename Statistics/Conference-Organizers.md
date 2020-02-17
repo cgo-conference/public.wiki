@@ -1,3 +1,22 @@
+## 2021 Seoul
+
+| Position | Organizer | Institution |
+|---|---|---|
+| General Chair | Jae Wook Lee | SNU |
+| Program Chair | Ayal Zaks | Intel |
+| Program Chair | Mary Lou Soffa | University of Virginia |
+| Finance Chair | TBD| |
+| Sponsorship Chair | TBD | |
+| Workshop & Tutorials Chair | TBD | |
+| Registration Chair | TBD | |
+| Proceedings Chair | TBD | |
+| Publicity Chair | TBD | |
+| Students Travel Grants Chair | TBD | |
+| ACM SRC Chair | TBD | |
+| Artifact Evaluation Chair | TBD| |
+| Web Chair | TBD |  |
+| Leading conference | PPoPP (Jaejin Lee)| SNU |
+
 ## 2020 San Diego
 
 | Position | Organizer | Institution |
@@ -6,16 +25,20 @@
 | General Chair | Jason Mars | University of Michigan |
 | Program Chair | Jingling Xue | UNSW |
 | Program Chair | Peng Wu | Huawei |
-| Finance Chair | TBD | |
-| Workshop & Tutorials Chair | TBD | |
-| Registration Chair | TBD | |
-| Sponsorship Chair | TBD | |
-| Proceedings Chair | TBD | |
-| Publicity Chair | TBD | |
-| Students Chair | TBD | |
-| ACM SRC Chair | TBD | |
+| Finance & Sponsorship Chair | Christophe Dubach | University of Edinburgh|
+| Workshop & Tutorials Chair | Johann Hauswald | Clinc |
+| Workshop & Tutorials Chair | Yunqi Zhang | Clinc |
+| Registration Chair | Dongyoon Lee | Stony Brook University|
+| Proceedings Chair | Aaron Smith | Microsoft |
+| Publicity Chair | Fabian Gruber | Inria |
+| Students Travel Grants Chair | Animesh Jain | Amazon |
+| ACM SRC Chair | Changhee Jung | Purdue University|
 | Artifact Evaluation Chair | Michel Steuwer | University of Glasgow |
-| Web Chair | TBD | |
+| Artifact Evaluation Chair | Bastian Hagedorn | University of Glasgow |
+| Artifact Evaluation Chair | Michael Laurenzano | University of Michigan/Clinc |
+| Web Chair | Dongjie He | UNSW Sydney |
+| Leading conference | CGO | |
+
 
 ## 2019 Washington DC
 
@@ -36,6 +59,7 @@
 | Artifact Evaluation Chair | Luis Oliveria | University of Pittsburgh |
 | Artifact Evaluation Chair | Michel Steuwer | University of Glasgow |
 | Web Chair | Gang Tan | Penn State |
+| Leading conference | HPCA | |
 
 ## 2018 Vienna
 
@@ -56,6 +80,7 @@
 | Artifact Evaluation Chair | Michel Steuwer  | University of Glasgow |
 | Artifact Evaluation Chair | Grigori Fursin | Dividiti |
 | Web Chair | Chris Cummins | University of Edinburgh |
+| Leading conference | PPoPP | |
 
 ## 2017 Austin
 
