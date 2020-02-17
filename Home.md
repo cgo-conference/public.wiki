@@ -16,7 +16,7 @@ How To's
 Statistics
 * [Publications per Author](Author-Activity)
 * [Conference Organizers](Conference-Organizers)
-* [Past PC members](Statistics/PC-Members)
+* [Past PC members](https://github.com/cgo-conference/public/wiki/Statistics/PC-members.md)
 * [Conference Registration Fees](Main-Conference-Registration-Fees)
 * [Conference Deadlines](Conference-Deadlines)
 * [Conference Attendee Surveys](Surveys)
