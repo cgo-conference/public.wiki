@@ -1,3 +1,7 @@
+## 2020 Elections
+
+* Jingling Xue was unanimously elected to the steering committee in 2020 for a 2020-2023 term.
+
 ## 2019 Elections
 
 * Fabrice Rastello was unanimously elected as the steering committee chair in 2019 for a 2019-2022 term.
