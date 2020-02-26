@@ -3,7 +3,7 @@ use HTML::Entities qw(decode_entities);
 use LWP::Simple qw(head);
 use Scalar::Util qw(looks_like_number);
 
-$now=2018;
+$now=2019;
 $WHAT="cgo";
 $myconf = "cgo";
 $forceload = 1;

@@ -1,6 +1,6 @@
-#!/opt/local/bin/perl
+#!/usr/bin/perl
 
-my $now = 2020;
+my $now = 2021;
 my %members = ();
 open (my $membersfile, "<members.list") or die "Can't open members.list\n";
 while (my $memberhist = <$membersfile>) {
