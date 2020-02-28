@@ -17,3 +17,4 @@
 | 2014 | ? |
 | 2015 | (Award 1) Optimizing Binary Translation for Dynamically Generated Code, Byron Hawkins |
 | 2015 | (Award 2) On Performance Debugging of Unnecessary Lock Contentions Multicore Processor: A Replay-based Approach, Long Zheng |
+| 2020 | Testing Static Analyses for Precision and Soundness, Jubi Taneja (UUtah) |
