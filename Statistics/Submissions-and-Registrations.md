@@ -1,4 +1,4 @@
-**Year**|**City**|**Registrations**|**Paper Submissions (incl. tools)**|**Abstract Submissions**|**Accepted Papers**
+**Year**|**City**|**Registrations**|**Total Paper Submissions (Tools Submissions)**|**Abstract Submissions**|**Accepted Papers**
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:
 2023|Montreal, Canada|?|?|?|?
 2022|Seoul, Korea|?|?|?|?
