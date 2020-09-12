@@ -1,20 +1,23 @@
-## 2021 Seoul
+## 2021 Virtual
 
 | Position | Organizer | Institution |
 |---|---|---|
 | General Chair | Jae Wook Lee | SNU |
 | Program Chair | Ayal Zaks | Intel |
 | Program Chair | Mary Lou Soffa | University of Virginia |
-| Finance Chair | TBD| |
-| Sponsorship Chair | TBD | |
-| Workshop & Tutorials Chair | TBD | |
-| Registration Chair | TBD | |
-| Proceedings Chair | TBD | |
-| Publicity Chair | TBD | |
-| Students Travel Grants Chair | TBD | |
-| ACM SRC Chair | TBD | |
-| Artifact Evaluation Chair | TBD| |
-| Web Chair | TBD |  |
+| Local/Global Arrangement Co-Chair | Nick Johnson | D. E. Shaw Research |
+| Local/Global Arrangement Co-Chair | Hanjun Kim | Yonsei University |
+| Treasurer & Finance Co-Chair | Yonqjun Park | Hanyang University |
+| Treasurer & Finance Co-Chair | Mahrzad Samadi | NVidia |
+| Workshop & Tutorials Chair | Taewook Oh | Facebook |
+| Registration Chair | Bernd Burgstaller | Yonsei University|
+| Proceedings Chair | Jeehoon Kang | KAIST |
+| Publicity Chair | Dongyoon Lee | Stony Brook University |
+| Social Media Chair | Shivam Bharuka | Facebook |
+| ACM SRC Chair | Hyojin Sung | POSTECH |
+| Artifact Evaluation Co-Chair | Jubi Taneja | University of Utah |
+| Artifact Evaluation Co-Chair | Michel Steuwer | The University of Edinburgh |
+| Web Chair | Tae Jun Ham | Seoul National University |
 | Leading conference | PPoPP (Jaejin Lee)| SNU |
 
 ## 2020 San Diego
