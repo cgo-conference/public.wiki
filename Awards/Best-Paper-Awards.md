@@ -1,5 +1,6 @@
 | Year | Paper |
 |---|---|
+| 2020 | Testing Static Analyses for Precision and Soundness, Jubi Taneja, Zhengyang Liu and John Regehr |
 | 2019 | Function Merging by Sequence Alignment, Rodrigo C. O. Rocha and Pavlos Petoumenos, Zheng Wang, Murray Cole and Hugh Leather |
 | 2018 | [High Performance Stencil Code Generation with LIFT, Bastian Hagedorn, Larisa Stoltzfus, Michel Steuwer, Sergei Gorlatch, and Christophe Dubach](https://dl.acm.org/citation.cfm?id=3168824) |
 | 2017 | [Synthesizing Benchmarks for Predictive Modeling, Chris Cummins, Pavlos Petoumenos, Zheng Whang, Hugh Leather](https://dl.acm.org/citation.cfm?id=3049843) |
