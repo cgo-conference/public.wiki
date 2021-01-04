@@ -1,4 +1,4 @@
-# Past PC Members (2010-2020)
+# Past PC Members (2010-2021)
 
 * Aaron Smith (Microsoft/University of Edinburgh): 2014, 2016, 2019, 2020
 * Abdullah Muzahid (UT San Antonio): 2014, 2015
@@ -11,8 +11,7 @@
 * Andreas Gal (Mozilla): 2012
 * Andreas Krall (TU Vienna): 2011
 * Andrew Adams (Facebook): 2020
-* Angela Demke-Brown (U. of Toronto): 2012
-* Angela Demke‐Brown (U of Toronto): 2010
+* Angela Demke-Brown (U. of Toronto): 2010, 2012
 * Anne Holler (VMware): 2011
 * Anton Chernoff (AMD): 2011
 * Antonia Zhai (University of Minnesota): 2016, 2018, 2020
@@ -24,10 +23,13 @@
 * Behnam Robatmili (Qualcomm): 2014, 2015
 * Ben Hardekopf (UCSB): 2013, 2016, 2020
 * Ben Zorn (Microsoft Research): 2013, 2015, 2019
+* Bernhard Egger (Seoul National University): 2021
 * Bert Maher (Intel): 2013
 * Bettina Heim (Microsoft): 2019
 * Björn Franke (University of Edinburgh): 2011, 2013, 2020
 * Brad Chen (Google): 2010
+* Bradford Campbell (University of Virginia): 2021
+* Bruce Childers (University of Pittsburgh): 2021
 * Bruce R. Childers (University of Pittsburgh): 2020
 * CJ Newburn (Intel): 2011
 * Calvin Lin (UT Austin): 2014, 2015
@@ -54,16 +56,18 @@
 * Depei Qian (Xi’an Jiaotong University): 2015
 * Derek Bruening (Google): 2010, 2012, 2015, 2016, 2017, 2019, 2020
 * Dhruva Chakrabarti (HP): 2012
-* Dongyoon Lee (Virginia Tech): 2019
+* Dongyoon Lee (Stony Brook University): 2019, 2021
 * Dorit Nuzman (Intel): 2016
 * Eddy Zhang (Rutgers): 2015
 * Edson Borin (U. of Campinas): 2012, 2013, 2016
 * Erik Altman (IBM): 2013, 2016, 2017, 2020
 * Erik Hagersten (Uppsala Sweden): 2013
 * Erven Rohou (INRIA Rennes): 2019
+* EunJung (EJ) Park (Los Alamos National Laboratory): 2021
 * Eva Darulova (MPI-SWS): 2018
 * Evelyn Duesterwald (IBM): 2014, 2015, 2016, 2017, 2018, 2019
 * Fabrice Rastello (Inria): 2014, 2015, 2018, 2020
+* Fernando Magno Quintão Pereira (UFMG): 2021
 * Florian Brandner (ENSTA): 2016
 * Francois Bodin (CAPS Enterprise and IRISA): 2011
 * Frank Mueller (NCSU): 2013
@@ -76,25 +80,27 @@
 * Guilherme Ottoni (Facebook): 2018, 2019, 2020
 * Guoyang Chen (Alibaba Group US Inc): 2019, 2020
 * Haibo Chen (Shanghai Jiao Tong University): 2013
+* Hanjun Kim (Yonsei University): 2021
 * Harish Patil (Intel): 2013
 * Hiroshi Inoue (IBM Japan): 2019
-* Hugh Leather (University of Edinburgh): 2012, 2018
+* Hiroshi Sasaki (Tokyo Institute of Technology): 2021
+* Hugh Leather (University of Edinburgh): 2012, 2018, 2021
 * Huimin Cui (Chinese Academy of Sciences): 2020
 * Hyesoon Kim (Georgia Tech): 2012, 2013, 2014, 2018
 * Irene Finocchi (Sapienza University of Rome): 2018
 * J Nelson Amaral (University of Alberta): 2020
 * Jack Davidson (University of Virginia): 2010, 2011, 2014, 2015, 2017
+* Jacques Pienaar (Google): 2021
 * Jae W.Lee (Sungkyunkwan): 2014
 * Jaejin Lee (Seoul National University): 2016, 2018, 2020
-* James M. Tuck (NCSU): 2013, 2014
-* James M.Tuck (NCSU): 2015
+* James M. Tuck (NCSU): 2013, 2014, 2015
 * Jason Mars (University of Michigan): 2013, 2014, 2017
 * Jeff Huang (Texas A&M): 2018
-* Jennifer B. Sartor (Ghent U Belgium): 2013
-* Jennifer Sartor (UGhent): 2014, 2015, 2017
+* Jennifer Sartor (UGhent): 2013, 2014, 2015, 2017
+* Jenq-Kuen Lee (National Tsing Hua University): 2021
 * Jeronimo Castrillon (Technical University of Dresden): 2019
 * Jim Larus (Microsoft): 2010
-* Jingling Xue (UNSW): 2013, 2016, 2017, 2019
+* Jingling Xue (UNSW Sydney): 2013, 2016, 2017, 2019, 2021
 * Jingyue Wu (Waymo): 2015, 2018
 * Joe Devietti (University of Pennsylvania): 2017
 * John Cavazos (U. of Delaware): 2010, 2012, 2015
@@ -110,18 +116,19 @@
 * Lingjia Tang (University of Michigan): 2014, 2015, 2018
 * Lisa Wu (UC Berkeley): 2017, 2020
 * Louis-Noël Pouchet (Colorado State University): 2016, 2017, 2020
-* Mahmut T. Kandemir (Pennsylvania State University): 2018, 2020
-* Maria Garzaran (Intel/UIUC): 2018, 2020
+* Mahmut T. Kandemir (Pennsylvania State University): 2018, 2020, 2021
+* Maria Garzaran (University of Illinois at Urbana-Champaign): 2012, 2018, 2020, 2021
 * Mark Stephenson (IBM Research): 2012
 * Markus Pueschel (ETH Zurich): 2012
 * Martha Kim (Columbia): 2010, 2013
-* Mary Hall (U. of Utah): 2012
+* Mary Hall (University of Utah): 2012, 2021
 * Mary Lou Soffa (U. of Virginia): 2011, 2016
-* María J Garzarán (UIUC): 2012
+* Masanari Kondo (Kyoto Institute of Technology): 2021
 * Matthew Arnold (IBM Research): 2010
 * Michael Carbin (MIT): 2017, 2018, 2019
+* Michael Kruse (Argonne National Laboratory): 2021
 * Michael Laurenzano (University of Michigan): 2017
-* Michael O'Boyle (University of Edinburgh): 2010, 2014, 2015, 2016, 2017
+* Michael O'Boyle (University of Edinburgh): 2010, 2014, 2015, 2016, 2017, 2021
 * Michel Steuwer (University of Glasgow): 2019, 2020
 * Mike Carbin (MIT): 2015
 * Mike Ferdman (Stony Brook University): 2015
@@ -145,18 +152,19 @@
 * Paolo Ienne (EPFL, Lausanne): 2011
 * Pen-Chung Yew (University of Minnesota): 2020
 * Peng Wu (Huawei): 2017, 2019
+* Probir Roy (University of Michigan at Dearborn): 2021
 * Qing Yi (U. of Colorado): 2016
 * R. Govindarajan (IISc Bangalore): 2013
 * Rafael Auler (Unicamp): 2019
 * Raj Barik (Uber): 2020
-* Rajiv Gupta (UC Riverside): 2010, 2011, 2020
+* Rajiv Gupta (UC Riverside): 2010, 2011, 2020, 2021
 * Rajkishore Barik (Startup): 2019
 * Ramesh Peri (Intel): 2016
 * Ravi Iyer (Intel): 2015
 * Richard Johnson (NVIDIA): 2011, 2014
 * Richard Vuduc (Georgia Institute of Technology): 2011
 * Robert Cohn (Intel): 2010, 2014, 2019
-* Robert Hundt (Google): 2011, 2013, 2014, 2016, 2017, 2018
+* Robert Hundt (Google): 2011, 2013, 2014, 2016, 2017, 2018, 2021
 * Rodric Rabbah (IBM): 2012, 2014
 * Sally A. McKee (Chalmers U. of Tech.): 2012
 * Sam Guyer (Tufts U): 2010
@@ -166,14 +174,16 @@
 * Sasa Misailovic (University of Illinois at Urbana-Champaign): 2018
 * Satish Narayanasamy (University of Michigan): 2010, 2013, 2014
 * Saumya Debray (U of Arizona): 2010
-* Scott Mahlke (University of Michigan): 2012, 2015, 2016, 2017
+* Scott Mahlke (University of Michigan): 2012, 2015, 2016, 2017, 2021
 * Sebastian Hack (University of Saarland): 2016, 2019
 * Simha Sethumadhavan (Columbia): 2013
 * Simone Campanoni (Northwestern University): 2015, 2017, 2019, 2020
 * Snehasish Kumar (Google): 2020
 * Soo-mook Moon (Seoul National U.): 2012, 2016
 * Sreepathi Pai (University of Rochester): 2020
+* Subhajit Roy (IIT Kanpur): 2021
 * Sudhakar Yalamanchili (Georgia Tech.): 2014
+* Sudipta Chattopadhyay (Singapore University of Technology and Design): 2021
 * Sungdo Moon (Samsung): 2012
 * Svilen Kanev (Google): 2020
 * Taewook Oh (Facebook): 2018, 2019
@@ -187,25 +197,29 @@
 * Todd Austin (Michigan): 2013
 * Todd Mytkowicz (MSR): 2013
 * Tomofumi Yuki (Inria): 2019
-* Uma Srinivasan (Twitter): 2011, 2018
+* Uma Srinivasan (Twitter): 2011, 2018, 2021
 * Vas Bala (IBM): 2011
 * Vijay Janapa Reddi (Harvard University): 2013, 2015, 2016, 2020
 * Vineeth Mekkat (Intel): 2016
 * Vinod Grover (Nvidia): 2017
-* Vivek Sarkar (Rice U ): 2010
+* Vivek Sarkar (Rice U): 2010
 * Vugranam C. Sreedhar (IBM): 2016
 * Walter Binder (University of Lugano): 2019, 2020
 * Wei Hsu (National Chiao-Tung University Taiwan): 2010, 2011
+* Wei Wang (University of Texas at San Antonio): 2021
 * Wei-Chung Hsu (NTU - National Taiwan University): 2013, 2014, 2016, 2018
-* Weng-Fai Wong (NUS): 2012
+* Wei-Fen Lin (Skymizer): 2021
+* Weng-Fai Wong (National University of Singapore): 2012, 2021
 * Wenguang Chen (Tsinghua U.): 2014, 2016
 * Wen‐mei Hwu (UIUC): 2010
 * Xiaobing Feng (ICT Chinese Academy): 2015
-* Xipeng Shen (North Carolina State University): 2011, 2015, 2020
+* Xipeng Shen (North Carolina State University): 2011, 2015, 2020, 2021
 * Xu Liu (College of William and Mary): 2018, 2019, 2020
+* Yongjun Park (Hanyang University): 2021
 * Youfeng Wu (Intel): 2014, 2017
 * Yufei Ding (UC Santa Barbara): 2019
 * Yun Liang (Peking University): 2017
 * Yunquan Zhang (ISCAS): 2013
-* Zehra Sura (IBM Research): 2018
+* Zehra Sura (IBM Research): 2018, 2021
 * Zheng Wang (Lancaster University): 2020
+* Zheng Zhang (Rutgers University): 2021
