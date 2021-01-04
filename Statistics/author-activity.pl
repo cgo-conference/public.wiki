@@ -3,7 +3,7 @@ use HTML::Entities qw(decode_entities);
 use LWP::Simple qw(head);
 use Scalar::Util qw(looks_like_number);
 
-$now=2019;
+$now=2020;
 $WHAT="cgo";
 $myconf = "cgo";
 $forceload = 1;
@@ -33,14 +33,15 @@ sub make_stats() {
 	my ($ctype,$conf,$ymin,$ymax)=($1,$2,$3,$4);
 	for (my $year=$ymin;$year<=$ymax;$year++) {
 	    my $conffile = "$conf$year.xml";
-	    system("wget http://dblp.uni-trier.de/db/$ctype/$conffile -P XML/ &> /dev/null") if (!-e "XML/".$conffile && $load);
+	    #system("wget http://dblp.uni-trier.de/db/$ctype/$conffile -P XML/ &> /dev/null") if (!-e "XML/".$conffile && $load);
+	    system("wget http://dblp.uni-trier.de/db/$ctype/$conffile -P XML/") if (!-e "XML/".$conffile && $load);
 	    if (!-e "XML/".$conffile) {
 		print "Warning XML/$conffile missing\n";
 		next;
 	    }
 	    open CONFFILE, "<XML/$conffile";
 	    while (my $line = <CONFFILE>) {
-		if ($line =~ /<author>(.*)<\/author>/) {
+		if ($line =~ /<author[^>]*>(.*)<\/author>/) {
 		    #$name=decode_entities($1);
 		    $name=$1;
 		    $authors{$name}{$conf."publis"}++;
@@ -71,7 +72,8 @@ sub stats_for_pc() {
 	my $authorfile = "XML/$author.xml";
 	if (!-e $authorfile) {
 	    my $url = "http://dblp.uni-trier.de/pers/xx/".lc(substr($author,0,1))."/".$author.".xml";
-	    system("wget -P XML/ ".$url." &> /dev/null");
+	    #system("wget -P XML/ ".$url." &> /dev/null");
+	    system("wget -P XML/ ".$url);
 	    die "author=$author, url=$url" if (!-e $authorfile);
 	}
 	open AUTHORFILE, "<$authorfile";
@@ -193,6 +195,7 @@ sub catname {
     $catname =~ s/&#224;/=agrave=/g;
     $catname =~ s/&#252;/=uuml=/g;
     $catname =~ s/&#223;/=szlig=/g;
+    $catname =~ s/&#241;/=ntilde=/g;
     #$catname =~ s///g;
     #$catname =~ s///g;
     #$catname =~ s///g;
@@ -220,7 +223,8 @@ sub load_xmlauthor {
     my $url = "https://dblp.org/pers/xx/$fl/$catname.xml";
     my $authorfile = "XML/$catname.xml";
     if (!-e $authorfile) {
-	system("wget -P XML/ ".$url." &> /dev/null");
-	die "author=$author, url=$url" if (!-e $authorfile);
+	#system("wget -P XML/ ".$url." &> /dev/null");
+	system("wget -P XML/ ".$url);
+	die "\nError: author=$author, url=$url" if (!-e $authorfile);
     } 
 }
