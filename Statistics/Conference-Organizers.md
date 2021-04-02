@@ -7,8 +7,7 @@
 | Program Chair |   |  |
 | Local/Global Arrangement Co-Chair |  |  |
 | Local/Global Arrangement Co-Chair |  |  |
-| Treasurer & Finance Co-Chair |  |  |
-| Treasurer & Finance Co-Chair |  |  |
+| Treasurer & Finance Chair | ‪EunJung (EJ) Park | Los Alamos National Laboratory |
 | Workshop & Tutorials Chair |  |  |
 | Registration Chair |  | |
 | Proceedings Chair |  |  |
