@@ -1,7 +1,7 @@
 **Year**|**City**|**Registrations**|**Total Paper Submissions (Tools Submissions)**|**Abstract Submissions**|**Accepted Papers**|**Acceptance rate**|**Artifact Submissions**|**Evaluated Artifacts**
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:----:|:-----:|:----:
 2023|Montreal, Canada|?|?|?|?|?|?|?
-2022|Seoul, Korea|?|101 (12)|124|?|?|?|?
+2022|Seoul, Korea|?|100 (12)|124|?|?|?|?
 2021|Virtual Conference| 380 |89 (12)|109|31(6)|35%|23|?
 2020|San Diego|151|95 (7)|110|25|26%|12|11
 2019|Washington DC|141|70|104|21|30%|12|12
