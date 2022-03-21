@@ -11,8 +11,8 @@
 9. Assign discussion lead per paper (highest score / highest expertise). Encourage online discussion during the rebuttal period and before the PC meeting. The discussion leads should drive the online discussions as well. The PC chairs should overlook that each paper is actively discussed and send out reminders to the reviewers if necessary. Aim to reach consensus on as many papers as possible or to hone reviewers' discussion during this phase.
 10. Hold the PC meeting and select the papers. Quickly notify the authors. Have a PC member for each paper add the feedback from the PC meeting to the review for the authors. Consider building the Best Paper Award Committee at the end of the PC meeting.
 11. Post the accepted papers on the website and inform the publisher and publications chair so they can begin to work with the authors on the proceedings. 
-12. As the conference draws closer create a schedule and assign session chairs. Post the schedule on the CGO website.
-13. Invite a keynote speaker. Work with the SC and PC chairs of any co-located conferences to invite the CGO keynote speaker.
+12. Invite a keynote speaker. There will be three keynote speakers to cover the topics of the three main co-located conferences (CGO, PPoPP, HPCA). Work with the SC and PC chairs of co-located conferences.
+13. As the conference draws closer create a schedule and assign session chairs. Post the schedule on the CGO website.
 14. Build the committees for the Best Paper Award and the Test of Time Award and make this selection. Avoid conflicts between the selected members and the authors of the nominated papers.
 
 ### Deciding on Dates

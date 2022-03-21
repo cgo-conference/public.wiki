@@ -7,8 +7,7 @@
 | Program Chair |   |  |
 | Local/Global Arrangement Co-Chair |  |  |
 | Local/Global Arrangement Co-Chair |  |  |
-| Treasurer & Finance Co-Chair |  |  |
-| Treasurer & Finance Co-Chair |  |  |
+| Treasurer & Finance Chair | ‪EunJung Park | Los Alamos National Laboratory |
 | Workshop & Tutorials Chair |  |  |
 | Registration Chair |  | |
 | Proceedings Chair |  |  |
@@ -27,20 +26,20 @@
 | General Chair | Jae Wook Lee | SNU |
 | Program Chair | Sebastian Hack | Saarland University |
 | Program Chair | Tatiana Shpeisman  | Google |
-| Local/Global Arrangement Co-Chair |  |  |
-| Local/Global Arrangement Co-Chair |  |  |
-| Treasurer & Finance Co-Chair |  |  |
-| Treasurer & Finance Co-Chair |  |  |
-| Workshop & Tutorials Chair |  |  |
-| Registration Chair |  | |
-| Proceedings Chair |  |  |
-| Publicity Chair | |  |
-| Social Media Chair |  |  |
-| ACM SRC Chair |  |  |
-| Artifact Evaluation Co-Chair | Jubi Taneja | University of Utah |
-| Artifact Evaluation Co-Chair | Michel Steuwer | The University of Edinburgh |
-| Web Chair | |  |
-| Leading conference | |  |
+| Local/Global Arrangement Co-Chair | Nick Johnson | D. E. Shaw Research |
+| Local/Global Arrangement Co-Chair | Hanjun Kim | Yonsei University |
+| Treasurer & Finance Co-Chair | Yonqjun Park | Hanyang University |
+| Treasurer & Finance Co-Chair | Mahrzad Samadi | NVidia |
+| Workshop & Tutorials Chair | Taewook Oh | Facebook |
+| Registration Chair | Bernd Burgstaller | Yonsei University|
+| Proceedings Chair | Jeehoon Kang | KAIST |
+| Publicity Chair | Dongyoon Lee | Stony Brook University |
+| Social Media Chair | Shivam Bharuka | Facebook |
+| ACM SRC Chair | Hyojin Sung | POSTECH |
+| Artifact Evaluation Co-Chair | Jubi Taneja | Microsoft Research |
+| Artifact Evaluation Co-Chair | Roland Leißa | Saarland University |
+| Web Chair | Tae Jun Ham | Seoul National University |
+| Leading conference | PPoPP (Jaejin Lee)| SNU |
 
 ## 2021 Virtual
 | Position | Organizer | Institution |

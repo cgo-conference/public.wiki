@@ -23,6 +23,7 @@ Statistics
 * [Conference Deadlines](Conference-Deadlines)
 * [Conference Attendee Surveys](Surveys)
 * [Conference Submissions and Registrations](Submissions-And-Registrations)
+* [Keynote Speakers](Keynote-Speakers)
 
 Awards
 * [Best Paper Awards](Best-Paper-Awards)

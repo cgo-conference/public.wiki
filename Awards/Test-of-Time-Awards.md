@@ -1,5 +1,7 @@
 | Year | Paper |
 |---|---|
+| 2021 | [Level by Level: Making Flow- and Context-Sensitive Pointer Analysis Scalable for Millions of Lines of Code](https://dl.acm.org/doi/10.1145/1772954.1772985)|
+| 2020 | [PinPlay: A Framework for Deterministic Replay and Reproducible Analysis of Parallel Programs](https://dl.acm.org/doi/10.1145/1772954.1772958) | 
 | 2019 | [Automatic Feature Generation for Machine Learning Based Optimizing Compilation](https://ieeexplore.ieee.org/document/4907653) |
 | 2018 | [Program Optimization Space Pruning for a Multithreaded GPU](https://dl.acm.org/citation.cfm?id=1356084) |
 | 2017 | [Rapidly Selecting Good Compiler Optimizations using Performance Counters](https://dl.acm.org/citation.cfm?id=1252540) |

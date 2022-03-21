@@ -1,5 +1,6 @@
 | Year | Paper |
 |---|---|
+| 2021 | [Compiler Graph Applications for GPUs with GraphIt, Ajay Brahmakshatriya, Yunming Zhang, Changwan Hong, Shoaib Kamil, Julian Shun and Saman Amarasinghe](https://ieeexplore.ieee.org/document/9370321) |
 | 2020 | Testing Static Analyses for Precision and Soundness, Jubi Taneja, Zhengyang Liu and John Regehr |
 | 2019 | Function Merging by Sequence Alignment, Rodrigo C. O. Rocha and Pavlos Petoumenos, Zheng Wang, Murray Cole and Hugh Leather |
 | 2018 | [High Performance Stencil Code Generation with LIFT, Bastian Hagedorn, Larisa Stoltzfus, Michel Steuwer, Sergei Gorlatch, and Christophe Dubach](https://dl.acm.org/citation.cfm?id=3168824) |
