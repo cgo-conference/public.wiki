@@ -3,7 +3,7 @@ use HTML::Entities qw(decode_entities);
 use LWP::Simple qw(head);
 use Scalar::Util qw(looks_like_number);
 
-$now=2020;
+$now=2022;
 $WHAT="cgo";
 $myconf = "cgo";
 $forceload = 1;
@@ -196,6 +196,8 @@ sub catname {
     $catname =~ s/&#252;/=uuml=/g;
     $catname =~ s/&#223;/=szlig=/g;
     $catname =~ s/&#241;/=ntilde=/g;
+    $catname =~ s/&#244;/=ocirc=/g;
+    
     #$catname =~ s///g;
     #$catname =~ s///g;
     #$catname =~ s///g;
