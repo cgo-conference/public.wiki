@@ -1,0 +1,12 @@
+## Author activity
+* Set up year in author-activity.pl ($now var)
+* Makesure $what=="cgo"
+* With internet connection, run the script to update local database. Might stop on an error due to unsupported char. Fix it (in catname).
+* `./author-activity.pl > Author-Activity.md`
+* commit
+
+## PC members
+* Add file in PastPCs. Only constraint is that name should match in every file (not the affiliation)
+* Run ./PCmembers.pl check there are no duplicates
+* `./PCmembers.pl > PC-members.md`
+* commit
