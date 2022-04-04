@@ -3,8 +3,8 @@
 | Position | Organizer | Institution |
 |---|---|---|
 | General Chair | Christophe Dubach | McGill University |
-| Program Chair |  |  |
-| Program Chair |   |  |
+| Program Chair | Ben Hardekopf | UCBL |
+| Program Chair | Derek Bruening  | Google  |
 | Local/Global Arrangement Co-Chair |  |  |
 | Local/Global Arrangement Co-Chair |  |  |
 | Treasurer & Finance Chair | ‪EunJung Park | Los Alamos National Laboratory |
