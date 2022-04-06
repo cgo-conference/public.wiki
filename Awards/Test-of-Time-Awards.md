@@ -1,5 +1,6 @@
 | Year | Paper |
 |---|---|
+| 2022 | [Practical memory checking with Dr. Memory](https://ieeexplore.ieee.org/document/5764689) |
 | 2021 | [Level by Level: Making Flow- and Context-Sensitive Pointer Analysis Scalable for Millions of Lines of Code](https://dl.acm.org/doi/10.1145/1772954.1772985)|
 | 2020 | [PinPlay: A Framework for Deterministic Replay and Reproducible Analysis of Parallel Programs](https://dl.acm.org/doi/10.1145/1772954.1772958) | 
 | 2019 | [Automatic Feature Generation for Machine Learning Based Optimizing Compilation](https://ieeexplore.ieee.org/document/4907653) |
