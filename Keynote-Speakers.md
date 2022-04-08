@@ -1,6 +1,6 @@
 **Year**|**City**|**Keynote Speakers**
 -----|-----|-----
-2022 | Virtual | James Reinders (Intel) <br/> James Reinders (Intel) <br/> Babak Falsafi (EcoCloud, EPFL) |
+2022 | Virtual | James Reinders (Intel) <br/> Saman Amarasinghe (MIT) <br/> Babak Falsafi (EcoCloud, EPFL) |
 2021 | Virtual | Maurice Herlihy (Brown University)<br/> Mary Hall (University of Utah)<br/> Nam Sung Kim (University of Illinois at Urbana-Champaign / Samsung Electronics) |
 2020 | San Diego | Peng Wu (Futurewei Technologies) and Timothy Pinkston (University of Southern California)<br/> Michael Garland (NVIDIA Research)<br/> Chris Lattner (SiFive) and Tatiana Shpeisman (Google) |
 2019 | Washington | Srini Devadas (MIT)<br/> Karin Strauss (Microsoft Research)<br/> Michael O’Boyle (University of Edinburgh) |
