@@ -17,7 +17,7 @@
 | Artifact Evaluation Co-Chair |  |  |
 | Artifact Evaluation Co-Chair |  |  |
 | Web Chair | |  |
-| Leading conference | |  |
+| Lead conference | |  |
 
 ## 2022 Seoul
 
@@ -39,7 +39,7 @@
 | Artifact Evaluation Co-Chair | Jubi Taneja | Microsoft Research |
 | Artifact Evaluation Co-Chair | Roland Leißa | Saarland University |
 | Web Chair | Tae Jun Ham | Seoul National University |
-| Leading conference | PPoPP (Jaejin Lee)| SNU |
+| Lead conference | PPoPP (Jaejin Lee)| SNU |
 
 ## 2021 Virtual
 | Position | Organizer | Institution |
@@ -60,7 +60,7 @@
 | Artifact Evaluation Co-Chair | Jubi Taneja | University of Utah |
 | Artifact Evaluation Co-Chair | Michel Steuwer | The University of Edinburgh |
 | Web Chair | Tae Jun Ham | Seoul National University |
-| Leading conference | PPoPP (Jaejin Lee)| SNU |
+| Lead conference | PPoPP (Jaejin Lee)| SNU |
 
 
 ## 2020 San Diego
@@ -83,7 +83,7 @@
 | Artifact Evaluation Chair | Bastian Hagedorn | University of Glasgow |
 | Artifact Evaluation Chair | Michael Laurenzano | University of Michigan/Clinc |
 | Web Chair | Dongjie He | UNSW Sydney |
-| Leading conference | CGO | |
+| Lead conference | CGO | |
 
 
 ## 2019 Washington DC
@@ -105,7 +105,7 @@
 | Artifact Evaluation Chair | Luis Oliveria | University of Pittsburgh |
 | Artifact Evaluation Chair | Michel Steuwer | University of Glasgow |
 | Web Chair | Gang Tan | Penn State |
-| Leading conference | HPCA | |
+| Lead conference | HPCA | |
 
 ## 2018 Vienna
 
@@ -126,7 +126,7 @@
 | Artifact Evaluation Chair | Michel Steuwer  | University of Glasgow |
 | Artifact Evaluation Chair | Grigori Fursin | Dividiti |
 | Web Chair | Chris Cummins | University of Edinburgh |
-| Leading conference | PPoPP | |
+| Lead conference | PPoPP | |
 
 ## 2017 Austin
 
