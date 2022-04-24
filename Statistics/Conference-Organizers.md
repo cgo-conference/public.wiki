@@ -151,3 +151,4 @@
 | Artifact Evaluation Chair | Joseph Devietti | University of Pennsylvania |
 | Artifact Evaluation Chair | Grigori Fursin | Dividiti |
 | Web Chair | Matthew Halpern | University of Texas at Austin |
+| Lead conference | CGO | |
