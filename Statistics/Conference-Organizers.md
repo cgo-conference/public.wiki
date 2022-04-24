@@ -17,7 +17,7 @@
 | Artifact Evaluation Co-Chair |  |  |
 | Artifact Evaluation Co-Chair |  |  |
 | Web Chair | |  |
-| Lead conference | |  |
+| Lead conference | HPCA |  |
 
 ## 2022 Seoul
 
