@@ -3,6 +3,7 @@
 * Teresa Johnson was unanimously elected to the steering committee in 2021 for a 2021-2024 term.
 * Michel Steuwer was unanimously elected to the steering committee in 2021 for a 2021-2024 term.
 * Aaron Smith was unanimously re-elected to the steering committee in 2021 for a 2021-2024 term.
+* Carol Eidt retired from the steering committee in 2021, given her job responsibilities.
 
 ## 2020 Elections
 
