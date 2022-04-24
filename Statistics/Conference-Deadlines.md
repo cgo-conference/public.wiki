@@ -1,4 +1,4 @@
-| Year | CGO | Abstract Registration | Submission Deadline | Notification Deadline | Early Registration | Conference |
+| Year | City | Abstract Registration | Submission Deadline | Notification Deadline | Early Registration | Conference |
 |---|---|---|---|---|---|---|
 | 2024 | Edinburgh (1) | | | | | |
 | 2023 | Montreal (1) | | | | | Feb 25 - Mar 1, 2023 (tentative)|
