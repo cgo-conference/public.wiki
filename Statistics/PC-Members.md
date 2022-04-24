@@ -60,7 +60,7 @@
 * Dhruva Chakrabarti (HP): 2012
 * Dongyoon Lee (Stony Brook University): 2019, 2021
 * Dorit Nuzman (Intel): 2016
-* Eddy Zhang (Rutgers): 2015
+* Eddy (Zheng) Zhang (Rutgers): 2015, 2021
 * Edson Borin (U. of Campinas): 2012, 2013, 2016
 * Erik Altman (IBM): 2013, 2016, 2017, 2020, 2022
 * Erik Hagersten (Uppsala Sweden): 2013
@@ -229,4 +229,3 @@
 * Yunquan Zhang (ISCAS): 2013
 * Zehra Sura (IBM Research): 2018, 2021
 * Zheng Wang (University of Leeds): 2020, 2022
-* Zheng Zhang (Rutgers University): 2021
