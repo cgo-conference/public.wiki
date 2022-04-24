@@ -1,5 +1,6 @@
 **Year**|**City**|**Registrations**|**Total Paper Submissions (Tools Submissions)**|**Abstract Submissions**|**Accepted Papers**|**Acceptance rate**|**Artifact Submissions**|**Evaluated Artifacts**
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:----:|:-----:|:----:
+2024|Edinburgh, UK|?|?|?|?|?|?|?
 2023|Montreal, Canada|?|?|?|?|?|?|?
 2022|Seoul, Korea|?|94 (12)|124|27 (4)|29%|?|?
 2021|Virtual Conference| 380 |89 (12)|109|31(6)|35%|23|?
