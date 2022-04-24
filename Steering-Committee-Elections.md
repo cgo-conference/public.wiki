@@ -1,3 +1,8 @@
+## 2021 Elections
+
+* Michel Steuwer was unanimously elected to the steering committee in 2021 for a 2021-2024 term.
+* Aaron Smith was unanimously re-elected to the steering committee in 2021 for a 2021-2024 term.
+
 ## 2020 Elections
 
 * Jingling Xue was unanimously elected to the steering committee in 2020 for a 2020-2023 term.
