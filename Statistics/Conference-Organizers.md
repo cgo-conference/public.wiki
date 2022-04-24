@@ -19,7 +19,7 @@
 | Web Chair | |  |
 | Lead conference | HPCA |  |
 
-## 2022 Seoul
+## 2022 Seoul/Virtual
 
 | Position | Organizer | Institution |
 |---|---|---|
@@ -41,7 +41,7 @@
 | Web Chair | Tae Jun Ham | Seoul National University |
 | Lead conference | PPoPP (Jaejin Lee)| SNU |
 
-## 2021 Virtual
+## 2021 Seoul/Virtual
 | Position | Organizer | Institution |
 |---|---|---|
 | General Chair | Jae Wook Lee | SNU |
