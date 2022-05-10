@@ -1,3 +1,7 @@
+## 2022 Elections
+* Aaron Smith was unanimously elected as the steering committee chair in 2022 for a 2022-2024 term.
+* Fabrice Rastello was unanimously re-elected to the steering committee in 2022 for a 2022-2025 term.
+
 ## 2021 Elections
 
 * Teresa Johnson was unanimously elected to the steering committee in 2021 for a 2021-2024 term.
