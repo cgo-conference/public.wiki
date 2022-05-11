@@ -14,8 +14,8 @@
 | Publicity Chair | |  |
 | Social Media Chair |  |  |
 | ACM SRC Chair |  |  |
-| Artifact Evaluation Co-Chair |  |  |
-| Artifact Evaluation Co-Chair |  |  |
+| Artifact Evaluation Co-Chair | Roland Leissa | Univ. Of Mannheim |
+| Artifact Evaluation Co-Chair | Jubi Taneja | Univ. of Utah |
 | Web Chair | |  |
 | Lead conference | HPCA |  |
 
