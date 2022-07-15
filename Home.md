@@ -10,6 +10,7 @@ Steering Committee
 How To's
 * [How to be a General Chair of CGO](How-To-Gc)
 * [How to be a PC Chair of CGO](How-To-Pc)
+* [How to handle proceedings](How-to-Proceedings)
 * [How to run Artifact Evaluation for CGO](How-To-Ae)
 * [How to submit the NSF student travel grant](How-To-NSF)
 * [How to run best paper presentation](How-To-Best-Student-Presentation)
