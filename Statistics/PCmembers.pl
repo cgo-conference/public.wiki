@@ -37,20 +37,24 @@ if ($md4wiki) {
 	print "* $member ($pastmembers{$member}{affiliation}): ", join(", ", sort keys %{$pastmembers{$member}{years}}), "\n";
     }
 } else {
-    $diffyears=2;
-    print "Percentage of PC members who served the last $diffyears years\n";
-    foreach my $year (sort keys %pcmembers) {
-	next if $year<$minyear+$diffyears;
-	$old=0; $total=0;
-	foreach my $member (keys %{$pcmembers{$year}}) {
-	    $total+=1;
-	    for ($pastyear=$year-$diffyears;$pastyear<$year;$pastyear+=1) {
-		if (defined $pastmembers{$member}{years}{$pastyear}) {
-		    $old+=1;
-		    last;
+    print "Percentage of PC members who served the last 1-4 years years\n";
+    for ($diffyears=1; $diffyears<5; $diffyears++) {
+	foreach my $year (sort keys %pcmembers) {
+	    next if $year<$minyear+$diffyears;
+	    $old=0; $total=0;
+	    foreach my $member (keys %{$pcmembers{$year}}) {
+		$total+=1;
+		for ($pastyear=$year-$diffyears;$pastyear<$year;$pastyear+=1) {
+		    if (defined $pastmembers{$member}{years}{$pastyear}) {
+			$old+=1;
+			last;
+		    }
 		}
 	    }
+	    $stats{$year}[$diffyears]=int(100*$old/($total))."%";
 	}
-	print "$year: ", int(100*$old/($total)), "% ($old/$total)\n";
+    }
+    for $year (sort keys %stats) {
+	print $year, ": @{$stats{$year}}\n";
     }
 }
