@@ -1,7 +1,4 @@
 #!/usr/bin/perl
-use HTML::Entities qw(decode_entities);
-use LWP::Simple qw(head);
-use Scalar::Util qw(looks_like_number);
 
 $now=2022;
 $WHAT="cgo";
@@ -18,7 +15,7 @@ $recent=$now-4;
 $load=1 if (!-e ".loaded" || $forceload);
 
 if ($WHAT eq "stats4pc") {
-    %authors=make_stats("conf/cgo/cgo:2003-$now", "conf/pldi/pldi:1990-$now", "conf/cc/cc:1990-$now", "conf/cases/cases:2002-$now", "conf/pact/pact:1995-$now", "conf/micro/micro:1990-$now", "conf/lctrts/lctes:1998-$now", "journals/taco/taco:1-15", "conf/lcpc/lcpc:1991-2016");
+    %authors=make_stats("conf/cgo/cgo:2003-$now", "conf/pldi/pldi:1990-$now", "conf/cc/cc:1990-$now", "conf/cases/cases:2002-$now", "conf/IEEEpact/pact:1995-$now", "conf/IEEEpact/IEEEpact:1996-1998", "conf/micro/micro:1990-$now", "conf/lctrts/lctes:1998-$now", "journals/taco/taco:1-19", "conf/lcpc/lcpc:1991-2021");
     stats_for_pc();
 } elsif ($WHAT eq "cgo") {
     %authors=make_stats("conf/cgo/cgo:2003-$now");
@@ -32,18 +29,30 @@ sub make_stats() {
 	die "publi=$publi" if (!($publi =~ /(\w+\/\w+)\/(\w+)\:(\d+)-(\d+)/));
 	my ($ctype,$conf,$ymin,$ymax)=($1,$2,$3,$4);
 	for (my $year=$ymin;$year<=$ymax;$year++) {
+	    my $syear = sprintf("%02d", $year % 100);
 	    my $conffile = "$conf$year.xml";
-	    #system("wget http://dblp.uni-trier.de/db/$ctype/$conffile -P XML/ &> /dev/null") if (!-e "XML/".$conffile && $load);
-	    system("wget http://dblp.uni-trier.de/db/$ctype/$conffile -P XML/") if (!-e "XML/".$conffile && $load);
-	    if (!-e "XML/".$conffile) {
-		print "Warning XML/$conffile missing\n";
+	    my $sconffile = "$conf$syear.xml";
+	    
+	    if (!(`ls -1 XML/*$conf*$syear.xml 2> /dev/null` || `ls -1 XML/*$conf*$year.xml 2> /dev/null`)) {
+		system("wget http://dblp.org/db/$ctype/$conffile -P XML/") if (!-e "XML/$conffile" && $load);
+		system("wget http://dblp.org/db/$ctype/$sconffile -P XML/") if (!-e "XML/$sconffile" && $load);
+	    }
+	    if ($conffile=`ls -1 XML/*$conf*$year.xml 2> /dev/null`) {
+		open CONFFILE, "<$conffile";
+	    } elsif ($conffile=`ls -1 XML/*$conf*$syear.xml 2> /dev/null`) {
+		open CONFFILE, "<$conffile";
+	    } else {
+		print STDERR "Warning XML/*$conf*$syear.xml missing\n";
 		next;
 	    }
-	    open CONFFILE, "<XML/$conffile";
 	    while (my $line = <CONFFILE>) {
 		if ($line =~ /<author[^>]*>(.*)<\/author>/) {
-		    #$name=decode_entities($1);
 		    $name=$1;
+		    if ($line =~ /<author[^>]*pid=\"([^\"]+)\">/) {
+			$pid=$1;
+			$authors{$name}{pid}=$pid;
+		    }
+#		    print "$name $conf $year\n" if ($name =~ /Rastello/);
 		    $authors{$name}{$conf."publis"}++;
 		    $authors{$name}{$conf."publisperyear"}{$year}++;
 		    $authors{$name}{$conf."mostrecent"}=$year;
@@ -64,18 +73,11 @@ sub make_stats() {
 sub stats_for_pc() {
     my $index=0;
     foreach my $author (sort {$authors{$a}{$myconf."publis"} <=> $authors{$b}{$myconf."publis"}} keys %authors) {
-	#    $force = ($author eq "Campanoni:Simone");
-	$force = 1;
+#	$force = ($author =~ /Rastello/);
 	next if (!$force && $authors{$author}{$myconf."publis"} < $minrelatedpublis && !$authors{$author}{isjunior});
 	next if (!$force && $authors{$author}{$myconf."publis"} < $reallyminrelatedpublis);
 	next if (!$force && !defined $authors{$author}{$myconf."recentpublis"});
-	my $authorfile = "XML/$author.xml";
-	if (!-e $authorfile) {
-	    my $url = "http://dblp.uni-trier.de/pers/xx/".lc(substr($author,0,1))."/".$author.".xml";
-	    #system("wget -P XML/ ".$url." &> /dev/null");
-	    system("wget -P XML/ ".$url);
-	    die "author=$author, url=$url" if (!-e $authorfile);
-	}
+	my $authorfile = load_xmlauthor($author);
 	open AUTHORFILE, "<$authorfile";
 	while (my $line=<AUTHORFILE>) {
 	    $authors{$author}{publis}++ if ($line =~ /key=/);
@@ -87,19 +89,7 @@ sub stats_for_pc() {
 	
 	
 	print ++$index,". ";
-	print $authors{$author}{name}, "(", $authors{$author}{$myconf."publis"}, "/" , $authors{$author}{relatedpublis}, "/" , $authors{$author}{publis}, "): ";
-	if ($authors{$author}{isgoodjunior}) {
-	    print "superjunior(",$authors{$author}{minyear},") ";
-	} elsif ($authors{$author}{isjunior}) {
-	    print "junior(",$authors{$author}{minyear},") ";
-	} elsif ($authors{$author}{publis}/($now-$authors{$author}{minyear})>$minsupermanpublis) {
-	    print "superman(",$authors{$author}{minyear},") " ;
-	} elsif ($authors{$author}{relatedpublis}>$mingoodmanpublisperyear && $authors{$author}{minyear}<$oldyear) {
-	    print "senior(",$authors{$author}{minyear},") " ;
-	} else {
-	    print $authors{$author}{minyear};
-	}
-	print "\n";
+	print http($author), ": ", "$myconf:", $authors{$author}{$myconf."publis"}, ", related:" , $authors{$author}{relatedpublis}, ", all:" , $authors{$author}{publis}, ", #years: ", $now-$authors{$author}{minyear}+1, ", #per_year: ", sprintf("%.1f",$authors{$author}{publis}/($now-$authors{$author}{minyear}+1)), "\n";
     }
 }
 
@@ -165,68 +155,29 @@ sub pretty_times {
     return (($prod>1) ? "x$prod" : "");
 }
 
-sub catname {
-    my $author = shift @_; 
-    my @author = split(" ",$author);
-    my $last = pop @author;
-    $last = (pop @author) . "_$last"  if (looks_like_number($last) || $last eq "Jr.");
-    my $fl = lc(substr($last,0,1));
-    my $catname = $last . ":" . join("_",@author);
-    $catname =~ s/[.'-]/=/g;
-    $catname =~ s/\((\w+)\)/$1/;
-    $catname =~ s/&#227;/=atilde=/g;
-    $catname =~ s/&#252;/=uuml=/g;
-    $catname =~ s/&#246;/=ouml=/g;
-    $catname =~ s/&#237;/=iacute=/g;
-    $catname =~ s/&#225;/=aacute=/g;
-    $catname =~ s/&#250;/=uacute=/g;
-    $catname =~ s/&#235;/=euml=/g;
-    $catname =~ s/&#233;/=eacute=/g;
-    $catname =~ s/&#238;/=icirc=/g;
-    $catname =~ s/&#228;/=auml=/g;
-    $catname =~ s/&#233;/=eacute=/g;
-    $catname =~ s/&#239;/=iuml=/g;
-    $catname =~ s/&#232;/=egrave=/g;
-    $catname =~ s/&#231;/=ccedil=/g;
-    $catname =~ s/&#232;/=egrave=/g;
-    $catname =~ s/&#214;/=Ouml=/g;
-    $catname =~ s/&#243;/=oacute=/g;
-    $catname =~ s/&#233;/=eacute=/g;
-    $catname =~ s/&#224;/=agrave=/g;
-    $catname =~ s/&#252;/=uuml=/g;
-    $catname =~ s/&#223;/=szlig=/g;
-    $catname =~ s/&#241;/=ntilde=/g;
-    $catname =~ s/&#244;/=ocirc=/g;
-    
-    #$catname =~ s///g;
-    #$catname =~ s///g;
-    #$catname =~ s///g;
-
-    
-	
-    return $catname;
-}
 
 sub http {
     my $author = shift @_;
-    my $catname = catname($author);
-    my $fl = lc(substr($catname,0,1));
-    my $url = "https://dblp.org/pers/hd/$fl/$catname";
+    my $pid=$authors{$author}{pid};
+    my $url = "https://dblp.org/pid/${pid}.xml";
     load_xmlauthor($author);
-    $author =~ s/\s\d*$//;
     return "[$author]($url)";    
 }
 
 
 sub load_xmlauthor {
     my $author = shift @_;
-    my $catname = catname($author);
-    my $fl = lc(substr($catname,0,1));
-    my $url = "https://dblp.org/pers/xx/$fl/$catname.xml";
-    my $authorfile = "XML/$catname.xml";
+    my $pid = $authors{$author}{pid};
+    if ($pid =~ /(.*)\/[^\/]+$/) {
+	$p = $1;
+	$id = $2;
+    } else { die "Unrecognized pid format $pid"; } 
+    my $authorfile = "XML/${pid}.xml";
     if (!-e $authorfile) {
-	#system("wget -P XML/ ".$url." &> /dev/null");
-	system("wget -P XML/ ".$url);
-	die "\nError: author=$author, url=$url" if (!-e $authorfile);
-    } 
+	my $url = "http://dblp.org/pid/${pid}.xml";
+	my $wget = "wget -P XML/$p/ $url ";
+	system($wget);
+	die "author=$author, url=$url, pid=$pid, wget=[$wget]" if (!-e $authorfile);
+    }
+    return $authorfile;
 }
