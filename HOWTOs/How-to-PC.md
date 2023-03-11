@@ -10,12 +10,13 @@ See below for expanded discussion of these steps.
 6. Prepare for submissions by setting up HotCRP and open the site.  (See details below.)
 7. Continuing advertising the CFP. Send out several reminders and intensify closer to the deadline.
 8. Close the site, ask PC members to bid, and assign reviewers to the papers. As the rebuttal period gets closer keep reminding reviewers about the upcoming deadline.
-9. Assign discussion lead per paper (highest score / highest expertise). Encourage online discussion during the rebuttal period and before the PC meeting. The discussion leads should drive the online discussions as well. The PC chairs should overlook that each paper is actively discussed and send out reminders to the reviewers if necessary. Aim to reach consensus on as many papers as possible or to hone reviewers' discussion during this phase.
-10. Hold the PC meeting and select the papers. Quickly notify the authors. Have a PC member for each paper add the feedback from the PC meeting to the review for the authors. Consider building the Distinguished Paper Award Committee at the end of the PC meeting.
-11. Post the accepted papers on the website and inform the publisher and publications chair so they can begin to work with the authors on the proceedings. 
-12. Invite a keynote speaker. There will be three keynote speakers to cover the topics of the three main co-located conferences (CGO, PPoPP, HPCA). Work with the SC and PC chairs of co-located conferences.
-13. As the conference draws closer create a schedule and assign session chairs. Post the schedule on the CGO website.
-14. Build the committees for the Distinguished Paper Award and the Test of Time Award and make this selection. Avoid conflicts between the selected members and the authors of the nominated papers.
+9. Once most reviews are in, identify papers that will need external expert reviewers.  One metric is that if a paper does not have either at least one PC review with the highest confidence or two PC reviews with the second-highest confidence, then an external expert may be required.  Ask the PC for candidate experts and contact them as early as possible to request a review.
+10. Assign discussion lead per paper (highest score / highest expertise). Encourage online discussion during the rebuttal period and before the PC meeting. The discussion leads should drive the online discussions as well. The PC chairs should overlook that each paper is actively discussed and send out reminders to the reviewers if necessary. Aim to reach consensus on as many papers as possible or to hone reviewers' discussion during this phase.
+11. Hold the PC meeting and select the papers. Quickly notify the authors. Have a PC member for each paper add the feedback from the PC meeting to the review for the authors. Consider building the Distinguished Paper Award Committee at the end of the PC meeting.  Consider inviting the Artifact Evaluation chairs to the PC meeting for quicker turnaround in starting the AE process for accepted papers.
+12. Post the accepted papers on the website and inform the publisher and publications chair so they can begin to work with the authors on the proceedings. 
+13. Build the committees for the Distinguished Paper Award and the Test of Time Award and make this selection. Avoid conflicts between the selected members and the authors of the nominated papers.
+14. Invite a keynote speaker. There will be three keynote speakers to cover the topics of the three main co-located conferences (CGO, PPoPP, HPCA). Work with the SC and PC chairs of co-located conferences.
+15. As the conference draws closer create a schedule and assign session chairs. Post the schedule on the CGO website.
 
 ### Deciding on PC Members
 
