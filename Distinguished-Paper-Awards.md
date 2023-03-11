@@ -4,6 +4,8 @@ More than one paper honored per year:
 
 | Year | Paper |
 |---|---|
+| 2023 | [D2X: An eXtensible conteXtual Debugger for Modern DSLs, Ajay Brahmakshatriya, Saman Amarasinghe](https://dl.acm.org/doi/abs/10.1145/3579990.3580014) |
+| 2023 | [To Pack or Not to Pack: A Generalized Packing Analysis and Transformation, Caio Salvador Rohwedder, Nathan Henderson, João P. L. De Carvalho, Yufei Chen, Jose Nelson Amaral](https://dl.acm.org/doi/abs/10.1145/3579990.3580024) |
 | 2022 | [Sound, Precise, and Fast Abstract Interpretation with Tristate Numbers, Harishankar Vishwanathan, Matan Shachnai, Srinivas Narayana, Santosh Nagarakatte](https://ieeexplore.ieee.org/document/9741267) |
 | 2022 | [CompilerGym: Robust, Performant Compiler Optimization Environments for AI, Chris Cummins, Bram Wasti, Jiadong Guo, Brandon Cui, Jason Ansel, Sahir Gomez, Somya Jain, Jia Liu, Olivier Teytaud, Benoit Steiner, Yuandong Tian, Hugh Leather](https://www.computer.org/csdl/proceedings-article/cgo/2022/09741258/1C8FMQGWGDm) |
 
