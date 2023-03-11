@@ -1,5 +1,6 @@
 | Year | Paper |
 |---|---|
+| 2023 | [Flow-sensitive pointer analysis for millions of lines of code](https://dl.acm.org/doi/10.5555/2190025.2190075) |
 | 2022 | [Practical memory checking with Dr. Memory](https://ieeexplore.ieee.org/document/5764689) |
 | 2021 | [Level by Level: Making Flow- and Context-Sensitive Pointer Analysis Scalable for Millions of Lines of Code](https://dl.acm.org/doi/10.1145/1772954.1772985)|
 | 2020 | [PinPlay: A Framework for Deterministic Replay and Reproducible Analysis of Parallel Programs](https://dl.acm.org/doi/10.1145/1772954.1772958) | 
