@@ -27,6 +27,6 @@ Statistics
 * [Keynote Speakers](Keynote-Speakers)
 
 Awards
-* [Distinguished Paper Awards](Best-Paper-Awards)
+* [Distinguished Paper Awards](Distinguished-Paper-Awards)
 * [Test of Time Awards](Test-of-Time-Awards)
 * [Best Student Presentation Awards](Best-Student-Presentation-Awards)
