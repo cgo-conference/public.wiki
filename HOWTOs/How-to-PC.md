@@ -13,8 +13,8 @@ See below for expanded discussion of these steps.
 9. Once most reviews are in, identify papers that will need external expert reviewers.  One metric is that if a paper does not have either at least one PC review with the highest confidence or two PC reviews with the second-highest confidence, then an external expert may be required.  Ask the PC for candidate experts and contact them as early as possible to request a review.
 10. Assign discussion lead per paper (highest score / highest expertise). Encourage online discussion during the rebuttal period and before the PC meeting. The discussion leads should drive the online discussions as well. The PC chairs should overlook that each paper is actively discussed and send out reminders to the reviewers if necessary. Aim to reach consensus on as many papers as possible or to hone reviewers' discussion during this phase.
 11. Hold the PC meeting and select the papers. Quickly notify the authors. Have a PC member for each paper add the feedback from the PC meeting to the review for the authors. Consider building the Distinguished Paper Award Committee at the end of the PC meeting.  Consider inviting the Artifact Evaluation chairs to the PC meeting for quicker turnaround in starting the AE process for accepted papers.
-12. Post the accepted papers on the website and inform the publisher and publications chair so they can begin to work with the authors on the proceedings. 
-13. Build the committees for the Distinguished Paper Award and the Test of Time Award and make this selection. Avoid conflicts between the selected members and the authors of the nominated papers.
+12. Post the accepted papers on the website and inform the publisher and publications chair so they can begin to work with the authors on the proceedings. There may be conditionally accepted papers (particularly Tools papers, which generally are conditionally accepted until they pass Artifact Evaluation); consider waiting to post accepted papers until the conditional acceptances are finalized.
+13. Build the committees for the Distinguished Paper Award (two papers) and the Test of Time Award (one paper from approximately 10 years ago give or take a couple of years) and make this selection. Avoid conflicts between the selected members and the authors of the nominated papers.
 14. Invite a keynote speaker. There will be three keynote speakers to cover the topics of the three main co-located conferences (CGO, PPoPP, HPCA). Work with the SC and PC chairs of co-located conferences.
 15. As the conference draws closer create a schedule and assign session chairs. Post the schedule on the CGO website.
 
@@ -33,12 +33,23 @@ See below for expanded discussion of these steps.
 
 1. **Submission deadline**: Always in September. See [past deadlines](Conference-Deadlines). Try not to move it earlier or we take the risk loosing European submissions. Aim to place the submission deadline after ASPLOS notification and the notification date before the PLDI submission deadline. Consider coordinating the deadline with HPCA, PPoPP, CC.
    - Having a separate abstract deadline gives an initial indicator of how many submissions are expected.  If the number is very different from prior estimates some action could be taken (try to expand the PC or find more external reviewers for a high count; possibly extend the final deadline for a low count).
+   - Be aware of related conferences moving their submission times (e.g., ASPLOS moving to a multiple deadline per year model); this may affect CGO deadlines.
 2. **PC**: Always October or November. See [past deadlines](Conference-Deadlines). A few days before the notification is enough. Be careful not to conflict with another conference (e.g. PACT, MICRO). If possible try to co-locate.
 3. **Notification**: Always October or November. See [past deadlines](Conference-Deadlines). Must be before the PLDI deadline and must account for AE which takes time.  
 
 ### Location of the PC Meeting
 
 **Virtual meetings have worked well in the past, so an in-person meeting may not be necessary.**
+
+Virtues of a virtual meeting:
+1. Easier to get commitments to serve on the PC (particularly for people with families/children, early researchers without lots of travel funds, etc).
+2. Better for the environment.
+
+Drawbacks of a virtual meeting:
+1. Less engagement.
+
+If a virtual meeting is decided upon: 
+- The past couple of times a virtual meeting was held, there were multiple meeting times to accommodate different time zones. This didn't work out very well, because the reviewers for a paper should not be segregated by geographic area---so papers usually had reviewers from various places and there wasn't a good way to divvy them up. Multiple meetings also made it harder to be consistent in deliberations. Consider only having one long meeting instead of multiple smaller meetings.
 
 If a physical meeting is decided upon:
 1. Must be easy to reach (east coast such as NYC convenient for Europeans; big airport such as Chicago/Detroit convenient for US). Sometimes hosted by a company; or hosted by a university; or in an airport hotel such as the Chicago O'Hare Hilton or Detroit Airport Marriott.
@@ -76,12 +87,14 @@ If a physical meeting is decided upon:
 ### Running the PC Meeting
 
 1. Before the PC meeting assign one discussion lead from the PC to each paper. Usually this would be someone who reviewed the paper.
-2. Arrive early and check that the room is setup and ready. Does the projector work? How about the wifi? 
-3. Make sure there is coffee and tea throughout the day. Add several breaks into your schedule.
-4. Be aware that some PC members might need to leave early to catch flights. Ask before the meeting and try to discuss papers that involve these PC members earlier in the schedule.
-5. CGO uses double blind reviewing and conflicted PC members should be asked to leave the room during the discussion. 
-6. It is common for PC members to want to table papers for later discussion when they cannot reach a consensus. Try to avoid this as much as possible and force the PC to make a decision. It is often harder later to pick up the discussion where it left off.
-7. CGO traditional does not shepherd papers. One or two may be acceptable but ensure the shepherds are assigned in the PC meeting and that authors know their paper has been "conditionally" accepted and what exactly is expected to be improved (new experiments, clarifications to text, missing references are common requests).
+2. CGO uses double blind reviewing and conflicted PC members should be asked to leave the room during the discussion. 
+3. It is common for PC members to want to table papers for later discussion when they cannot reach a consensus. Try to avoid this as much as possible and force the PC to make a decision. It is often harder later to pick up the discussion where it left off.
+4. CGO traditionally does not shepherd papers. One or two may be acceptable but ensure the shepherds are assigned in the PC meeting and that authors know their paper has been "conditionally" accepted and what exactly is expected to be improved (new experiments, clarifications to text, missing references are common requests).
+
+If the PC meeting is in-person:
+1. Arrive early and check that the room is setup and ready. Does the projector work? How about the wifi? 
+2. Make sure there is coffee and tea throughout the day. Add several breaks into your schedule.
+3. Be aware that some PC members might need to leave early to catch flights. Ask before the meeting and try to discuss papers that involve these PC members earlier in the schedule.
 
 ### PC Dinner
 
