@@ -1,5 +1,5 @@
 ## 2023 Elections
-* Ayal Zalks was unanimously elected as the steering committee chair in 2022 for a 2023-2026 term.
+* Ayal Zalks was unanimously elected to the steering committee in 2023 for a 2023-2026 term.
 
 ## 2022 Elections
 * Aaron Smith was unanimously elected as the steering committee chair in 2022 for a 2022-2025 term.
