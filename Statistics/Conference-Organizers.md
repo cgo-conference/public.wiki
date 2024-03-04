@@ -1,3 +1,29 @@
+## 2025 Las Vegas
+| Position | Organizer | Institution |
+|---|---|---|
+| Lead | PPoPP | |
+
+## 2024 Edinburgh
+
+| Position | Organizer | Institution |
+|---|---|---|
+| General Co-Chair | Tobias Grosser | Univ. of Edinburgh |
+| General Co-Chair | Christophe Dubach | McGill Univ. |
+| Program Co-Chair (1st round) | Michel Steuwer | TU Berlin |
+| Program Co-Chair (1st round) | Jingling Xue | UNSW |
+| Program Co-Chair (2nd round) | Guilherme Ottoni | Meta |
+| Program Co-Chair (2nd round) |  Fernando Magno Quintao Pereira| FUMG |
+| Artifact Evaluation Co-Chair | Andres Goens | Univ. of Amsterdam |
+| Artifact Evaluation Co-Chair | Roland Leissa | Univ. of Mannheim |
+| Publication Chair | Alexandra Jimborean | Univ. of Murcia |
+| Workshop & Tutorial Chair | Martin Kong | OSU |
+| SRC Chair | EunJung (EJ) Park | Qualcomm|
+| Finance Chair | Amir Shaikhha | Univ. of Edinburgh |
+| Web Chair | Jackson Woodruff | Univ of Edimburgh |
+| Lead conference | HPCA (Boris Grot) | Univ. of Edinburgh|
+
+
+
 ## 2023 Montreal
 
 | Position | Organizer | Institution |
@@ -5,19 +31,16 @@
 | General Chair | Christophe Dubach | McGill University |
 | Program Chair | Ben Hardekopf | UCBL |
 | Program Chair | Derek Bruening  | Google  |
-| Local/Global Arrangement Co-Chair |  |  |
+| Local/Global Arrangement Co-Chair | Hamza Javed | McGill  |
 | Local/Global Arrangement Co-Chair |  |  |
 | Treasurer & Finance Chair | ‪EunJung Park | Los Alamos National Laboratory |
 | Workshop & Tutorials Chair |  |  |
-| Registration Chair |  | |
-| Proceedings Chair |  |  |
-| Publicity Chair | |  |
-| Social Media Chair |  |  |
-| ACM SRC Chair |  |  |
+| Registration Chair | Tzung-Han Juang | McGill|
 | Artifact Evaluation Co-Chair | Roland Leissa | Univ. Of Mannheim |
 | Artifact Evaluation Co-Chair | Jubi Taneja | Univ. of Utah |
-| Web Chair | |  |
-| Lead conference | HPCA |  |
+| Web Chair | Christof Schlaak | Univ. of Edinburgh |
+| Student Volonteer Chair | Shakiba Bolbolian Khah | McGill|
+| Lead conference | CGO | |  
 
 ## 2022 Seoul/Virtual
 
