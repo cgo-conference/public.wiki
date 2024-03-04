@@ -1,7 +1,11 @@
 ## 2025 Las Vegas
 | Position | Organizer | Institution |
 |---|---|---|
-| Lead | PPoPP | |
+General Co-Chair | Johannes Doerfert | LLNL |
+General Co-Chair | Tobias Grosser | Univ. of Edinburgh |
+Program Co-Chair | P. Sadayappan |  Univ. of Utah |
+Program Co-Chair | Hugh Leather | Univ. of Edinburgh |
+| Lead | HPCA | |
 
 ## 2024 Edinburgh
 
