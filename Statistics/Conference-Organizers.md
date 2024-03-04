@@ -16,7 +16,7 @@ Program Co-Chair | Hugh Leather | Univ. of Edinburgh |
 | Program Co-Chair (1st round) | Michel Steuwer | TU Berlin |
 | Program Co-Chair (1st round) | Jingling Xue | UNSW |
 | Program Co-Chair (2nd round) | Guilherme Ottoni | Meta |
-| Program Co-Chair (2nd round) |  Fernando Magno Quintao Pereira| FUMG |
+| Program Co-Chair (2nd round) |  Fernando Magno Quintao Pereira| UFMG, Brazil |
 | Artifact Evaluation Co-Chair | Andres Goens | Univ. of Amsterdam |
 | Artifact Evaluation Co-Chair | Roland Leissa | Univ. of Mannheim |
 | Publication Chair | Alexandra Jimborean | Univ. of Murcia |
@@ -36,9 +36,8 @@ Program Co-Chair | Hugh Leather | Univ. of Edinburgh |
 | Program Chair | Ben Hardekopf | UCBL |
 | Program Chair | Derek Bruening  | Google  |
 | Local/Global Arrangement Co-Chair | Hamza Javed | McGill  |
-| Local/Global Arrangement Co-Chair |  |  |
 | Treasurer & Finance Chair | ‪EunJung Park | Los Alamos National Laboratory |
-| Workshop & Tutorials Chair |  |  |
+| Workshop & Tutorials Chair | Alexandra Jimborean  | Univ. of Murcia |
 | Registration Chair | Tzung-Han Juang | McGill|
 | Artifact Evaluation Co-Chair | Roland Leissa | Univ. Of Mannheim |
 | Artifact Evaluation Co-Chair | Jubi Taneja | Univ. of Utah |
