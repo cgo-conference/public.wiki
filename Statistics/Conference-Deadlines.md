@@ -1,7 +1,10 @@
+| Year | City |  First Deadline | Notification | Second deadline | Notification | Early Registration | Conference |
+|---|---|---|---|---|---|---|---|
+| 2024 | Edinburgh (1) | Mai 15, 2023 | Jul 31, 2023 | Sep 1, 2023| Nov 6, 2023 | Feb 2, 2024| Mar 2 - 6, 2024|
+
 | Year | City | Abstract Registration | Submission Deadline | Notification Deadline | Early Registration | Conference |
 |---|---|---|---|---|---|---|
-| 2024 | Edinburgh (1) | | | | | |
-| 2023 | Montreal (1) | | | | | Feb 25 - Mar 1, 2023 (tentative)|
+| 2023 | Montreal (1) | N/A | Sep 2, 2022 | Nov 7, 2022 | Jan 31, 2023| Feb 25 - Mar 1, 2023 (tentative)|
 | 2022 | Virtual (1) | Aug 27, 2021 | Sep 3, 2021 | Nov 5, 2021 | N/A | Apr 2 - 6, 2022 |
 | 2021 | Virtual (1) | Aug 25, 2020 | Sept 1, 2020 | Nov 5, 2020 | N/A | Feb 27 - Mar 3, 2021 |
 | 2020 | San Diego (1) | Aug 30, 2019 | Sept 6, 2019 | Oct 21, 2019 | Jan 31, 2020 | Feb 22 - 26, 2020 | 
