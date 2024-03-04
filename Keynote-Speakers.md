@@ -1,5 +1,6 @@
 **Year**|**City**|**Keynote Speakers**
 -----|-----|-----
+2024 | Edinburgh | Kunle Olukotun (Stanford Univ.) <br/> Nir Shavit (MIT) <br/> Derek Chiou (Univ. of Texas) | 
 2023 | Montreal | Peng Wu (Meta) <br/> Saeed Maleki (Microsoft) <br/> Daniel A. Jiménez (Texas A&M) |
 2022 | Virtual | James Reinders (Intel) <br/> Saman Amarasinghe (MIT) <br/> Babak Falsafi (EcoCloud, EPFL) |
 2021 | Virtual | Maurice Herlihy (Brown University)<br/> Mary Hall (University of Utah)<br/> Nam Sung Kim (University of Illinois at Urbana-Champaign / Samsung Electronics) |
