@@ -1,6 +1,6 @@
 **Year**|**City**|**Registrations**|**Total Paper Submissions (Tools Submissions)**|**Abstract Submissions**|**Accepted Papers**|**Acceptance rate**|**Artifact Submissions**|**Evaluated Artifacts**
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:----:|:-----:|:----:
-2024|Edinburgh, UK|?|114|N/A|37|32%|26|26
+2024|Edinburgh, UK|189|114|N/A|37|32%|26|26
 2023|Montreal, Canada|115|55 (?)| N/A |20|36%|14|14
 2022|Seoul/Virtual, Korea| 275 |94 (12)|124|27 (4)|29%|20|20
 2021|Seoul/Virtual, Korea| 380 |89 (12)|109|31(6)|35%|23|23
