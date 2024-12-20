@@ -1,11 +1,20 @@
 ## 2025 Las Vegas
 | Position | Organizer | Institution |
 |---|---|---|
-General Co-Chair | Johannes Doerfert | LLNL |
-General Co-Chair | Tobias Grosser | Univ. of Edinburgh |
-Program Co-Chair | P. Sadayappan |  Univ. of Utah |
-Program Co-Chair | Hugh Leather | Univ. of Edinburgh |
-| Lead | HPCA | |
+| General Co-Chair | Johannes Doerfert | LLNL |
+| General Co-Chair | Tobias Grosser | Univ. of Cambridge |
+| Program Co-Chair | P. Sadayappan |  Univ. of Utah |
+| Program Co-Chair | Hugh Leather | Univ. of Edinburgh |
+| Artifact Evaluation Co-Chair | Chris Cummins | Meta |
+| Artifact Evaluation Co-Chair | Andres Goens | Univ. of Amsterdam |
+| SRC Chair | Sunita Chanrasekaran | Univ. of Delaware |
+| Workshop & Tutorial Chair | Jens Domke | RIKEN |
+| Student Travel Grant Chair | Ali Jannesari | Iowa State |
+| Finance Chair | William Moses | UIUC |
+| Publications Chair | Gokcen Kestor | PNNL |
+| Publicity Chair | Luisa Cicolini | Univ. of Cambridge |
+| Web Chair | Shilei Tian | Web Chair |
+| Lead conference | HPCA | |
 
 ## 2024 Edinburgh
 
