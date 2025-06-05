@@ -1,3 +1,10 @@
+## 2025 Elections
+* Michel Steuwer was unanimously elected as the steering committee chair in 2025 for a 2025-2028 term.
+
+## 2024 Elections
+* Teresa Johnson was unanimously re-elected to the steering committee in 2024 for a 2024-2027 term.
+* Michel Steuwer was unanimously re-elected to the steering committee in 2024 for a 2024-2027 term.
+
 ## 2023 Elections
 * Ayal Zalks was unanimously elected to the steering committee in 2023 for a 2023-2026 term.
 * Jingling Xue was unanimously re-elected to the steering committee in 2023 for a 2023-2026 term.
