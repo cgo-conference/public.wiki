@@ -4,6 +4,9 @@ More than one paper honored per year:
 
 | Year | Paper |
 |---|---|
+| 2025 | [Synthesis of Sorting Kernels, Marcel Ullrich, Sebastian Hack](https://dl.acm.org/doi/10.1145/3696443.3708954) |
+| 2025 | [Tensorize: Fast Synthesis of Tensor Programs from Legacy Code using Symbolic Tracing, Sketching and Solving, Alexander Brauckmann, Luc Jaulmes, José W. de Souza Magalhães, Elizabeth Polgreen, Michael F. P. O’Boyle](https://dl.acm.org/doi/10.1145/3696443.3708956) |
+| 2025 | [Enhancing Deployment-Time Predictive Model Robustness for Code Analysis and Optimization, Huanting Wang, Patrick Lenihan, Zheng Wang](https://dl.acm.org/doi/10.1145/3696443.3708959) |
 | 2024 | [A System-Level Dynamic Binary Translator Using Automatically-Learned Translation Rules, Jinhu Jiang, Chaoyi Liang, Rongchao Dong, Zhaohui Yang, Zhongjun Zhou, Wenwen Wang](https://dl.acm.org/doi/10.1109/CGO57630.2024.10444850) |
 | 2024 | [Revealing Compiler Heuristics Through Automated Discovery and Optimization, Volker Seeker, Chris Cummins, Murray Cole, Björn Franke, Kim Hazelwood, Hugh Leather](https://dl.acm.org/doi/10.1109/CGO57630.2024.10444847) |
 | 2024 | [JITSPMM: Just-in-Time Instruction Generation for Accelerated Sparse Matrix-Matrix Multiplication, Qiang Fu, Thomas B. Rolinger, H. Howie Huang](https://dl.acm.org/doi/10.1109/CGO57630.2024.10444827)
