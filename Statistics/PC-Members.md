@@ -1,5 +1,7 @@
 # Past PC Members (2010-2026)
 
+Sorted [by name](#by-name) or [by year](#by-year)
+
 ## By Name:
 
 * Aaron Smith: [2014, 2016, 2019, 2020]
