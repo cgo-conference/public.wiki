@@ -4,6 +4,10 @@ More than one paper honored per year:
 
 | Year | Paper |
 |---|---|
+| 2024 | [A System-Level Dynamic Binary Translator Using Automatically-Learned Translation Rules, Jinhu Jiang, Chaoyi Liang, Rongchao Dong, Zhaohui Yang, Zhongjun Zhou, Wenwen Wang](https://dl.acm.org/doi/10.1109/CGO57630.2024.10444850) |
+| 2024 | [Revealing Compiler Heuristics Through Automated Discovery and Optimization, Volker Seeker, Chris Cummins, Murray Cole, Björn Franke, Kim Hazelwood, Hugh Leather](https://dl.acm.org/doi/10.1109/CGO57630.2024.10444847) |
+| 2024 | [JITSPMM: Just-in-Time Instruction Generation for Accelerated Sparse Matrix-Matrix Multiplication, Qiang Fu, Thomas B. Rolinger, H. Howie Huang](https://dl.acm.org/doi/10.1109/CGO57630.2024.10444827)
+| 2024 | [OneDNN Graph Compiler: A Hybrid Approach for High-Performance Deep Learning Compilation,  Jianhui Li, Zhennan Qin, Yijie Mei, Jingze Cui, Yunfei Song, Ciyong Chen, Yifei Zhang, Longsheng Du, Xianhang Cheng, Baihui Jin, Yan Zhang, Jason Ye, Eric Lin, Dan Lavery](https://dl.acm.org/doi/10.1109/CGO57630.2024.10444871) |
 | 2023 | [D2X: An eXtensible conteXtual Debugger for Modern DSLs, Ajay Brahmakshatriya, Saman Amarasinghe](https://dl.acm.org/doi/abs/10.1145/3579990.3580014) |
 | 2023 | [To Pack or Not to Pack: A Generalized Packing Analysis and Transformation, Caio Salvador Rohwedder, Nathan Henderson, João P. L. De Carvalho, Yufei Chen, Jose Nelson Amaral](https://dl.acm.org/doi/abs/10.1145/3579990.3580024) |
 | 2022 | [Sound, Precise, and Fast Abstract Interpretation with Tristate Numbers, Harishankar Vishwanathan, Matan Shachnai, Srinivas Narayana, Santosh Nagarakatte](https://ieeexplore.ieee.org/document/9741267) |
