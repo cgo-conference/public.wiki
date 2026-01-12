@@ -27,6 +27,7 @@
 - **The successful evaluation of an artifact is mandatory for a Tool Paper.**
   - Therefore, authors of work conditionally accepted as Tool Papers must submit an artifact to the Artifact Evaluation Committee.
   - The successful evaluation of the artifact is a requirement for final acceptance.
+- **Availability of the tool is a fixed requirement** (which we should highlight in the call for tool papers and not in the requirement for passing AE)
 - The selection criteria for papers in this category are:
   - Originality: Papers should present CGO-related technologies applied to real-world problems with scope or characteristics that set them apart from previous solutions.
   - Usability: The presented tool or compiler should have broad usage or applicability. They are expected to assist in CGO-related research, or could be extended to investigate or demonstrate new technologies. If significant components are not yet implemented, the paper will not be considered.
@@ -47,3 +48,6 @@
   - Insight: The practical experience should provide meaningful conclusions related to CGO topics that show unexpected or novel characteristics.
   - Applicability: The results of the practical experience should be applicable beyond the specific system evaluated in the paper.
 
+## Reviewing Policy
+- Reviewing of paper is performed using double blindness.
+- Double blindness also applied to tool papers (but if sticking to it is too difficult, we should be not too strict about policing it)
