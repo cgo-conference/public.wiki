@@ -1,3 +1,22 @@
+## 2026 Las Vegas
+| Position | Organizer | Institution |
+|---|---|---|
+| General Co-Chair | Steve Blackburn | Google and Australian National University |
+| Program Co-Chair | Timothy Jones |  Univ. of Cambridge |
+| Program Co-Chair | Albert Cohen | Google |
+| Artifact Evaluation Co-Chair | Olivia Hsu | Stanford ||
+| Artifact Evaluation Co-Chair | Jackson Woodruff | Univ. of Edinburgh |
+| Artifact Evaluation Co-Chair | Chris Cummins | Meta |
+| SRC Co-Chair | Jubi Taneja | Microsoft Research |
+| SRC Co-Chair | Ayal Zaks | Mobileye |
+| Workshop & Tutorial Chair | Ivan Ivanov | Institute of Science Tokyo |
+| Student Travel Grant Chair | Liyi Li | Iowa State |
+| Finance Chair | Fernando Magno Quintao Pereira| UFMG, Brazil |
+| Sponsorship Chair | Bronis de Supinski | LLNL |
+| Publicity Chair | Luisa Cicolini | Univ. of Cambridge |
+| Web Chair | Kunal Sareen | Australian National University |
+| Lead conference | CGO | |
+
 ## 2025 Las Vegas
 | Position | Organizer | Institution |
 |---|---|---|
