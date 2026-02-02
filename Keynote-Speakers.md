@@ -1,5 +1,6 @@
 **Year**|**City**|**Keynote Speakers**
 -----|-----|-----
+2026 | Sydney | Saman Amarasinghe (MIT) <br/> Cristina Cifuentes (Oracle) <br/> Sudhanva Gurumurthi (AMD) | 
 2025 | Las Vegas | Charles E. Leiserson (MIT) <br/> John Regehr (University of Utah) <br/> Cliff Young (Google) | 
 2024 | Edinburgh | Kunle Olukotun (Stanford Univ.) <br/> Nir Shavit (MIT) <br/> Derek Chiou (Univ. of Texas) | 
 2023 | Montreal | Peng Wu (Meta) <br/> Saeed Maleki (Microsoft) <br/> Daniel A. Jiménez (Texas A&M) |
