@@ -267,3 +267,58 @@
 | General Chair | Greg Steffan | U of Toronto |
 | Program Chair | Kim Hazelwood | U of Virginia |
 | Program Chair | David Kaeli | Northeastern U |
+
+### 2009 Seattle
+
+| Position | Organizer | Institution |
+|---|---|---|
+| General Chair | Ali-Reza Adl-Tabatabai | Intel |
+| General Chair | David Tarditi | Microsoft |
+| Program Chair | Mary Hall | University of Utah |
+
+### 2008 Boston
+
+| Position | Organizer | Institution |
+|---|---|---|
+| General Chair | Mary Lou Soffa | University of Virginia |
+| Program Chair | Evelyn Duesterwald | IBM |
+
+### 2007 San Jose
+
+| Position | Organizer | Institution |
+|---|---|---|
+| General Chair | Roy Ju | AMD |
+| General Chair | Scott Mahlke | University of Michigan |
+| Program Chair | David August | Princeton University |
+| Program Chair | Chris J. Newburn | Intel |
+
+### 2006 New York
+
+| Position | Organizer | Institution |
+|---|---|---|
+| General Chair | David August | Princeton University |
+| General Chair | Jong-Deok Choi | IBM |
+| Program Chair | Tom Conte | North Carolina State University |
+
+### 2005 San Jose
+
+| Position | Organizer | Institution |
+|---|---|---|
+| General Chair | Jesse Fang | Intel |
+| General Chair | Rajiv Gupta | Univ. of Arizona |
+| Program Chair | Brad Calder | Univ. of California, San Diego |
+
+### 2004 Palo Alto
+
+| Position | Organizer | Institution |
+|---|---|---|
+| General Chair | Carole Dulong | Intel |
+| Program Chair | Michael D. Smith | Harvard University |
+
+### 2003 San Fransisco
+
+| Position | Organizer | Institution |
+|---|---|---|
+| General Chair | Richard Johnson | Transmeta |
+| General Chair | Tom Conte | NC State University |
+| Program Chair | Wen-mei Hwu | University of Illinois at Urbana-Champaign |
