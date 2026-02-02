@@ -206,3 +206,64 @@
 | Artifact Evaluation Chair | Grigori Fursin | Dividiti |
 | Web Chair | Matthew Halpern | University of Texas at Austin |
 | Lead conference | CGO | |
+
+### 2016 Barcelona
+
+| Position | Organizer | Institution |
+|---|---|---|
+| General Chair | Björn Franke | University of Edinburgh |
+| Program Chair | Youfeng Wu | Intel |
+| Program Chair | Fabrice Rastello | Inria |
+
+### 2015 San Fransisco
+
+| Position | Organizer | Institution |
+|---|---|---|
+| General Chair | Kunle Olukotun | Stanford |
+| General Chair | Aaron Smith | Microsoft |
+| Program Chair | Robert Hundt | Google |
+| Program Chair | Jason Mars | University of Michigan |
+
+### 2014 Orlando
+
+| Position | Organizer | Institution |
+|---|---|---|
+| General Chair | Tipp Moseley | Google |
+| General Chair | David Kaeli | Northeastern Uni |
+| Program Chair | Vijay Reddi | UT Austin |
+| Program Chair | Scott Mahlke | University of Michigan |
+
+### 2013 Shenzhen
+
+| Position | Organizer | Institution |
+|---|---|---|
+| General Chair | Chenggang Wu | Institute of Computing Technology, Chinese Academy of Sciences |
+| General Chair | Jack Davidson | University of Virginia |
+| Program Chair | Kathryn McKinley | Microsoft & UT Austin |
+| Program Chair | Lieven Eeckhout | Ghent University |
+
+### 2012 San Jose
+
+| Position | Organizer | Institution |
+|---|---|---|
+| General Chair | Carol Eidt | Microsoft |
+| General Chair | Anne Holler | VMware |
+| Program Chair | Uma Srinivasan | Intel |
+| Program Chair | Saman Amarasinghe | MIT |
+
+### 2011 Chamonix
+
+| Position | Organizer | Institution |
+|---|---|---|
+| General Chair | Olivier Temam | INRIA |
+| Program Chair | Carol Eidt | Microsoft |
+| Program Chair | Michael O'Boyle | University of Edinburgh |
+
+### 2010 Toronto
+
+| Position | Organizer | Institution |
+|---|---|---|
+| General Chair | Andreas Moshovos | U of Toronto |
+| General Chair | Greg Steffan | U of Toronto |
+| Program Chair | Kim Hazelwood | U of Virginia |
+| Program Chair | David Kaeli | Northeastern U |
