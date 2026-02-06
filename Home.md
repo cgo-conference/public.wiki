@@ -18,6 +18,10 @@ How To's
 
 Policies
 * [Call for Papers and Paper Reviewing](Policies-for-Call-for-Papers-and-Reviewing)
+* [Distinguished Paper Awards](Policies-for-Distinguished-Paper-Awards)
+* [Distinguished Artifact Awards](Policies-for-Distinguished-Artifact-Awards)
+* [Test of Time Award](Policies-for-ToT-Award)
+* [Hall of Fame](Policies-for-Hall-of-Fame)
 
 Statistics
 * [Publications per Author](Author-Activity)
