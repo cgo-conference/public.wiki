@@ -1,6 +1,6 @@
 **Year**|**City**|**Registrations**|**Total Paper Submissions (Tools Submissions)**|**Abstract Submissions**|**Accepted Papers**|**Acceptance rate**|**Artifact Submissions**|**Evaluated Artifacts**
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:----:|:-----:|:----:
-2026|Sydney, AUS|151|71 (first round) + 128 (second round; including 22 revisions)|N/A|56|30,5%|30|30
+2026|Sydney, AUS|151|71 (first round) + 128 (second round; including 22 revisions)|N/A|56|31,6%|30|30
 2025|Las Vegas, US|???|58 (first round) + 106 (second round; including 8 revisions)|N/A|48|30,7%|37|37
 2024|Edinburgh, UK|189|114|N/A|37|32%|26|26
 2023|Montreal, Canada|115|55 (?)| N/A |20|36%|14|14
