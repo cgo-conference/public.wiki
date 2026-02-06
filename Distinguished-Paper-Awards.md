@@ -4,6 +4,7 @@ More than one paper honored per year:
 
 | Year | Paper |
 |---|---|
+| 2026 | [PIP: Making Andersen’s Points-to Analysis Sound and Practical for Incomplete C Programs<br/> Håvard Rognebakke Krogstie, Helge Bahmann, Magnus Själander, Nico Reissmann](https://www.arxiv.org/pdf/2512.07299) <br/><br/> [From Threads to Tiles: T2T, a Compiler for CUDA-to-NPU Translation via 2D Vectorization<br/> Shuaijiang Li, Jiacheng Zhao, Ying Liu, Shuoming Zhang, Lei Chen, Yijin Li, Yangyu Zhang, lizhicheng, Runyu Zhou, Xiyu Shi, Chunwei Xia, Yuan Wen, Xiaobing Feng, Huimin Cui]() <br/><br/> [Thinking Fast and Correct: Automated Rewriting of Numerical Code through Compiler Augmentation<br/> Siyuan Brant Qian, Vimarsh Sathia, Ivan Ivanov, Jan Hueckelheim, Paul Hovland, William S. Moses]() |
 | 2025 | [Synthesis of Sorting Kernels, Marcel Ullrich, Sebastian Hack](https://dl.acm.org/doi/10.1145/3696443.3708954) |
 | 2025 | [Tensorize: Fast Synthesis of Tensor Programs from Legacy Code using Symbolic Tracing, Sketching and Solving, Alexander Brauckmann, Luc Jaulmes, José W. de Souza Magalhães, Elizabeth Polgreen, Michael F. P. O’Boyle](https://dl.acm.org/doi/10.1145/3696443.3708956) |
 | 2025 | [Enhancing Deployment-Time Predictive Model Robustness for Code Analysis and Optimization, Huanting Wang, Patrick Lenihan, Zheng Wang](https://dl.acm.org/doi/10.1145/3696443.3708959) |
