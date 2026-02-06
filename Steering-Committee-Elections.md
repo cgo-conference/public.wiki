@@ -1,6 +1,11 @@
+## 2026 Elections
+* Ayal Zalks was re-elected to the steering committee in 2026 for a 2026-2029 term.
+* Jingling Xue was re-elected to the steering committee in 2026 for a 2026-2029 term.
+
 ## 2025 Elections
-* Michel Steuwer was unanimously elected as the steering committee chair in 2025 for a 2025-2028 term.
-* Aaron Smith was unanimously re-elected to the steering committee in 2025 for a 2025-2028 term.
+* Michel Steuwer was elected as the steering committee chair in 2025 for a 2025-2028 term.
+* Aaron Smith was re-elected to the steering committee in 2025 for a 2025-2028 term.
+* Fabrice Rastello was re-elected to the steering committee in 2025 for a 2025-2028 term.
 
 ## 2024 Elections
 * Teresa Johnson was unanimously re-elected to the steering committee in 2024 for a 2024-2027 term.
