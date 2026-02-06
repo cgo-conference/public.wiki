@@ -1,5 +1,6 @@
 | Year | Paper |
 |---|---|
+| 2026| [AutoFDO: Automatic Feedback-Directed Optimization for Warehouse-Scale Applications](https://dl.acm.org/doi/10.1145/2854038.2854044) |
 | 2025 | [MemorySanitizer: Fast Detector of Uninitialized Memory use in C++](https://dl.acm.org/doi/10.5555/2738600.2738607) |
 | 2024 | [Portable mapping of data parallel programs to OpenCL for heterogeneous systems](https://dl.acm.org/doi/10.1109/CGO.2013.6494993) |
 | 2023 | [Flow-sensitive pointer analysis for millions of lines of code](https://dl.acm.org/doi/10.5555/2190025.2190075) |
