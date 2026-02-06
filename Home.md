@@ -16,6 +16,9 @@ How To's
 * [How to run best paper presentation](How-To-Best-Student-Presentation)
 * [How to advertize](How-To-Publicity)
 
+Policies
+* [Call for Papers and Paper Reviewing](Policies-for-Call-for-Papers-and-Reviewing)
+
 Statistics
 * [Publications per Author](Author-Activity)
 * [Conference Organizers](Conference-Organizers)
