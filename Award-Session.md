@@ -1,0 +1,1 @@
+CGO traditionally presents awards during the closing session of the conference
