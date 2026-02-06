@@ -23,10 +23,11 @@ For a history of awards see here [Test of Time Awards](Test-of-Time-Awards)
 - The ToT Awards Committee members read the candidate papers
 - Each ToT Awards Committee member ranks the candidate papers and send their ranking to the committee chair
 - After all rankings have been submitted, the committee chair moderates (possibly multiple rounds of) online discussions until the committee reaches consensus
+- The ToT Awards Committee should produce a citation highlight the contributions the paper has made and why it has stood the test of time. The citation is read out during the awards sessions.
 - The ToT Awards Committee chair should inform the authors of the awarded paper to allow them to travel to the conference
 
 ## Timeline
 - The selection of ToT Awards should be completed at least 3 month prior to the conference to allow time for inviting the authors of the awarded paper to travel to the conference to accept the award
 
 ## Presentation of the Award
-- The ToT Awards Committee Chair should present the [award session](Award-Session) at the conference
+- The ToT Awards Committee Chair should present the [award session](Award-Session) at the conference reading out the citation.
