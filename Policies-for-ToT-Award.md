@@ -13,8 +13,8 @@ For a history of awards see here [Test of Time Awards](Test-of-Time-Awards)
 - The **ToT Award Committee chair** is responsible for presenting the award at the conference
 
 ## ToT Awards Committee
-- The ToT Awards Committee should be assembled by the SC chair
-- It should comprise of at least 5 members
+- The ToT Awards Committee is assembled by the SC chair
+- It should comprise of at least 5 members and preferably include the PC chairs from the years under discussion
 - The ToT Awards Committee should be assembled considering potential conflicts of interests and following the guidelines of the [SIGPLAN Diversity Policy](https://www.sigplan.org/Resources/Policies/Diversity/)
 
 ## Process
