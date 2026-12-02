@@ -1,10 +1,10 @@
 #!/usr/bin/perl
 
-$now=2022;
+$now=2026;
 $WHAT="cgo";
 $myconf = "cgo";
 $forceload = 1;
-$minrelatedpublis = 3;
+$minrelatedpublis = 20;
 $reallyminrelatedpublis = 2;
 $minmyconfpublis = 1;
 $minsupermanpublisperyear = 5;
@@ -34,8 +34,8 @@ sub make_stats() {
 	    my $sconffile = "$conf$syear.xml";
 	    
 	    if (!(`ls -1 XML/*$conf*$syear.xml 2> /dev/null` || `ls -1 XML/*$conf*$year.xml 2> /dev/null`)) {
-		system("wget http://dblp.org/db/$ctype/$conffile -P XML/") if (!-e "XML/$conffile" && $load);
-		system("wget http://dblp.org/db/$ctype/$sconffile -P XML/") if (!-e "XML/$sconffile" && $load);
+		# dblp web pages are behind an anti-bot challenge: use dblp-extract.pl on the dump
+		print STDERR "Missing XML/$conffile: run ./dblp-extract.pl dblp.xml.gz $conf $year $year\n" if ($load);
 	    }
 	    if ($conffile=`ls -1 XML/*$conf*$year.xml 2> /dev/null`) {
 		open CONFFILE, "<$conffile";
@@ -74,9 +74,6 @@ sub stats_for_pc() {
     my $index=0;
     foreach my $author (sort {$authors{$a}{$myconf."publis"} <=> $authors{$b}{$myconf."publis"}} keys %authors) {
 #	$force = ($author =~ /Rastello/);
-	next if (!$force && $authors{$author}{$myconf."publis"} < $minrelatedpublis && !$authors{$author}{isjunior});
-	next if (!$force && $authors{$author}{$myconf."publis"} < $reallyminrelatedpublis);
-	next if (!$force && !defined $authors{$author}{$myconf."recentpublis"});
 	my $authorfile = load_xmlauthor($author);
 	open AUTHORFILE, "<$authorfile";
 	while (my $line=<AUTHORFILE>) {
@@ -85,7 +82,9 @@ sub stats_for_pc() {
 					      && (!defined $authors{$author}{minyear} || $authors{$author}{minyear}>$1));
 	}
 	$authors{$author}{isjunior}=0 if ($authors{$author}{minyear}<$recent);
-	next if (!$force && $authors{$author}{$myconf."publis"} < $minrelatedpublis && !$authors{$author}{isjunior});
+	next if (!$force && $authors{$author}{$myconf."publis"} < $minmyconfpublis && !$authors{$author}{isjunior});
+	next if (!$force && !defined $authors{$author}{$myconf."recentpublis"});
+	next if (!$force && $authors{$author}{"relatedpublis"} < $minrelatedpublis && !$authors{$author}{isjunior});
 	
 	
 	print ++$index,". ";
@@ -160,7 +159,6 @@ sub http {
     my $author = shift @_;
     my $pid=$authors{$author}{pid};
     my $url = "https://dblp.org/pid/${pid}.xml";
-    load_xmlauthor($author);
     return "[$author]($url)";    
 }
 

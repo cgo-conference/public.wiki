@@ -1,7 +1,9 @@
 ## Author activity
 * Set up year in author-activity.pl ($now var)
 * Makesure $what=="cgo"
-* With internet connection, run the script to update local database. Might stop on an error due to unsupported char. Fix it (in catname).
+* dblp web pages are now behind an anti-bot challenge (wget gets an HTML page), so use the full dump instead:
+  * `wget https://dblp.org/xml/dblp.xml.gz` (~1.1 GB, outside the repo)
+  * `./dblp-extract.pl /path/to/dblp.xml.gz cgo 2003 $now` (regenerates XML/cgoYYYY.xml with author pids)
 * `./author-activity.pl > Author-Activity.md`
 * commit
 

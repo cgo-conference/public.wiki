@@ -1,4 +1,13 @@
-## 2026 Las Vegas
+## 2027 Salt Lake City
+| Position | Organizer | Institution |
+|---|---|---|
+| General Chair | John Regehr | Univ. of Utah |
+| Program Co-Chair | Zheng Wang | Univ. of Leeds |
+| Artifact Evaluation Co-Chair | Olivia Hsu | CMU |
+| Artifact Evaluation Co-Chair | Jackson Woodruff | Univ. of Edinburgh |
+| Web Chair | Yufan Xu | Uber |
+
+## 2026 Sydney
 | Position | Organizer | Institution |
 |---|---|---|
 | General Co-Chair | Steve Blackburn | Google and Australian National University |
